@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Colors -->
+    <color name="primary_blue">#4285F4</color>
+    <color name="primary_blue_dark">#3367D6</color>
+    <color name="primary_blue_light">#8AB4F8</color>
+    <color name="primary_container">#D3E3FD</color>
+    
+    <!-- Secondary Colors -->
+    <color name="secondary_teal">#00BFA5</color>
+    <color name="secondary_teal_dark">#009688</color>
+    
+    <!-- Accent Colors -->
+    <color name="accent_orange">#F4B400</color>
+    <color name="accent_red">#EA4335</color>
+    <color name="accent_green">#34A853</color>
+    
+    <!-- Surface Colors -->
+    <color name="surface_light">#FFFFFF</color>
+    <color name="surface_variant_light">#F8F9FA</color>
+    <color name="background_light">#FAFAFA</color>
+    
+    <!-- Text Colors -->
+    <color name="on_surface_light">#202124</color>
+    <color name="on_surface_variant_light">#5F6368</color>
+    
+    <!-- Status Colors -->
+    <color name="open_now_green">#137333</color>
+    <color name="closed_red">#C5221F</color>
+    
+    <!-- Rating -->
+    <color name="rating_gold">#FFC107</color>
+    
+    <!-- Splash Screen Colors -->
+    <color name="splash_background">#7099FF</color>
+    <color name="splash_icon_background">#4285F4</color>
+    
+    <!-- Notification -->
+    <color name="notification_color">#4285F4</color>
+    
+    <!-- Black and White for status bar -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

@@ -1,0 +1,2193 @@
+<resources>
+    <string name="app_name">NearBy</string>
+    <string name="search_hint">Search places nearby</string>
+    <string name="tab_home">Home</string>
+    <string name="tab_saved">Saved</string>
+    <string name="tab_profile">Profile</string>
+    <string name="directions">Directions</string>
+    <string name="call">Call</string>
+    <string name="save">Save</string>
+    <string name="share">Share</string>
+    <string name="open_now">Open now</string>
+    <string name="closed">Closed</string>
+    <string name="no_results">No places found</string>
+    <string name="no_saved_places">No saved places yet</string>
+    <string name="enable_location">Enable Location</string>
+    <string name="location_access_needed">Location access needed</string>
+    <string name="location_access_description">Enable location to find places near you</string>
+    <string name="continue_without_location">Continue without location</string>
+    <string name="get_started">Get Started</string>
+    <string name="next">Next</string>
+    <string name="skip">Skip</string>
+    <string name="retry">Retry</string>
+    <string name="common_ok">OK</string>
+    <string name="app_error_title">Something went wrong</string>
+    <string name="app_error_message_generic">Something went wrong. Please try again later.</string>
+    <string name="app_error_message_not_found">This place could not be found anymore.</string>
+    <string name="app_error_message_server">Our servers are busy right now. Please try again in a moment.</string>
+    <string name="app_error_message_network">Please check your internet connection and try again.</string>
+    <string name="powered_by_google_places">Powered by Google Places</string>
+
+    <!-- Common -->
+    <string name="back">Back</string>
+    <string name="clear">Clear</string>
+    <string name="cancel">Cancel</string>
+    <string name="edit">Edit</string>
+    <string name="delete">Delete</string>
+    <string name="search">Search</string>
+    <string name="remove">Remove</string>
+    <string name="reorder">Reorder</string>
+    <string name="open">Open</string>
+    <string name="see_all">See all</string>
+    <string name="points">Points</string>
+    <string name="miles">%1$s mi</string>
+    <string name="kilometers">%1$.1f km</string>
+    <string name="away">%1$s away</string>
+    <string name="view_details">View Details</string>
+
+
+    <!-- Splash Screen -->
+    <string name="splash_logo_description">NearBy Logo</string>
+    <string name="splash_tagline">Discover &amp; Travel</string>
+    <string name="splash_locating">Setting your location</string>
+    <string name="travel_section_discoveries">Discoveries</string>
+    <string name="travel_section_trips">Trips</string>
+    <string name="travel_create_trip_cta">Plan a trip</string>
+
+    <!-- Trip form -->
+    <string name="trip_form_hero_title_empty">A new trip</string>
+    <string name="trip_form_hero_title_with_destination">Planning your %1$s trip</string>
+    <string name="trip_form_hero_subtitle">Pick the details — I\'ll handle the rest.</string>
+    <string name="trip_form_destination_label">Where are you going?</string>
+    <string name="trip_form_section_duration">Duration</string>
+    <string name="trip_form_section_party">Who\'s coming</string>
+    <string name="trip_form_section_pace">Pace</string>
+    <string name="trip_form_section_interests">Your interests</string>
+    <string name="trip_form_section_budget">Budget</string>
+    <string name="trip_form_days_label">%1$d days</string>
+    <string name="trip_plan_day_header">Day %1$d</string>
+    <string name="trip_form_party_count_label">Headcount</string>
+    <string name="trip_form_party_count_format">%1$s (%2$d)</string>
+    <string name="trip_form_party_solo">Solo</string>
+    <string name="trip_form_party_couple">Couple</string>
+    <string name="trip_form_party_family">Family</string>
+    <string name="trip_form_party_friends">Friends</string>
+    <string name="trip_form_pace_relaxed">Relaxed</string>
+    <string name="trip_form_pace_balanced">Balanced</string>
+    <string name="trip_form_pace_packed">Packed</string>
+    <string name="trip_form_pace_summary">%1$s pace</string>
+    <string name="trip_form_interest_food">Food</string>
+    <string name="trip_form_interest_history">History</string>
+    <string name="trip_form_interest_art">Museums &amp; Art</string>
+    <string name="trip_form_interest_nature">Nature</string>
+    <string name="trip_form_interest_nightlife">Nightlife</string>
+    <string name="trip_form_interest_beach">Beach</string>
+    <string name="trip_form_interest_shopping">Shopping</string>
+    <string name="trip_form_interest_count_summary">%1$d interests</string>
+    <string name="trip_form_budget_economy">Budget</string>
+    <string name="trip_form_budget_balanced">Mid</string>
+    <string name="trip_form_budget_premium">Premium</string>
+    <string name="trip_form_cta">Build the plan</string>
+
+    <!-- Trip plan skeleton -->
+    <string name="trip_skeleton_title_empty">Building your plan</string>
+    <string name="trip_skeleton_title_with_destination">Building your %1$s plan</string>
+    <string name="trip_skeleton_subtitle">Days and stops settling in</string>
+
+    <!-- Activity trace — done labels per tool -->
+    <string name="assistant_done_search_places">Found</string>
+    <string name="assistant_done_present_places">On the map</string>
+    <string name="assistant_done_update_user_profile">Noted</string>
+    <string name="assistant_done_ask_clarify">Ready</string>
+    <string name="assistant_done_plan_day">Day ready</string>
+    <string name="assistant_done_plan_trip">Plan ready</string>
+    <string name="assistant_done_recommend_accommodation_zone">Area picked</string>
+    <string name="assistant_done_explain_place">Details ready</string>
+    <string name="assistant_done_get_place_reviews">Reviews ready</string>
+    <string name="assistant_done_recall_saved_places">Scanned</string>
+    <string name="assistant_done_find_similar_places">Similars found</string>
+    <string name="assistant_done_search_flights">Flights found</string>
+    <string name="assistant_done_search_hotels">Hotels found</string>
+    <string name="assistant_done_search_pharmacy_on_duty">Pharmacy found</string>
+    <string name="assistant_done_web_research">Research done</string>
+    <string name="assistant_running_rank_attractions">Ranking the top spots</string>
+    <string name="assistant_done_rank_attractions">Ranked the top spots</string>
+    <string name="assistant_running_request_trip_form">Opening the trip planner</string>
+    <string name="assistant_done_request_trip_form">Trip planner ready</string>
+    <string name="assistant_running_request_flight_form">Opening flight search</string>
+    <string name="assistant_done_request_flight_form">Flight search ready</string>
+    <string name="assistant_running_get_world_state">Checking your location</string>
+    <string name="assistant_done_get_world_state">Location ready</string>
+    <string name="assistant_running_present_curated_picks">Curating picks</string>
+    <string name="assistant_done_present_curated_picks">Picks ready</string>
+    <string name="assistant_running_present_hotels">Preparing hotels</string>
+    <string name="assistant_done_present_hotels">Hotels ready</string>
+    <string name="assistant_running_get_events">Finding events</string>
+    <string name="assistant_done_get_events">Events ready</string>
+    <string name="assistant_done_get_wikipedia_summary">Wikipedia ready</string>
+    <string name="assistant_done_get_weather">Weather ready</string>
+    <string name="assistant_done_suggest_followups">Suggestions ready</string>
+    <string name="assistant_done_get_route">Route ready</string>
+    <string name="assistant_done_get_transit_route">Route found</string>
+    <string name="assistant_done_present_travel_guide">Guide ready</string>
+    <string name="assistant_done_optimize_trip_stops">Order set</string>
+    <string name="assistant_done_get_reachable_area">Area ready</string>
+    <string name="assistant_running_search_places">Searching places</string>
+    <string name="assistant_running_present_places">Updating the map</string>
+    <string name="assistant_running_update_user_profile">Saving your preferences</string>
+    <string name="assistant_running_ask_clarify">Preparing a question</string>
+    <string name="assistant_running_plan_day">Building your day</string>
+    <string name="assistant_running_plan_trip">Building your trip plan</string>
+    <string name="assistant_running_recommend_accommodation_zone">Evaluating areas to stay</string>
+    <string name="assistant_running_explain_place">Preparing details</string>
+    <string name="assistant_running_get_place_reviews">Evaluating reviews and ratings</string>
+    <string name="assistant_running_recall_saved_places">Scanning your saved places</string>
+    <string name="assistant_running_find_similar_places">Finding similar places</string>
+    <string name="assistant_running_search_flights">Searching flights</string>
+    <string name="assistant_running_search_hotels">Filtering hotels</string>
+    <string name="assistant_running_search_pharmacy_on_duty">Finding pharmacies on duty</string>
+    <string name="assistant_running_web_research">Researching the web</string>
+    <string name="assistant_running_get_wikipedia_summary">Reading Wikipedia</string>
+    <string name="assistant_running_get_weather">Checking the weather</string>
+    <string name="assistant_running_suggest_followups">Preparing suggestions</string>
+    <string name="assistant_running_get_route">Planning the route</string>
+    <string name="assistant_running_get_transit_route">Checking transit options</string>
+    <string name="assistant_running_present_travel_guide">Preparing the guide</string>
+    <string name="assistant_running_optimize_trip_stops">Optimizing the order</string>
+    <string name="assistant_running_get_reachable_area">Calculating the reachable area</string>
+    <string name="assistant_running_trip_prefs">Analyzing your preferences</string>
+    <string name="assistant_done_trip_prefs">Preferences ready</string>
+    <string name="assistant_running_trip_research">Researching places to see</string>
+    <string name="assistant_done_trip_research">Places found</string>
+    <string name="assistant_running_trip_days">Grouping by day</string>
+    <string name="assistant_done_trip_days">Days ready</string>
+    <string name="assistant_running_trip_map">Mapping the stops</string>
+    <string name="assistant_done_trip_map">Stops ready</string>
+    <string name="assistant_running_trip_notes">Preparing the notes</string>
+    <string name="assistant_done_trip_notes">Notes ready</string>
+
+    <string name="assistant_welcome_label">Hi! I\'m NearBy Assistant</string>
+    <string name="assistant_welcome_title">Where do you want to go today?</string>
+    <string name="assistant_welcome_subtitle">Discover nearby places, make a plan, or ask for a personalized recommendation.</string>
+    <string name="assistant_starter_coffee_label">Find a quiet café</string>
+    <string name="assistant_starter_coffee_prompt">Can you suggest a quiet café nearby that\'s good for working?</string>
+    <string name="assistant_starter_evening_label">Suggest an evening plan</string>
+    <string name="assistant_starter_evening_prompt">Can you suggest a nice plan for this evening near me?</string>
+    <string name="assistant_starter_pharmacy_label">Open pharmacy nearby</string>
+    <string name="assistant_starter_pharmacy_prompt">Can you show pharmacies on duty near me?</string>
+    <string name="assistant_starter_route_label">Build a 1-day route</string>
+    <string name="assistant_starter_route_prompt">Can you build a one-day sightseeing route for the city I\'m in?</string>
+    <string name="assistant_walk_minutes">%1$d min walk</string>
+    <string name="assistant_distance_km">%1$s km</string>
+    <string name="assistant_distance_m">%1$d m</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_maybe_later">Maybe later</string>
+    <string name="enable_notifications">Enable Notifications</string>
+    <string name="onboarding_continue">Continue</string>
+    <string name="onboarding_get_started">Get Started</string>
+    <string name="onboarding_tap_continue">Tap to continue</string>
+    <string name="onboarding_explore_start">See the assistant</string>
+    <string name="onboarding_travel_start">See travel mode</string>
+    <string name="onboarding_permissions_next">Set up permissions</string>
+    <string name="onboarding_location_allow">Allow location</string>
+    <string name="onboarding_notification_allow">Allow notifications</string>
+    <string name="onboarding_welcome_title_new">Welcome to Nearby</string>
+    <string name="onboarding_explore_problem_one">Finding a place that truly fits can take too long.</string>
+    <string name="onboarding_explore_problem_two">Too many options make the final choice harder than it should be.</string>
+    <string name="onboarding_problem_tap_hint">Tap anywhere to reveal the next idea.</string>
+    <string name="onboarding_explore_assistant_title_new">Your discovery assistant</string>
+    <string name="onboarding_explore_assistant_desc_new">Ask for places, flights, or hotels in one natural chat.</string>
+    <string name="onboarding_chat_header_title">Nearby Assistant</string>
+    <string name="onboarding_chat_header_subtitle">Places, flights, hotels</string>
+    <string name="onboarding_chat_placeholder">Ask Nearby anything...</string>
+    <string name="onboarding_chat_prompt_place">Find me a scenic cafe nearby</string>
+    <string name="onboarding_chat_reply_place">I found a calm cafe with a view. I also narrowed it by category and a 3 km radius.</string>
+    <string name="onboarding_chat_prompt_flight">Show flights from Istanbul to Rome</string>
+    <string name="onboarding_chat_reply_flight">Here are direct and well-timed options for your route.</string>
+    <string name="onboarding_chat_prompt_hotel">Find central hotels for 3 nights</string>
+    <string name="onboarding_chat_reply_hotel">I found stays close to the places you want to visit, with nightly and total prices.</string>
+    <string name="onboarding_place_distance">1.2 km</string>
+    <string name="onboarding_place_filter_radius">3 km</string>
+    <string name="onboarding_place_filter_view">Scenic</string>
+    <string name="onboarding_flight_card_title">Flight match</string>
+    <string name="onboarding_flight_card_desc">Morning direct options and smart alternatives.</string>
+    <string name="onboarding_hotel_card_title">Hotel match</string>
+    <string name="onboarding_hotel_card_desc">Central stays with nightly and total prices.</string>
+    <string name="onboarding_travel_problem_title_new">Planning a trip?</string>
+    <string name="onboarding_travel_problem_one">Building a day-by-day plan can be exhausting.</string>
+    <string name="onboarding_travel_problem_two">Hotels, flights, and budget are hard to keep together.</string>
+    <string name="onboarding_travel_create_title_new">Pick a destination</string>
+    <string name="onboarding_travel_create_desc_new">Choose the country, city, and length. Nearby turns it into a day-by-day trip.</string>
+    <string name="onboarding_travel_ai_choice">Create for me</string>
+    <string name="onboarding_travel_manual_choice">Manual plan</string>
+    <string name="onboarding_travel_country_label">Country</string>
+    <string name="onboarding_travel_country_value">Italy</string>
+    <string name="onboarding_travel_city_label">City</string>
+    <string name="onboarding_travel_city_value">Rome</string>
+    <string name="onboarding_travel_duration_label">Duration</string>
+    <string name="onboarding_travel_duration_value">5 days</string>
+    <string name="onboarding_travel_day_one">Coffee, viewpoints, and dinner route.</string>
+    <string name="onboarding_travel_day_two">Landmarks, museums, and a relaxed evening.</string>
+    <string name="onboarding_travel_complete_title_new">Keep the trip together</string>
+    <string name="onboarding_travel_complete_desc_new">Hotels, flights, route, and estimated budget stay connected to the same plan.</string>
+    <string name="onboarding_travel_hotel_label">Hotel</string>
+    <string name="onboarding_travel_hotel_desc">Close to your daily route, priced for 3 nights.</string>
+    <string name="onboarding_travel_flight_label">Flight</string>
+    <string name="onboarding_travel_flight_desc">Best route options for your travel dates.</string>
+    <string name="onboarding_travel_budget_label">Budget</string>
+    <string name="onboarding_travel_budget_total">Estimated total</string>
+    <string name="onboarding_travel_budget_desc">Stay, flight, transfer, and daily plan in one overview.</string>
+    <string name="onboarding_location_title_new">Find better places near you</string>
+    <string name="onboarding_location_desc_new">Location helps Nearby rank places around you more accurately. You can skip this for now.</string>
+    <string name="onboarding_notification_title_new">Do not miss useful updates</string>
+    <string name="onboarding_notification_desc_new">Notifications can remind you about saved places and trip updates when it matters.</string>
+    <string name="onboarding_title_1">Discover what’s\naround you</string>
+    <string name="onboarding_desc_1">Restaurants, cafes, hotels, parking, and more — find the best places near you in seconds.</string>
+
+    <string name="onboarding_title_2">All categories,\nin one app</string>
+    <string name="onboarding_desc_2">From your morning coffee to late-night dinner — explore hundreds of categories and find exactly what you need.</string>
+
+    <string name="onboarding_title_3">Swipe,\ndiscover,\nsave</string>
+    <string name="onboarding_desc_3">Swipe through nearby places like a deck of cards. Save what you love, skip the rest — it’s that simple.</string>
+
+    <string name="onboarding_title_4">Plan trips\nwith AI</string>
+    <string name="onboarding_desc_4">Let our AI travel guide create the perfect itinerary for you. Just pick a city and your interests — we’ll handle the rest.</string>
+
+    <string name="onboarding_title_5">Save your\nfavorite places</string>
+    <string name="onboarding_desc_5">Save any place and access it anytime — even offline. Your personal city guide, always in your pocket.</string>
+
+    <string name="onboarding_title_6">Enable location</string>
+    <string name="onboarding_desc_6">Allow location access so we can show places near you. Your privacy matters — we only use it for local discovery.</string>
+
+    <string name="onboarding_open_settings">Open settings</string>
+
+    <string name="onboarding_title_7">Stay updated</string>
+    <string name="onboarding_desc_7">Get personalized recommendations for nearby places — morning coffee spots, great lunch breaks, and evening favorites.</string>
+
+    <!-- Step 0: Problem — Discovery -->
+    <string name="onboarding_problem_discover_title">You\'re Somewhere New.\nNow What?</string>
+    <string name="onboarding_problem_discover_desc">Finding the right restaurant, café, or hotel in an unfamiliar place is frustrating. Endless scrolling, unreliable reviews, wasted time.</string>
+    <string name="onboarding_problem_discover_solution">NearBy solves this. Let us show you how.</string>
+
+    <!-- Step 1: Discover — Location Picker -->
+    <string name="onboarding_discover_location_title">Explore Anywhere</string>
+    <string name="onboarding_discover_location_desc">Use your current location or pick any spot on the map. Discover places in any city, anytime.</string>
+    <string name="onboarding_mock_location_current" translatable="false">Current Location</string>
+    <string name="onboarding_mock_location_pick" translatable="false">Pick on Map</string>
+    <string name="onboarding_mock_location_city" translatable="false">Istanbul, Turkey</string>
+    <string name="onboarding_mock_location_searching" translatable="false">Finding your location…</string>
+    <string name="onboarding_mock_location_found" translatable="false">Location set!</string>
+
+    <!-- Step 2: Discover — Category Selection -->
+    <string name="onboarding_discover_category_title">Pick a Category</string>
+    <string name="onboarding_discover_category_desc">Restaurants, cafés, hotels, parking — everything is neatly organized. Tap a category to explore.</string>
+    <string name="onboarding_mock_category_restaurant" translatable="false">Restaurants</string>
+    <string name="onboarding_mock_category_cafe" translatable="false">Cafés</string>
+    <string name="onboarding_mock_category_hotel" translatable="false">Hotels</string>
+    <string name="onboarding_mock_category_parking" translatable="false">Parking</string>
+    <string name="onboarding_mock_category_pharmacy" translatable="false">Pharmacy</string>
+
+    <!-- Step 3: Discover — Place Card -->
+    <string name="onboarding_discover_card_title">Discover Amazing Places</string>
+    <string name="onboarding_discover_card_desc">See ratings, distance, address, and photos at a glance. Tap any place to explore the details.</string>
+    <string name="onboarding_mock_place_name" translatable="false">La Trattoria Roma</string>
+    <string name="onboarding_mock_place_address" translatable="false">Via del Corso 18, Roma</string>
+    <string name="onboarding_mock_place_rating" translatable="false">4.7</string>
+    <string name="onboarding_mock_place_distance" translatable="false">350m</string>
+    <string name="onboarding_mock_place_category" translatable="false">Italian Restaurant</string>
+    <string name="onboarding_mock_place_name_2" translatable="false">Café Milano</string>
+    <string name="onboarding_mock_place_address_2" translatable="false">Piazza Navona 5, Roma</string>
+    <string name="onboarding_mock_place_rating_2" translatable="false">4.5</string>
+    <string name="onboarding_mock_place_distance_2" translatable="false">200m</string>
+
+    <!-- Step 4: Discover — Guide Chat -->
+    <string name="onboarding_discover_chat_title">Your AI Discovery Guide</string>
+    <string name="onboarding_discover_chat_desc">Ask anything by voice or text — get instant, personalized answers about nearby places.</string>
+    <string name="onboarding_mock_chat_user" translatable="false">Where can I find a good Italian restaurant nearby?</string>
+    <string name="onboarding_mock_chat_ai" translatable="false">I found 3 great options within 500m! La Trattoria Roma is the top pick with 4.7★ rating. Want me to show directions?</string>
+    <string name="onboarding_mock_chat_voice" translatable="false">Tap to speak…</string>
+    <string name="onboarding_mock_chat_typing" translatable="false">Thinking…</string>
+
+    <!-- Step 5: Discover — Place Search -->
+    <string name="onboarding_discover_search_title">Search \u0026 Filter</string>
+    <string name="onboarding_discover_search_desc">Search by name, filter by category, switch between list and map view. Find exactly what you need.</string>
+    <string name="onboarding_mock_search_hint" translatable="false">Search nearby places…</string>
+    <string name="onboarding_mock_search_query" translatable="false">Italian restaurant</string>
+    <string name="onboarding_mock_filter_open_now" translatable="false">Open Now</string>
+    <string name="onboarding_mock_filter_top_rated" translatable="false">Top Rated</string>
+    <string name="onboarding_mock_filter_nearest" translatable="false">Nearest</string>
+    <string name="onboarding_mock_view_list" translatable="false">List</string>
+    <string name="onboarding_mock_view_map" translatable="false">Map</string>
+    <string name="onboarding_mock_results_count" translatable="false">12 results found</string>
+
+    <!-- Step 6: Problem — Travel -->
+    <string name="onboarding_problem_travel_title">Planning a Trip\nTakes Hours</string>
+    <string name="onboarding_problem_travel_desc">Searching for flights, comparing hotels, building a day-by-day plan… it\'s exhausting. What if AI could do it all?</string>
+    <string name="onboarding_problem_travel_solution">Our AI travel planner does it in seconds.</string>
+
+    <!-- Step 7: Travel — Country/City -->
+    <string name="onboarding_travel_destination_title">Pick Your Destination</string>
+    <string name="onboarding_travel_destination_desc">Choose a country and city — our AI travel planner handles the rest.</string>
+    <string name="onboarding_mock_country" translatable="false">Italy</string>
+    <string name="onboarding_mock_city" translatable="false">Rome</string>
+    <string name="onboarding_mock_country_flag" translatable="false">🇮🇹</string>
+
+    <!-- Step 8: Travel — Dates & Interests -->
+    <string name="onboarding_travel_details_title">Set Dates \u0026 Interests</string>
+    <string name="onboarding_travel_details_desc">Pick your travel dates and interests. The AI will craft a personalized itinerary just for you.</string>
+    <string name="onboarding_mock_date_range" translatable="false">Mar 15 – Mar 20</string>
+    <string name="onboarding_mock_interest_food" translatable="false">Food \u0026 Dining</string>
+    <string name="onboarding_mock_interest_history" translatable="false">History</string>
+    <string name="onboarding_mock_interest_art" translatable="false">Art \u0026 Culture</string>
+    <string name="onboarding_mock_interest_nightlife" translatable="false">Nightlife</string>
+
+    <!-- Step 9: Travel — AI Plan Result -->
+    <string name="onboarding_travel_result_title">Your Trip, Planned by AI</string>
+    <string name="onboarding_travel_result_desc">A complete itinerary with hotels, flights, and a day-by-day plan — all generated in seconds.</string>
+    <string name="onboarding_mock_tab_summary" translatable="false">Summary</string>
+    <string name="onboarding_mock_tab_hotels" translatable="false">Hotels</string>
+    <string name="onboarding_mock_tab_flights" translatable="false">Flights</string>
+    <string name="onboarding_mock_tab_plan" translatable="false">Plan</string>
+    <string name="onboarding_mock_hotel_name" translatable="false">Hotel Colosseum View</string>
+    <string name="onboarding_mock_hotel_price" translatable="false">$120/night</string>
+    <string name="onboarding_mock_hotel_rating" translatable="false">4.5</string>
+    <string name="onboarding_mock_flight_route" translatable="false">IST → FCO</string>
+    <string name="onboarding_mock_flight_price" translatable="false">$249</string>
+    <string name="onboarding_mock_flight_time" translatable="false">2h 45m</string>
+    <string name="onboarding_mock_day1" translatable="false">Day 1: Colosseum \u0026 Forum</string>
+    <string name="onboarding_mock_day2" translatable="false">Day 2: Vatican \u0026 Sistine Chapel</string>
+    <string name="onboarding_mock_day3" translatable="false">Day 3: Trastevere Food Tour</string>
+    <string name="onboarding_mock_generating" translatable="false">Generating your plan…</string>
+
+    <!-- Step 10: Location Permission -->
+    <string name="onboarding_location_title">Enable Location</string>
+    <string name="onboarding_location_desc">Allow location access so we can show places near you. Your privacy matters — we only use it for local discovery.</string>
+
+    <!-- Step 11: Notification Permission -->
+    <string name="onboarding_notification_title">Stay in the Loop</string>
+    <string name="onboarding_notification_desc">Get personalized recommendations for nearby places — morning coffee spots, lunch gems, and evening favorites.</string>
+
+    <!-- Onboarding Storyboard -->
+    <string name="onboarding_story_welcome_title">Welcome to NearBy</string>
+    <string name="onboarding_story_welcome_line_1">Find great places around you.</string>
+    <string name="onboarding_story_welcome_line_2">Plan better trips before you go.</string>
+    <string name="onboarding_story_welcome_line_3">One app for both.</string>
+    <string name="onboarding_story_cta_explore">Explore</string>
+    <string name="onboarding_story_cta_continue">Continue</string>
+    <string name="onboarding_story_cta_plan_trip">Plan the trip</string>
+    <string name="onboarding_story_cta_start">Start with NearBy</string>
+    <string name="onboarding_story_paris_title">You\'re in Paris.</string>
+    <string name="onboarding_story_paris_desc">Let\'s find somewhere worth stopping for.</string>
+    <string name="onboarding_story_paris_location" translatable="false">Paris, Le Marais</string>
+    <string name="onboarding_story_paris_search">coffee with good pastries</string>
+    <string name="onboarding_story_chip_coffee">Coffee</string>
+    <string name="onboarding_story_chip_restaurants">Restaurants</string>
+    <string name="onboarding_story_chip_top_rated">Top rated</string>
+    <string name="onboarding_story_chip_quiet">Quiet spot</string>
+    <string name="onboarding_story_paris_scene_cafes">Start with cafes around you.</string>
+    <string name="onboarding_story_paris_scene_restaurants">Change your mind? Switch to restaurants.</string>
+    <string name="onboarding_story_paris_scene_chat">Need something more specific? Ask in chat.</string>
+    <string name="onboarding_story_paris_scene_detail">Open the details before you decide.</string>
+    <string name="onboarding_story_paris_scene_map">Then check the area on the map.</string>
+    <string name="onboarding_story_paris_coffee_one_name" translatable="false">Maison Miel</string>
+    <string name="onboarding_story_paris_coffee_one_address" translatable="false">12 Rue Vieille du Temple</string>
+    <string name="onboarding_story_paris_coffee_two_name" translatable="false">Cafe Marais Corner</string>
+    <string name="onboarding_story_paris_coffee_two_address" translatable="false">8 Rue des Francs Bourgeois</string>
+    <string name="onboarding_story_paris_restaurant_one_name" translatable="false">Bistro Rosette</string>
+    <string name="onboarding_story_paris_restaurant_one_address" translatable="false">21 Rue de Bretagne</string>
+    <string name="onboarding_story_paris_restaurant_two_name" translatable="false">Atelier du Diner</string>
+    <string name="onboarding_story_paris_restaurant_two_address" translatable="false">4 Rue de Turenne</string>
+    <string name="onboarding_story_chat_prompt">Find me a quiet cafe with great pastries</string>
+    <string name="onboarding_story_chat_reply">Try Maison Miel. Calm room, strong coffee, and a pastry menu people save.</string>
+    <string name="onboarding_story_paris_detail_name" translatable="false">Maison Miel</string>
+    <string name="onboarding_story_paris_detail_address" translatable="false">12 Rue Vieille du Temple, Paris</string>
+    <string name="onboarding_story_detail_status_open">Open now</string>
+    <string name="onboarding_story_map_caption">See the area, not just the place.</string>
+    <string name="onboarding_story_paris_footer_line_1">Browse, refine, and decide fast.</string>
+
+    <!-- Interactive onboarding -->
+    <string name="onboarding_demo_choose_title">What would you like to do today?</string>
+    <string name="onboarding_demo_choose_subtitle">Let Nearby explore for you or plan a trip for you.</string>
+    <string name="onboarding_demo_mode_explore_title">Explore nearby</string>
+    <string name="onboarding_demo_mode_explore_subtitle">Ask, see it on the map, save what you like.</string>
+    <string name="onboarding_demo_mode_travel_title">Plan a trip</string>
+    <string name="onboarding_demo_mode_travel_subtitle">A short request is enough for a full plan.</string>
+    <string name="onboarding_demo_explore_prompt_title">Say what you want</string>
+    <string name="onboarding_demo_explore_prompt_subtitle">Nearby instantly finds the places that fit you best.</string>
+    <string name="onboarding_demo_explore_prompt_chip">A quiet coffee place nearby</string>
+    <string name="onboarding_demo_explore_prompt_reply">Moon Roast is just right for you. Quiet, highly rated, and only a short walk away.</string>
+    <string name="onboarding_demo_explore_map_title">See the options on the map</string>
+    <string name="onboarding_demo_explore_map_subtitle">The best places appear on the map, ready to inspect with one tap.</string>
+    <string name="onboarding_demo_explore_save_title">Save what you like</string>
+    <string name="onboarding_demo_explore_save_subtitle">Come back easily later.</string>
+    <string name="onboarding_demo_explore_saved_message">Saved. You can pick up from here anytime.</string>
+    <string name="onboarding_demo_explore_save_hint">Tap Save to keep this place.</string>
+    <string name="onboarding_demo_travel_generate_title">Where do you want to go?</string>
+    <string name="onboarding_demo_travel_generate_subtitle">Let Nearby build a plan for you instantly.</string>
+    <string name="onboarding_demo_travel_prompt_chip">Italy, 5 days</string>
+    <string name="onboarding_demo_travel_loading_title">Your trip is being prepared</string>
+    <string name="onboarding_demo_travel_loading_step_places">Selecting the best places</string>
+    <string name="onboarding_demo_travel_loading_step_days">Planning your days</string>
+    <string name="onboarding_demo_travel_loading_step_route">Creating your route</string>
+    <string name="onboarding_demo_travel_structure_title">Adjust the plan to fit you</string>
+    <string name="onboarding_demo_travel_structure_subtitle">Drag a stop and change the days the way you want.</string>
+    <string name="onboarding_demo_travel_drag_hint">Press and hold the stop, then move it to Day 2.</string>
+    <string name="onboarding_demo_travel_route_title">Everything is ready</string>
+    <string name="onboarding_demo_travel_route_subtitle">Nearby turns your plan into a route you can follow.</string>
+    <string name="onboarding_story_paris_footer_line_2">And when today turns into your next trip, NearBy keeps going.</string>
+    <string name="onboarding_story_bridge_title">From where you are to where you\'re going next.</string>
+    <string name="onboarding_story_bridge_desc">NearBy starts with discovery, then helps build the trip ahead.</string>
+    <string name="onboarding_story_new_york_label" translatable="false">New York</string>
+    <string name="onboarding_story_ny_title">Next stop: New York.</string>
+    <string name="onboarding_story_ny_desc">Set the vibe once. Let NearBy build the trip.</string>
+    <string name="onboarding_story_ny_chip_days">4 days</string>
+    <string name="onboarding_story_ny_chip_budget">Mid budget</string>
+    <string name="onboarding_story_ny_chip_style">Couple</string>
+    <string name="onboarding_story_ny_chip_food">Food</string>
+    <string name="onboarding_story_ny_chip_art">Art</string>
+    <string name="onboarding_story_ny_chip_walkable">Walkable</string>
+    <string name="onboarding_story_tab_plan">Plan</string>
+    <string name="onboarding_story_tab_hotels">Hotels</string>
+    <string name="onboarding_story_tab_flights">Flights</string>
+    <string name="onboarding_story_tab_summary">Summary</string>
+    <string name="onboarding_story_day_one">Day 1: SoHo, High Line, rooftop dinner</string>
+    <string name="onboarding_story_trip_ready">Trip ready</string>
+    <string name="onboarding_story_ny_scene_plan">Set your destination, timing, and style.</string>
+    <string name="onboarding_story_ny_scene_hotels">Check where to stay before you book.</string>
+    <string name="onboarding_story_ny_scene_flights">Compare the best flight options fast.</string>
+    <string name="onboarding_story_ny_scene_summary">See the full trip at a glance.</string>
+    <string name="onboarding_story_hotel_title">Stay close to what you planned</string>
+    <string name="onboarding_story_hotel_desc">Keep hotels near the plan, neighborhood, and pace that fit your trip.</string>
+    <string name="onboarding_story_flight_title">Pick the flight that fits your flow</string>
+    <string name="onboarding_story_flight_desc">Review the best route, timing, and transfer comfort without leaving the trip.</string>
+    <string name="onboarding_story_summary_title">Everything stays in one plan</string>
+    <string name="onboarding_story_summary_desc">Hotels, flights, route, and daily rhythm stay connected in one trip view.</string>
+    <string name="onboarding_story_ny_footer_line_1">One plan. Mapped out.</string>
+    <string name="onboarding_story_ny_footer_line_2">Flights, stays, and daily flow in one place.</string>
+
+    <!-- Login Screen -->
+    <string name="login_eyebrow" translatable="false">Nearby</string>
+    <string name="login_title">Sign in to Nearby</string>
+    <string name="login_subtitle">Use AI to decide where to go, then bring your trip together with hotels, flights, and budget in one place.</string>
+    <string name="login_explore_section_title">Explore mode</string>
+    <string name="login_explore_section_subtitle">3 fast ways to decide where to go.</string>
+    <string name="login_travel_section_title">Travel mode</string>
+    <string name="login_travel_section_subtitle">2 ways to turn an idea into a real trip.</string>
+    <string name="login_feature_explore_ai_title">Ask AI what fits right now</string>
+    <string name="login_feature_explore_ai_desc">Tell the Assistant what you want — get places that actually fit, not random listings.</string>
+    <string name="login_feature_explore_visual_title">Find places from a photo</string>
+    <string name="login_feature_explore_visual_desc">Roam Mode pings you in the background when a place that fits your taste is right around you.</string>
+    <string name="login_feature_explore_detail_title">See the details that help you choose</string>
+    <string name="login_feature_explore_detail_desc">Open or closed, busy or quiet, worth the trip — full place detail before you head out.</string>
+    <string name="login_feature_travel_build_title">Build the trip your way</string>
+    <string name="login_feature_travel_build_desc">Your Discover feed tunes to the city you\'re in and refreshes as you move.</string>
+    <string name="login_feature_travel_bundle_title">See hotels, flights, and budget together</string>
+    <string name="login_feature_travel_bundle_desc">Bookmark the spots you want to come back to — your collection follows you anywhere.</string>
+    <string name="login_sign_in_hint">Sign in once to continue with your places and trips.</string>
+    <string name="login_feature_discover">Discover restaurants, cafes, parks \u0026 more nearby</string>
+    <string name="login_feature_visual_search">Snap a photo \u0026 let AI identify any place</string>
+    <string name="login_feature_save">Save your favorite spots \u0026 access them anytime</string>
+    <string name="login_feature_routes">Create custom routes between multiple places</string>
+    <string name="login_feature_ai">Get personalized trip plans from our travel guide</string>
+    <string name="login_feature_sync">Sync your data securely across all devices</string>
+    <string name="login_sign_in_google">Continue with Google</string>
+    <string name="login_continue_as_guest">Continue as guest</string>
+    <string name="guest_wall_title">Sign in to save</string>
+    <string name="guest_wall_subtitle">Create a free account to keep your places, trips and discoveries.</string>
+    <string name="guest_wall_sign_in">Sign in</string>
+    <string name="guest_wall_dismiss">Not now</string>
+    <string name="profile_guest_title">You\'re a guest</string>
+    <string name="profile_guest_subtitle">Sign in to save places, plan trips and sync across devices.</string>
+    <string name="login_footer">By signing in, you agree to our Privacy Policy and Terms of Service.</string>
+    <string name="login_legal_intro">By continuing you agree to our</string>
+    <string name="login_legal_privacy">Privacy Policy</string>
+    <string name="login_legal_and">and</string>
+    <string name="login_legal_terms">Terms of Service</string>
+    <string name="login_legal_outro"></string>
+
+    <!-- Home Screen -->
+    <string name="home_search_hint_1">Where to?</string>
+    <string name="home_search_hint_2">Searching for coffee?</string>
+    <string name="home_search_hint_3">Find nearby parks...</string>
+    <string name="home_search_hint_4">Best pizza around?</string>
+    <string name="home_search_hint_5">Looking for museums?</string>
+    <string name="home_search_hint_6">Nearby pharmacies?</string>
+    <string name="home_search_hint_7">Gas stations nearby?</string>
+    <string name="home_welcome">Welcome</string>
+    <string name="home_discovery_nearby">%1$s nearby</string>
+    <string name="home_places_searching">Searching nearby places…</string>
+    <string name="home_places_found">+%1$d places</string>
+    <string name="home_finding_nearby">Finding nearby...</string>
+    <string name="home_tap_to_find">Tap to find %1$s places</string>
+    <string name="home_remove_from_saved">Remove from saved</string>
+    <string name="home_category_coffee">Coffee</string>
+    <string name="home_category_restaurants">Restaurants</string>
+    <string name="home_category_parks">Parks</string>
+    <string name="home_category_hotels">Hotels</string>
+    <string name="home_category_attractions">Sights</string>
+    <string name="home_category_recommended">Recommended</string>
+    <string name="category_pharmacy">Pharmacy</string>
+    <string name="category_atm">ATM</string>
+    <string name="category_gas_station">Gas Station</string>
+    <string name="category_hospital">Hospital</string>
+    <string name="category_market">Market</string>
+    <string name="category_parking">Parking</string>
+    <string name="category_restroom">Restroom</string>
+    <string name="category_auto_service">Auto Care</string>
+    <string name="category_camping">Camping</string>
+    <string name="category_bank">Bank</string>
+    <string name="category_museum">Museum</string>
+    <string name="category_art_gallery">Art Gallery</string>
+    <string name="category_library">Library</string>
+    <string name="category_book_store">Bookstore</string>
+    <string name="category_religious_places">Religious Places</string>
+    <string name="category_shopping">Shopping</string>
+    <string name="category_beauty_hair">Beauty</string>
+    <string name="category_spa">Spa</string>
+    <string name="category_bakery">Bakery</string>
+    <string name="category_cinema">Cinema</string>
+    <string name="category_nightlife">Nightlife</string>
+    <string name="category_gym">Gym</string>
+    <string name="category_beach">Beach</string>
+    <string name="category_dog_park">Dog Park</string>
+    <string name="home_category_options">+%1$d options</string>
+
+
+    <!-- Profile Screen -->
+    <string name="profile_title">Profile &amp; Settings</string>
+    <string name="profile_discovery_preferences">DISCOVERY PREFERENCES</string>
+    <string name="profile_distance_unit">Distance Unit</string>
+    <string name="profile_search_radius">Search Radius</string>
+    <string name="profile_app_settings">APP SETTINGS</string>
+    <string name="profile_notifications">Notifications</string>
+    <string name="profile_dark_mode">Dark Mode</string>
+    <string name="profile_home_radius">Discovery Radius</string>
+    <string name="profile_quick_actions">QUICK ACTIONS</string>
+    <string name="profile_stat_conversations">Chats</string>
+    <string name="profile_stat_saved">Saved</string>
+    <string name="profile_stat_trips">Travel</string>
+    <string name="profile_information">INFORMATION</string>
+    <string name="profile_account">ACCOUNT</string>
+    <string name="profile_settings_title">Settings</string>
+    <string name="profile_open_settings">More settings</string>
+    <string name="profile_open_settings_subtitle">Privacy, account and legal options</string>
+    <string name="profile_about">About</string>
+    <string name="profile_version">Version %1$s</string>
+    <string name="profile_feedback">Feedback</string>
+    <string name="profile_restore_purchase">Restore Purchase</string>
+    <string name="profile_restore_success">Purchases restored successfully.</string>
+    <string name="profile_store_unavailable">Store page could not be opened.</string>
+    <string name="profile_privacy_policy">Privacy Policy</string>
+    <string name="profile_terms">Terms of Service</string>
+    <string name="profile_sign_out">Sign Out</string>
+    <string name="feedback_title">Feedback</string>
+    <string name="feedback_subtitle">Share what is working well or what we should improve.</string>
+    <string name="feedback_hint">Write your message here</string>
+    <string name="feedback_send">Send</string>
+    <string name="feedback_success">Thanks, your feedback has been sent.</string>
+    <string name="feedback_pending_message">Feedback sending will be available soon.</string>
+    <string name="profile_sub_active">%1$s subscription active</string>
+    <string name="profile_sub_unlock">Unlock premium features</string>
+    <string name="profile_sub_active_badge">Active</string>
+    <string name="profile_sub_upgrade">Upgrade to Pro</string>
+    <string name="logout_dialog_title">Sign Out</string>
+    <string name="logout_dialog_message">Are you sure you want to sign out?</string>
+    <string name="logout_confirm">Sign Out</string>
+
+    <!-- Delete Account Dialogs -->
+    <string name="delete_account_title">Delete Account?</string>
+    <string name="delete_account_message">This will permanently remove your account, saved places, trips, search history, and all personal data.\n\nThis action cannot be undone.</string>
+    <string name="delete_account_continue">Continue</string>
+    <string name="delete_account_final_title">Are you absolutely sure?</string>
+    <string name="delete_account_final_message">All your data will be permanently deleted from our servers. You will not be able to recover your account or any associated data after this step.</string>
+    <string name="delete_account_confirm">Delete My Account</string>
+    <string name="delete_account_deleting">Deleting account…</string>
+    <string name="delete_account_error">Failed to delete account. Please try again.</string>
+
+    <!-- Saved Screen -->
+    <string name="saved_places_title">Saved Places</string>
+    <string name="saved_empty_title">No Saved Places</string>
+    <string name="saved_empty_desc">Start exploring and save places\nyou want to remember</string>
+    <string name="saved_explore_button">Explore Places</string>
+
+    <!-- Routes Screen -->
+    <string name="routes_title">My Routes</string>
+    <string name="routes_new_button">New Route</string>
+    <string name="routes_empty_title">No Saved Routes</string>
+    <string name="routes_empty_desc">Create your first custom route\nand explore the city</string>
+    <string name="routes_create_button">Create New Route</string>
+    <string name="routes_stops_badge">STOPS</string>
+
+    <!-- Search Screen -->
+    <string name="search_where_explore">Where do you want to explore?</string>
+    <string name="search_use_current_location">Use my current location</string>
+    <string name="search_locations">LOCATIONS</string>
+    <string name="search_recent">RECENT SEARCHES</string>
+    <string name="search_clear_all">Clear all</string>
+    <string name="search_places_title">Discover Nearby</string>
+    <string name="search_places_hint">Coffee shops, restaurants...</string>
+    <string name="search_list_view">List View</string>
+    <string name="search_map_view">Map View</string>
+    <string name="search_filters">Filters</string>
+    <string name="search_region_title">Search Area</string>
+    <string name="search_nearby_location_label">Explore near %1$s</string>
+    <string name="search_quick_filters">QUICK FILTERS</string>
+    <string name="search_apply_filters">Apply Filters</string>
+    <string name="search_view_details">View Details</string>
+    <string name="search_sort_by">SORT BY</string>
+    <string name="search_sort_distance">Nearest</string>
+    <string name="search_sort_rating">Highest Rated</string>
+    <string name="search_sort_relevance">Relevance</string>
+    <string name="search_max_distance">MAX DISTANCE</string>
+    <string name="search_browse_category">Browse by Category</string>
+    <string name="search_no_places_found">No places found</string>
+    <string name="search_no_places_desc">Try adjusting your search or filters</string>
+    <string name="search_found_n_places">Found %1$d places near you</string>
+    <string name="search_selected_location">Selected Location</string>
+    <string name="search_searching_around">Searching around here</string>
+    <string name="search_reviews_count">(%1$s reviews)</string>
+
+    <!-- Place Detail (redesigned, unified) -->
+    <string name="place_detail_field_address">Address</string>
+    <string name="place_detail_field_phone">Phone</string>
+    <string name="place_detail_field_price">Price</string>
+    <string name="place_detail_field_cuisine">Cuisine</string>
+    <string name="place_status_closed">Closed</string>
+    <string name="place_detail_analysis_more">See detailed analysis</string>
+    <string name="place_detail_analysis_less">Show less</string>
+    <string name="place_detail_analysis_title">NearBy Analysis</string>
+    <string name="place_detail_insights_title">Highlighted insights</string>
+    <string name="place_detail_why_title">Why it might suit you</string>
+    <string name="place_detail_amenities_title">Amenities</string>
+    <string name="place_detail_practical_title">Practical info</string>
+    <string name="place_detail_sources_title">Sources</string>
+    <string name="place_detail_ratings_count">%1$s ratings</string>
+    <string name="place_detail_score_value">%1$s/10</string>
+    <string name="place_detail_category_label">Category</string>
+
+    <!-- Place Details -->
+    <string name="place_details_photo_description">%1$s photo %2$d</string>
+    <string name="place_details_free_wifi">Free Wi-Fi</string>
+    <string name="place_details_website">Website</string>
+    <string name="place_details_share_chooser">Share place</string>
+    <string name="place_details_add_to_route">Add to Route</string>
+    <string name="place_details_hours_not_available">Hours not available</string>
+    <string name="place_details_what_people_say">What people say</string>
+    <string name="place_details_reviews">reviews</string>
+    <string name="place_details_reviews_with_count">(%1$s reviews)</string>
+    <string name="place_details_rating_breakdown">Rating Breakdown</string>
+    <string name="saved">Saved</string>
+
+
+    <!-- Explore Category -->
+    <string name="explore_category_discover">Discover</string>
+    <string name="explore_category_top_rated">Highest Rated</string>
+    <string name="explore_category_empty">No %1$s found nearby</string>
+    <string name="explore_category_empty_desc">Try changing your filters or searching in another area.</string>
+
+    <!-- Route Planner -->
+    <string name="route_planner_create_title">Create Route</string>
+    <string name="route_planner_set_anchor">Set an anchor</string>
+    <string name="route_planner_search_hint">Search city, neighborhood..</string>
+    <string name="route_planner_select_places">Select Places</string>
+    <string name="route_planner_selected_badge">SELECTED</string>
+    <string name="route_planner_select_category_prompt">Select a category to start</string>
+    <string name="route_planner_review_title">Review Route</string>
+    <string name="route_planner_fine_tune">Fine-tune route</string>
+    <string name="route_planner_name_hint">Route Name</string>
+    <string name="route_planner_unnamed_place">Unnamed Place</string>
+    <string name="route_planner_save_button">Save Route</string>
+    <string name="close">Close</string>
+
+    <string name="distance_unit_kilometers">Kilometers</string>
+    <string name="distance_unit_miles">Miles</string>
+    <string name="optimization_fastest">Fastest</string>
+    <string name="optimization_open_now">Open Now Priority</string>
+    <string name="optimization_shortest">Shortest Distance</string>
+
+    <!-- Route Tags -->
+    <string name="tag_food">Food</string>
+    <string name="tag_walking">Walking</string>
+    <string name="tag_nature">Nature</string>
+    <string name="tag_shopping">Shopping</string>
+    <string name="tag_business">Business</string>
+    <string name="tag_nightlife">Nightlife</string>
+    <string name="tag_culture">Culture</string>
+    <string name="tag_sports">Sports</string>
+
+    <!-- Travel Modes -->
+    <string name="travel_mode_walking">Walking</string>
+    <string name="travel_mode_driving">Driving</string>
+    <string name="travel_mode_transit">Public Transit</string>
+
+    <!-- Amenities -->
+    <string name="amenity_electricity">Electricity</string>
+    <string name="amenity_water">Water</string>
+    <string name="amenity_wifi">Wi-Fi</string>
+    <string name="amenity_toilet">Toilet</string>
+    <string name="amenity_shower">Shower</string>
+    <string name="amenity_fire">Fire Pit</string>
+    <string name="amenity_parking">Parking</string>
+    <string name="amenity_market">Market</string>
+    <string name="amenity_dogs_allowed">Dogs Allowed</string>
+    <string name="amenity_wheelchair">Wheelchair Accessible</string>
+    <string name="amenity_vegetarian">Vegetarian</string>
+    <string name="amenity_outdoor_seating">Outdoor Seating</string>
+    <string name="amenity_kids_friendly">Kid Friendly</string>
+
+    <!-- Location Selector -->
+    <string name="location_selector_title">Select Location</string>
+    <string name="location_selector_search_placeholder">Search location...</string>
+    <string name="location_selector_use_current">Use my current location</string>
+    <string name="location_selector_or">or</string>
+    <string name="location_selector_select_country">Select Country</string>
+    <string name="location_selector_select_city">Select City</string>
+    <string name="location_selector_confirm">Confirm</string>
+    <string name="location_selector_pick_on_map">Select on map</string>
+    <string name="location_selector_pick_on_map_desc">Drag the map to pick a location</string>
+    <string name="map_picker_confirm">Confirm Location</string>
+    <string name="map_picker_loading">Searching…</string>
+    <string name="map_picker_unknown_location">Unknown Location</string>
+    <string name="location_default_name">Istanbul (Default)</string>
+    <string name="location_permission_rationale_title">Location Permission Required</string>
+    <string name="location_permission_rationale_message">To show places near you, we need access to your location.</string>
+    <string name="location_services_rationale_title">Location Services Disabled</string>
+    <string name="location_services_rationale_message">Please enable location services in your device settings.</string>
+    <string name="location_permission_denied_permanently_title">Permission Permanently Denied</string>
+    <string name="location_permission_denied_permanently_message">Location permission is permanently denied. Please enable it in app settings to use your current location.</string>
+    <string name="location_permission_open_settings">Open App Settings</string>
+
+    <!-- Home Sort -->
+    <string name="home_sort_title">Sort Places</string>
+    <string name="home_sort_by_rating">BY RATING</string>
+    <string name="home_sort_rating_desc">Highest rated first</string>
+    <string name="home_sort_rating_asc">Lowest rated first</string>
+    <string name="home_sort_by_distance">BY DISTANCE</string>
+    <string name="home_sort_distance_asc">Nearest first</string>
+    <string name="home_sort_distance_desc">Farthest first</string>
+    <string name="home_sort_apply">Apply Changes</string>
+
+    <!-- Empty Places State -->
+    <string name="home_empty_title">No places found nearby</string>
+    <string name="home_empty_radius_desc">Try increasing the search radius to discover more places</string>
+    <string name="home_radius_info_note">Results within this radius may not be exact. For the most accurate distance and route details, use your maps app.</string>
+    <string name="home_empty_location_desc">Or select a different location</string>
+    <string name="home_empty_change_location">Change Location</string>
+
+    <!-- Visual Search -->
+    <string name="visual_search_title">Visual Search</string>
+    <string name="visual_search_select_image_title">Find the Place in Your Photo</string>
+    <string name="visual_search_select_image_desc">Take a photo of a monument, building, or tourist spot — we\'ll find it and show you nearby places!</string>
+    <string name="visual_search_select_button">Select Image</string>
+    <string name="visual_search_analyzing">Searching for this place...</string>
+    <string name="visual_search_analyzing_landmarks">Analyzing image</string>
+    <string name="visual_search_landmarks_found">🎉 We found it!</string>
+    <string name="visual_search_nearby_places">Similar Nearby Spots</string>
+    <string name="visual_search_confidence">Confidence: %1$s</string>
+    <string name="visual_search_location_available">Location available</string>
+    <string name="visual_search_no_landmark_title">Couldn\'t Find a Place</string>
+    <string name="visual_search_no_landmark_desc">We couldn\'t recognize a specific place in this photo. Try taking a clear photo of a famous monument, building, or tourist attraction.</string>
+    <string name="visual_search_try_different">Try Another Photo</string>
+    <string name="visual_search_select_new">Select New Image</string>
+    <string name="visual_search_select_source">Choose Image Source</string>
+    <string name="visual_search_camera">Camera</string>
+    <string name="visual_search_gallery">Gallery</string>
+    <string name="visual_search_camera_desc">Take a new photo</string>
+    <string name="visual_search_gallery_desc">Choose from gallery</string>
+    <string name="visual_search_no_landmark_snackbar">No recognizable landmark found</string>
+    <string name="visual_search_analysis_failed">Analysis failed</string>
+    <string name="visual_search_social_hint">Paste Instagram or TikTok link</string>
+    <string name="visual_search_social_search">Search</string>
+    <string name="visual_search_or_divider">or</string>
+    <string name="visual_search_social_title">Search from Social Media</string>
+    <string name="visual_search_social_desc">Paste an Instagram or TikTok link to find the location</string>
+    <string name="visual_search_social_location">📍 %1$s</string>
+    <string name="visual_search_social_no_location">No location found in this post</string>
+    <string name="visual_search_history_title">Recent Analyses</string>
+    <string name="visual_search_history_subtitle">Open again</string>
+    <string name="visual_search_history_link_badge">LINK</string>
+    <string name="visual_search_history_image_badge">PHOTO</string>
+    <string name="visual_search_status_queued">Analysis queued...</string>
+    <string name="visual_search_status_processing_link">Processing content...</string>
+    <string name="visual_search_status_scanning_visuals">Scanning visual clues...</string>
+    <string name="visual_search_status_analyzing_audio">Analyzing environmental audio...</string>
+    <string name="visual_search_status_matching_database">Matching with global database...</string>
+    <string name="visual_search_status_finalizing">Verifying location details...</string>
+    <string name="visual_search_error_generic">An unexpected error occurred</string>
+    <string name="visual_search_error_file_read">Could not read the file</string>
+    <string name="visual_search_error_link_analysis">Link analysis failed</string>
+    <string name="visual_search_error_no_location">No location found</string>
+    <string name="visual_search_error_timeout">Timeout: Server took too long to respond</string>
+    <string name="visual_search_error_search_failed">Place search failed: %1$s</string>
+    <string name="visual_search_error_no_places">No recognizable places found in this image</string>
+    <string name="visual_search_error_social_no_location">No location information found in this post</string>
+    <string name="visual_search_error_enter_link">Please enter a link</string>
+    <string name="visual_search_powered_by">Powered by VisionAtlas™</string>
+    <string name="visual_search_subtitle_ready">AI-powered location detection</string>
+    <string name="visual_search_subtitle_processing">Processing…</string>
+    <string name="visual_search_subtitle_complete">Analysis complete</string>
+    <string name="visual_search_subtitle_no_results">No results</string>
+    <string name="visual_search_cancel_title">Cancel Analysis?</string>
+    <string name="visual_search_cancel_desc">The AI is still analyzing your image. Are you sure you want to cancel?</string>
+    <string name="visual_search_cancel_yes">Cancel Analysis</string>
+    <string name="visual_search_cancel_no">Continue</string>
+    <!-- Travel Agent Wizard -->
+    <string name="wizard_title_destination">Select Destination</string>
+    <string name="wizard_title_city">Select City</string>
+    <string name="wizard_title_dates">Select Dates</string>
+    <string name="wizard_title_interests">Select Interests</string>
+
+    <string name="wizard_country_title">Where are we going?</string>
+    <string name="wizard_country_subtitle">Search for your destination</string>
+    <string name="wizard_no_countries">No countries available</string>
+
+    <string name="wizard_city_title">Which city?</string>
+    <string name="wizard_no_cities">No cities found</string>
+
+    <string name="wizard_date_title">How many days?</string>
+    <string name="wizard_date_subtitle">We\'ll plan your perfect trip duration</string>
+    <string name="wizard_days_suffix">Days</string>
+
+    <!-- Travel Type Step -->
+    <string name="wizard_title_travel_type">Travel Type</string>
+    <string name="wizard_travel_type_title">Who are you traveling with?</string>
+    <string name="wizard_travel_type_subtitle">This helps us personalize your plan</string>
+    <string name="wizard_travel_solo">Solo</string>
+    <string name="wizard_travel_solo_desc">Independent &amp; flexible</string>
+    <string name="wizard_travel_couple">Couple</string>
+    <string name="wizard_travel_couple_desc">Romantic getaway</string>
+    <string name="wizard_travel_family">Family</string>
+    <string name="wizard_travel_family_desc">Fun for all ages</string>
+    <string name="wizard_travel_friends">Friends</string>
+    <string name="wizard_travel_friends_desc">Group adventure</string>
+    <string name="wizard_children_title">Children\'s ages</string>
+    <string name="wizard_add_child">Add child</string>
+    <string name="wizard_child_age">Age %1$d</string>
+    <string name="wizard_remove_child">Remove</string>
+
+    <!-- Budget Step -->
+    <string name="wizard_title_budget">Budget</string>
+    <string name="wizard_budget_title">What\'s your budget?</string>
+    <string name="wizard_budget_subtitle">We\'ll match recommendations to your budget</string>
+    <string name="wizard_budget_low">Budget</string>
+    <string name="wizard_budget_low_desc">Free attractions, street food, parks</string>
+    <string name="wizard_budget_mid">Mid-Range</string>
+    <string name="wizard_budget_mid_desc">Mix of free &amp; paid, local restaurants</string>
+    <string name="wizard_budget_premium">Premium</string>
+    <string name="wizard_budget_premium_desc">Fine dining, exclusive experiences</string>
+
+    <!-- Pace Step -->
+    <string name="wizard_title_pace">Daily Pace</string>
+    <string name="wizard_pace_title">How do you like to travel?</string>
+    <string name="wizard_pace_subtitle">Set your daily rhythm</string>
+    <string name="wizard_pace_relaxed">Relaxed</string>
+    <string name="wizard_pace_relaxed_desc">2–3 places · Plenty of free time</string>
+    <string name="wizard_pace_moderate">Moderate</string>
+    <string name="wizard_pace_moderate_desc">4–5 places · Balanced day</string>
+    <string name="wizard_pace_intensive">Intensive</string>
+    <string name="wizard_pace_intensive_desc">6–7 places · See as much as possible</string>
+
+    <!-- Transport in Pace step -->
+    <string name="wizard_transport_title">How do you get around?</string>
+    <string name="wizard_transport_walking">Walking</string>
+    <string name="wizard_transport_driving">Car</string>
+    <string name="wizard_transport_public">Public Transit</string>
+    <string name="wizard_transport_mixed">Mixed</string>
+
+    <string name="wizard_interests_title">What do you want to focus on?</string>
+    <string name="wizard_interests_subtitle">Select all that apply.</string>
+    <string name="wizard_create_route">Create Route</string>
+    <string name="wizard_inspire_me">Inspire Me</string>
+    <string name="wizard_inspire_empty">We couldn\'t find inspire destinations right now. Please try again in a moment.</string>
+    <string name="wizard_inspire_flight_price">Flight: %1$s</string>
+
+    <string-array name="wizard_interests_list">
+        <item>🍔 Food &amp; Cafes</item>
+        <item>🏛️ Culture &amp; History</item>
+        <item>🌲 Nature &amp; Parks</item>
+        <item>🛍️ Shopping</item>
+        <item>🎉 Nightlife</item>
+        <item>🎨 Art &amp; Museums</item>
+        <item>🌅 Scenic Views</item>
+        <item>🧘 Wellness &amp; Relax</item>
+        <item>🏖️ Beaches &amp; Waterfront</item>
+        <item>🥂 Fine Dining</item>
+        <item>🚶 Hidden Local Spots</item>
+        <item>⚽ Sports &amp; Activities</item>
+        <item>👨‍👩‍👧‍👦 Family-friendly</item>
+        <item>📸 Instagram spots</item>
+    </string-array>
+
+    <!-- Revision (Phase 2) -->
+    <string name="revision_title">Revise Day</string>
+    <string name="revision_lighten">Lighten</string>
+    <string name="revision_intensify">Add More</string>
+    <string name="revision_change_theme">New Theme</string>
+    <string name="revision_replace">Replace</string>
+    <string name="revision_freeform_hint">Tell AI what to change…</string>
+    <string name="revision_send">Send</string>
+    <string name="revision_in_progress">AI is revising…</string>
+
+    <!-- Assistant (Phase 3) -->
+    <string name="assistant_ask">Ask AI Guide</string>
+    <string name="assistant_hint">Ask anything about this area…</string>
+    <string name="assistant_loading">Getting suggestions…</string>
+    <string name="assistant_close">Close</string>
+
+    <!-- Budget (Phase 4) -->
+    <string name="budget_estimate">Estimate Budget</string>
+    <string name="budget_loading">Calculating costs…</string>
+    <string name="budget_total">Total Estimate</string>
+    <string name="budget_daily_avg">Daily Average</string>
+    <string name="budget_day_title">Day %1$d</string>
+    <string name="budget_tips">Money-Saving Tips</string>
+    <string name="budget_close">Close</string>
+    <string name="chip_budget">Budget</string>
+
+    <!-- Chat -->
+    <string name="chat_title">Chat</string>
+    <string name="chat_empty_hint">Ask me anything about your trip or request changes</string>
+    <string name="chat_input_hint">Ask a question or request a change…</string>
+    <string name="chat_send">Send</string>
+    <string name="chat_view_plan">View Plan</string>
+    <string name="chat_applying_changes">Applying changes…</string>
+
+    <!-- Travel Map Screen -->
+    <string name="travel_plan_your_trip">Plan Your Trip</string>
+    <string name="travel_create_ai_itinerary">Create an AI-powered itinerary for your next adventure</string>
+    <string name="travel_start_planning">Start Planning</string>
+    <string name="travel_tab_plan">Plan</string>
+    <string name="travel_tab_trips">Trips</string>
+    <string name="travel_tab_flights">Flights</string>
+    <string name="travel_tab_hotels">Hotels</string>
+    <string name="travel_tab_search">Search</string>
+    <string name="travel_tab_summary">Summary</string>
+    <string name="travel_toolbar_generating">Creating your plan</string>
+    <string name="travel_toolbar_draft_plan">Draft plan</string>
+    <string name="travel_toolbar_choose_location">Choose location</string>
+    <string name="travel_toolbar_build_route">Build your route</string>
+    <string name="travel_toolbar_organize_trip">Organize your trip</string>
+    <string name="travel_map_create_ai_plan">AI Plan</string>
+    <string name="travel_map_create_manual_plan">Manual Plan</string>
+    <string name="travel_day_number">Day %1$d</string>
+    <string name="travel_trip_to">Trip to %1$s</string>
+    <string name="travel_days_places">%1$d Days • %2$d Places</string>
+    <string name="travel_n_days">%1$d Days</string>
+    <string name="travel_n_places"> • %1$d Places</string>
+    <string name="travel_n_min">%1$d min</string>
+    <string name="travel_approve_plan">Approve Plan – Show on Map</string>
+    <string name="travel_add_suggestion">Add Suggestion</string>
+    <string name="travel_create_plan">Create Plan</string>
+    <string name="travel_saved_trips_empty">Your saved trips will appear here</string>
+    <string name="travel_create_first_trip">Create your first trip to get started!</string>
+    <string name="travel_trips_load_more">Load more (%1$d / %2$d)</string>
+    <string name="travel_trips_loading_more">Loading more…</string>
+    <string name="travel_trips_all_loaded">All %1$d trips loaded</string>
+    <string name="travel_i_have_trips">I have trips already</string>
+    <string name="travel_no_countries">No countries available</string>
+    
+    <!-- Travel Content Descriptions -->
+    <string name="travel_cd_back">Back</string>
+    <string name="travel_cd_discard">Discard</string>
+    <string name="travel_cd_delete_trip">Delete trip</string>
+    <string name="travel_rename_trip">Rename trip</string>
+    <string name="travel_cd_remove">Remove</string>
+    
+    <!-- Travel Error/Toast Messages -->
+    <string name="travel_error_generation_expired">Generation expired or failed</string>
+    <string name="travel_error_generation_failed">Failed to start generation</string>
+    <string name="travel_error_approval_failed">Approval failed</string>
+    <string name="travel_place_removed">Place removed</string>
+    <string name="travel_undo">Undo</string>
+    <string name="travel_regenerating_day">Regenerating day %1$d…</string>
+    <string name="travel_trip_ended">Trip ended and saved to history</string>
+    <string name="travel_load_failed">Failed to load trip</string>
+    <string name="travel_trip_deleted">Trip deleted</string>
+    <string name="travel_delete_failed">Failed to delete trip</string>
+    <string name="travel_trip_duplicated">Trip duplicated as new draft</string>
+    
+    <!-- Travel Generation Steps -->
+    <string name="travel_gen_step1_title">Analyzing Your Preferences</string>
+    <string name="travel_gen_step1_subtitle">Understanding your interests</string>
+    <string name="travel_gen_step2_title">Discovering Hidden Gems</string>
+    <string name="travel_gen_step2_subtitle">Searching for the best spots</string>
+    <string name="travel_gen_step3_title">Mapping Your Journey</string>
+    <string name="travel_gen_step3_subtitle">Finding perfect locations</string>
+    <string name="travel_gen_step4_title">Optimizing Your Route</string>
+    <string name="travel_gen_step4_subtitle">Creating the ideal path</string>
+    <string name="travel_gen_step5_title">Finalizing Your Adventure</string>
+    <string name="travel_gen_step5_subtitle">Almost ready</string>
+    <string name="travel_driving_minutes">🚗 %1$d min</string>
+    <string name="talk_to_the_guide">Talk to the guide</string>
+
+    <!-- Bottom Navigation -->
+    <string name="bottom_nav_discover">Discover</string>
+    <string name="bottom_nav_assistant">Assistant</string>
+    <string name="bottom_nav_scout">Assistant</string>
+    <string name="bottom_nav_search">Search</string>
+    <string name="bottom_nav_saved">Saved</string>
+    <string name="bottom_nav_routes">Routes</string>
+    <string name="bottom_nav_profile">Profile</string>
+    <string name="bottom_nav_travel">Travel</string>
+
+    <!-- Assistant v2 — common surface text. All assistant UI strings live
+         under the `assistant_` prefix so they are easy to spot in i18n
+         audits. -->
+    <string name="assistant_brand_name">Assistant</string>
+    <string name="assistant_status_online">Online</string>
+    <string name="assistant_status_thinking">Typing...</string>
+    <string name="assistant_banner_subtitle">You have a new message</string>
+
+    <!-- Actions -->
+    <string name="assistant_action_back">Back</string>
+    <string name="assistant_action_clear">Clear</string>
+    <string name="assistant_action_retry">Try again</string>
+    <string name="assistant_action_save">Save</string>
+    <string name="assistant_action_saved">Saved</string>
+    <string name="assistant_action_remove">Remove</string>
+    <string name="assistant_action_details">See details</string>
+    <string name="assistant_action_options">Options</string>
+
+    <!-- Sheet header -->
+    <string name="assistant_sheet_expand">Expand</string>
+    <string name="assistant_sheet_collapse">Collapse</string>
+    <string name="assistant_sheet_unread_label">New message</string>
+    <string name="assistant_sheet_options">Options</string>
+    <string name="assistant_clear_chat">Clear chat</string>
+    <string name="day_plan_save">Save to discoveries</string>
+    <string name="day_plan_saved">Saved</string>
+
+    <!-- Top bar (search + location) -->
+    <string name="assistant_topbar_location_placeholder">Location</string>
+    <string name="assistant_topbar_search_placeholder">Search for a place…</string>
+    <string name="assistant_topbar_search_no_results">No results</string>
+    <string-array name="assistant_topbar_search_hints">
+        <item>Galata Tower</item>
+        <item>Coffee in Beyoğlu</item>
+        <item>Museum nearby</item>
+        <item>Karaköy restaurant</item>
+        <item>Historic spots</item>
+        <item>Seaside walk</item>
+    </string-array>
+
+    <!-- Map CTA -->
+    <string name="assistant_show_on_map">Show on map</string>
+    <string name="assistant_show_on_map_with_count">Show on map (%1$d)</string>
+    <string name="assistant_load_more_markers">Suggest more</string>
+
+    <!-- Favoriler / koleksiyon listeleri -->
+    <string name="assistant_collections_load_failed">Couldn\'t load collections</string>
+    <string name="assistant_list_load_failed">Couldn\'t load list</string>
+    <string name="assistant_collection_empty">No places yet</string>
+    <string name="assistant_place_count">%1$d places</string>
+
+    <string name="assistant_empty_saved_title">No saved places yet</string>
+    <string name="assistant_empty_saved_body">Bookmark the assistant\'s suggestions and they\'ll collect here.</string>
+    <string name="assistant_empty_chat_history_title">No chat history yet</string>
+    <string name="assistant_empty_chat_history_body">Places suggested while you chat will gather here.</string>
+    <string name="assistant_empty_recently_viewed_title">No visited places yet</string>
+    <string name="assistant_empty_recently_viewed_body">A place shows up here once you open its details.</string>
+    <string name="assistant_empty_action_discover">Explore with assistant</string>
+
+    <!-- Travel placeholder tab -->
+    <string name="assistant_travel_empty_headline">Coming soon</string>
+    <string name="assistant_travel_empty_body">The assistant will plan your trips from this tab too. For now, continue from Discover.</string>
+    <string name="assistant_travel_empty_pill">Your past trips are collected in your profile.</string>
+
+    <!-- v2 Travel entry (assistant) -->
+    <string name="travel_v2_greeting_named">Hi %1$s, where to?</string>
+    <string name="travel_v2_greeting_generic">Where to next?</string>
+    <string name="travel_v2_subtitle">Plan a trip with the assistant or revisit one you\'ve already saved.</string>
+    <string name="travel_v2_new_section">New trip</string>
+    <string name="travel_v2_existing_section">Past trips</string>
+    <string name="travel_v2_auto_title">Plan it for me</string>
+    <string name="travel_v2_auto_subtitle">Tell me about the trip and I\'ll build the itinerary.</string>
+    <string name="travel_v2_manual_title">Plan it myself</string>
+    <string name="travel_v2_manual_subtitle">Pick the places day by day.</string>
+    <string name="travel_v2_coming_soon">Coming soon</string>
+    <string name="travel_v2_existing_title">See my trips</string>
+    <string name="travel_v2_existing_subtitle">Open something you\'ve already planned.</string>
+
+    <!-- Events card -->
+    <string name="assistant_event_ticket_default">Ticket</string>
+
+    <!-- Suggestion chips above the chat input on first-touch -->
+    <string-array name="assistant_starter_chips">
+        <item>What can I do nearby?</item>
+        <item>Dinner suggestion</item>
+        <item>Find an open cafe</item>
+        <item>Any events this week?</item>
+        <item>Plan my day</item>
+    </string-array>
+
+    <!-- Category chip labels reuse v1's existing `home_category_*` /
+         `category_*` keys (Mert: "bazıları zaten var, boşuna ekleme").
+         See AssistantCategoryBar.kt for the wiring. -->
+
+
+    <!-- App Mode Switcher -->
+    <string name="mode_discover">Discover</string>
+    <string name="mode_travel">Travel</string>
+
+    <!-- Swipe Deck -->
+    <string name="swipe_section_title">Explore &amp; Discover</string>
+    <string name="swipe_section_subtitle">Swipe right to save, left to skip</string>
+    <string name="swipe_saved">Saved!</string>
+    <string name="swipe_skipped">Skipped</string>
+    <string name="swipe_no_more">No more places to discover</string>
+    <string name="swipe_loading">Finding places for you…</string>
+    <string name="swipe_error">Could not load places</string>
+    <string name="swipe_save_label">SAVE</string>
+    <string name="swipe_skip_label">SKIP</string>
+    <string name="swipe_retry">Retry</string>
+    <string name="swipe_onboarding_title">Discover New Places</string>
+    <string name="swipe_onboarding_description">Swipe right to save places you love.\nSwipe left to skip.\nYou have 10 cards per day!</string>
+    <string name="swipe_onboarding_start">Let\'s Go!</string>
+    <string name="swipe_daily_limit_title">Daily Limit Reached</string>
+    <string name="swipe_daily_limit_desc">You\'ve used all 10 swipes for today.\nCome back tomorrow for more!</string>
+    <string name="swipe_all_done_title">All Done!</string>
+    <string name="swipe_all_done_desc">You swiped through %1$d places. Nice exploring!</string>
+    <string name="swipe_home_card_title">Discover Places</string>
+    <string name="swipe_home_card_desc">Swipe to explore nearby spots</string>
+    <string name="swipe_deck_discover_for_you">DISCOVER FOR YOU</string>
+    <string name="swipe_deck_building_taste_map">BUILDING YOUR TASTE MAP</string>
+    <string name="swipe_deck_preview_bullet">• %1$s</string>
+    <string name="swipe_deck_ready_empty_desc">Similar but new places are waiting for you.</string>
+    <string name="swipe_deck_not_ready_empty_desc">We’re building your taste profile from the places you saved and viewed.</string>
+    <string name="swipe_deck_taste_signals">%1$d taste signals</string>
+    <string name="swipe_deck_signals_collected">%1$d signals collected</string>
+
+    <!-- Paywall Screen -->
+    <string name="paywall_processing">Processing…</string>
+    <string name="paywall_loading_offers">Loading offers…</string>
+    <string name="paywall_title">Explore Unlimited</string>
+    <string name="paywall_brand">NearBy Pro</string>
+    <string name="paywall_subtitle">Get unlimited access to the travel guide,\nvisual search and more.</string>
+    <string name="paywall_plan_monthly">MONTHLY</string>
+    <string name="paywall_plan_yearly">YEARLY</string>
+    <string name="paywall_period_month">/mo</string>
+    <string name="paywall_period_year">/yr</string>
+    <string name="paywall_standard">Standard</string>
+    <string name="paywall_save_badge">50%% Off</string>
+    <string name="paywall_best_value">BEST VALUE</string>
+    <string name="paywall_priority">Priority</string>
+    <string name="paywall_unlimited">Unlimited</string>
+    <string name="paywall_cta_yearly">START WITH YEARLY PLAN</string>
+    <string name="paywall_cta_monthly">START WITH MONTHLY PLAN</string>
+    <string name="paywall_terms">Terms of Use</string>
+    <string name="paywall_privacy">Privacy Policy</string>
+    <string name="paywall_restore">Restore</string>
+    <string name="paywall_features_title">What you get with Pro:</string>
+    <string name="paywall_feature_ai_guide">Travel Guide</string>
+    <string name="paywall_feature_visual_search">Visual Search</string>
+    <string name="paywall_feature_travel_planner">Travel Planner</string>
+    <string name="paywall_feature_unlimited_save">Unlimited Saves</string>
+    <string name="paywall_feature_priority_support">Priority Support</string>
+    <string name="paywall_feature_no_ads">Ad-Free Experience</string>
+    <string name="paywall_upsell_title">Discover More</string>
+    <string name="paywall_upsell_subtitle">Unlock all places with Pro</string>
+    <string name="paywall_upsell_search_title">Go Premium</string>
+    <string name="paywall_upsell_search_subtitle">Unlimited searches, no ads \u0026 more</string>
+    <string name="paywall_error_package_not_found">Package not found. Please try again.</string>
+    <string name="paywall_error_purchase">Purchase error: %1$s</string>
+    <string name="paywall_error_no_subscription">No active subscription found.</string>
+    <string name="paywall_error_restore">Restore error: %1$s</string>
+    <!-- Paywall v2 (redesign) -->
+    <string name="paywall_headline">Unlock NearBy Pro</string>
+    <string name="paywall_subtitle2">Your all-access pass to smarter travel and unforgettable discoveries.</string>
+    <string name="paywall_feat_ai_chat">Unlimited AI assistant chat</string>
+    <string name="paywall_feat_trip">Unlimited multi-day trip planning</string>
+    <string name="paywall_feat_flight">Flight search</string>
+    <string name="paywall_feat_hotel">Hotel search</string>
+    <string name="paywall_feat_guides">Unlimited AI place guides</string>
+    <string name="paywall_feat_roam">Continuous live discovery</string>
+    <string name="paywall_feat_saves">Unlimited saved places</string>
+    <string name="paywall_feat_no_ads">No ads, ever</string>
+    <string name="paywall_feat_3d_map">3D map view</string>
+    <string name="paywall_badge_soon">Soon</string>
+    <string name="paywall_social_proof">Travelers love exploring more with NearBy Pro.</string>
+    <string name="paywall_weekly_title">Weekly</string>
+    <string name="paywall_yearly_title">Yearly</string>
+    <string name="paywall_billed_weekly">Billed every week</string>
+    <string name="paywall_billed_yearly">Billed once a year</string>
+    <string name="paywall_per_week">/week</string>
+    <string name="paywall_per_year">/year</string>
+    <string name="paywall_best_value_label">Best value</string>
+    <string name="paywall_save_percent">Save %1$d%%</string>
+    <string name="paywall_trial_badge">%1$d-day free trial</string>
+    <string name="paywall_trial_line">%1$d days free, then %2$s/week</string>
+    <string name="paywall_cta_trial">Start free trial</string>
+    <string name="paywall_cta_subscribe">Subscribe</string>
+    <string name="paywall_restore_purchases">Restore purchases</string>
+    <string name="paywall_auto_renew">After your free trial, the subscription auto-renews.\nCancel anytime in Google Play.</string>
+    <string name="paywall_auto_renew_no_trial">The subscription auto-renews.\nCancel anytime in Google Play.</string>
+    <string name="paywall_cancel_anytime">Cancel anytime</string>
+    <!-- Profile subscription card -->
+    <string name="profile_sub_upgrade_title">Upgrade to NearBy Pro</string>
+    <string name="profile_sub_upgrade_desc">Unlimited chat, trips, flights &amp; hotels and more.</string>
+    <string name="profile_sub_upgrade_cta">Upgrade</string>
+    <string name="profile_sub_active_desc">You have full access to all Pro features.</string>
+    <string name="pro_badge_label">PRO</string>
+    <string name="chat_limit_reached_upgrade">Daily limit reached · Upgrade to Pro</string>
+    <string name="login_welcome_toast">Welcome to NearBy</string>
+
+    <!-- Language Selection -->
+    <string name="profile_language">Language</string>
+    <string name="language_selection_title">Language</string>
+    <string name="language_apply">Apply</string>
+    <string name="language_english">English</string>
+    <string name="language_turkish">Türkçe</string>
+    <string name="language_german">Deutsch</string>
+    <string name="language_italian">Italiano</string>
+    <string name="language_french">Français</string>
+    <string name="language_russian">Русский</string>
+    <string name="language_portuguese">Português</string>
+    <string name="language_spanish">Español</string>
+
+    <!-- Place Details - Reviews/Contact/Hours -->
+    <string name="nearby_restaurants">Nearby Restaurants</string>
+    <string name="nearby_attractions">Nearby Attractions</string>
+    <string name="place_details_reviews_title">Reviews</string>
+    <string name="premium_reviews_overlay">Upgrade to Pro\nto see reviews</string>
+    <string name="place_details_n_reviews">%1$d reviews</string>
+    <string name="place_details_contact">Contact</string>
+    <string name="place_details_opening_hours">Opening Hours</string>
+    <string name="place_details_service_options">Service Options</string>
+    <string name="place_details_photos_title">Photos</string>
+    <string name="place_details_popular_times">Popular Times</string>
+    <string name="place_details_open_now">Open now</string>
+
+    <!-- Travel Map Screen -->
+    <string name="travel_could_not_open_maps">Could not open maps</string>
+    <string name="travel_cancel_dialog_title">Operation in Progress</string>
+    <string name="travel_cancel_dialog_message">Route planning is currently in progress. Do you want to cancel?</string>
+    <string name="travel_cancel_dialog_confirm">Yes, Cancel</string>
+    <string name="travel_cancel_dialog_dismiss">No, Continue</string>
+    <string name="travel_open_in_maps">Open in Maps</string>
+
+    <!-- Travel - Flights & Hotels -->
+    <string name="travel_flights_empty">No flights found for this trip</string>
+    <string name="travel_flights_empty_hint">Flights will appear when available</string>
+    <string name="travel_hotels_empty">No hotels found for this trip</string>
+    <string name="travel_hotels_empty_hint">Hotels will appear when available</string>
+    <string name="travel_hotel_per_night">per night</string>
+    <string name="travel_hotel_total_price">%1$s total</string>
+    <string name="travel_hotel_nights_compact">x%1$d nights</string>
+    <string name="travel_view_book">View &amp; Book</string>
+    <string name="travel_flight_duration">%1$dh %2$dm</string>
+    <string name="travel_flight_nonstop">Nonstop</string>
+    <string name="travel_flight_1stop">1 stop</string>
+    <string name="travel_flight_stops">%1$d stops</string>
+    <string name="travel_select_flight">Select flight</string>
+    <string name="travel_select_hotel">Select hotel</string>
+    <string name="travel_selected">Selected</string>
+    <string name="travel_dialog_select">Select</string>
+    <string name="travel_dialog_cancel">Cancel</string>
+    <string name="travel_flights_empty_adjust_hint">Try adjusting your dates or route.</string>
+    <string name="travel_flight_search_title">Search Flights</string>
+    <string name="travel_flight_search_subtitle">Pick your route, timing, and filters before we fetch results.</string>
+    <string name="travel_flight_trip_type">Trip type</string>
+    <string name="travel_flight_one_way">One-way</string>
+    <string name="travel_flight_round_trip">Round-trip</string>
+    <string name="travel_flight_multi_city">Multi-city</string>
+    <string name="travel_flight_segments">Segments</string>
+    <string name="travel_flight_add_segment">Add segment</string>
+    <string name="travel_flight_from">From</string>
+    <string name="travel_flight_to">To</string>
+    <string name="travel_flight_departure">Departure</string>
+    <string name="travel_flight_return">Return</string>
+    <string name="travel_flight_date">Date</string>
+    <string name="travel_flight_times">Times</string>
+    <string name="travel_flight_travel_class">Travel class</string>
+    <string name="travel_flight_class_economy">Economy</string>
+    <string name="travel_flight_class_premium">Premium</string>
+    <string name="travel_flight_class_business">Business</string>
+    <string name="travel_flight_class_first">First</string>
+    <string name="travel_flight_sort_by">Sort by</string>
+    <string name="travel_flight_sort_top">Top</string>
+    <string name="travel_flight_sort_price">Price</string>
+    <string name="travel_flight_sort_duration">Duration</string>
+    <string name="travel_flight_sort_departure">Departure</string>
+    <string name="travel_flight_sort_arrival">Arrival</string>
+    <string name="travel_flight_localization">Localization</string>
+    <string name="travel_flight_language">Language</string>
+    <string name="travel_flight_country">Country</string>
+    <string name="travel_flight_currency">Currency</string>
+    <string name="travel_flight_passengers_title">Passengers</string>
+    <string name="travel_flight_passengers_subtitle">Adjust the traveler mix before searching.</string>
+    <string name="travel_flight_adults">Adults</string>
+    <string name="travel_flight_children">Children</string>
+    <string name="travel_flight_infants_in_seat">Infants in seat</string>
+    <string name="travel_flight_infants_on_lap">Infants on lap</string>
+    <string name="travel_flight_search_button">Search flights</string>
+    <string name="travel_flight_current_search_title">Current search</string>
+    <string name="travel_flight_current_search_subtitle">Results are tied to this route and filter set.</string>
+    <string name="travel_flight_multi_city_route">Multi-city route</string>
+    <string name="travel_flight_any_stops">Any stops</string>
+    <string name="travel_flight_2plus_stops">2+ stops</string>
+    <string name="travel_flight_max_price_chip">Max %1$s</string>
+    <string name="travel_flight_edit_search">Edit search</string>
+    <string name="travel_flights_mode_auto">Tailored for you</string>
+    <string name="travel_flights_mode_manual">Manual search</string>
+    <string name="travel_flight_open_booking">Open booking</string>
+    <string name="travel_flight_segment_title">Segment %1$d</string>
+    <string name="travel_flight_remove_segment">Remove segment</string>
+    <string name="travel_flight_searching_airports">Searching airports…</string>
+    <string name="travel_flight_airport_placeholder">Search airport or city</string>
+    <string name="travel_flight_filter_stops">Stops</string>
+    <string name="travel_flight_filter_max_price">Max price</string>
+    <string name="travel_flight_filter_airlines">Airlines</string>
+    <string name="travel_flight_route_details">Route details</string>
+    <string name="travel_flight_layover_in">Layover in %1$s • %2$s</string>
+    <string name="travel_flight_airport_fallback">airport</string>
+    <string name="travel_flight_overnight">Overnight</string>
+    <string name="travel_flight_emissions_vs_typical">Emissions %1$s vs typical</string>
+    <string name="travel_flight_emissions_mass">Emissions %1$s</string>
+    <string name="travel_flight_date_range">%1$s to %2$s</string>
+    <string name="travel_flight_segments_count">%1$d segments</string>
+    <string name="travel_flight_date_flexible">Date flexible</string>
+    <string name="travel_flight_traveler_single">1 traveler</string>
+    <string name="travel_flight_travelers_plural">%1$d travelers</string>
+    <string name="travel_action_decrease">Decrease</string>
+    <string name="travel_action_increase">Increase</string>
+    <string name="travel_summary_title">Your travel summary</string>
+    <string name="travel_summary_ready">Trip summary</string>
+    <string name="travel_summary_pick_items">Choose your flight and hotel to complete your itinerary</string>
+    <string name="travel_summary_flight">Flight</string>
+    <string name="travel_summary_transfer">Arrival transfer</string>
+    <string name="travel_summary_stay">Stay</string>
+    <string name="travel_summary_select_flight">Select a flight to continue your itinerary</string>
+    <string name="travel_summary_select_hotel">Select a hotel for your stay</string>
+    <string name="travel_summary_select_hotel_first">Select a hotel to calculate your arrival flow</string>
+    <string name="travel_summary_transfer_hint">From airport to %1$s</string>
+    <string name="travel_summary_transfer_loading">Calculating airport to hotel transfer…</string>
+    <string name="travel_summary_transfer_value">%1$s → %2$s • %3$s • %4$s</string>
+
+    <!-- Travel - Place List Item -->
+    <string name="travel_visited">Visited</string>
+    <string name="travel_mark_visited">Mark as visited</string>
+    <string name="travel_remove_from_route">Remove from route</string>
+    <string name="options">Options</string>
+
+    <!-- Intelligence Card -->
+    <string name="intelligence_report">INTELLIGENCE REPORT</string>
+    <string name="intelligence_high_confidence">HIGH CONFIDENCE</string>
+    <string name="intelligence_rating">Rating</string>
+    <string name="intelligence_ai_grade">AI Grade</string>
+    <string name="intelligence_ai_grade_value">Intelligence</string>
+    <string name="intelligence_visual_pivot_points">VISUAL PIVOT POINTS</string>
+    <string name="intelligence_ai_insights">AI INSIGHTS</string>
+
+    <!-- Login Prompt -->
+    <string name="login_prompt_title">Sign in Required</string>
+    <string name="login_prompt_description">Sign in to access this feature and get the most out of NearBy.</string>
+    <string name="login_prompt_sign_in">Sign In</string>
+    <string name="login_prompt_not_now">Not Now</string>
+    <string name="chat_input_placeholder">Ask something…</string>
+    <string name="scout_empty_title">Imagine it, we’ll find it</string>
+    <string name="scout_empty_description">Describe what you’re looking for in detail\nby speaking or typing.</string>
+    <string name="scout_empty_location_hint">If you don’t mention a location clearly, your selected location, %1$s, will be used.</string>
+    <string name="scout_continue_title">Continue</string>
+    <string name="scout_references_title">References</string>
+    <string name="scout_recommendation_pin_label">I\'d pick this one</string>
+    <string name="scout_recommendation_why_label">Why this one</string>
+    <string name="scout_suggestion_scenic_cafe">Scenic cafe</string>
+    <string name="scout_suggestion_romantic_dinner">Romantic dinner</string>
+    <string name="scout_suggestion_quiet_workspace">Place to work quietly</string>
+    <string name="scout_suggestion_nightlife">Nightlife</string>
+    <string name="scout_photo_pager_index">%1$d/%2$d</string>
+    <string name="scout_rating_count_inline"> (%1$d)</string>
+    <string name="scout_search_error_short">Search error</string>
+    <string name="scout_save_failed">Saving failed</string>
+    <string name="scout_chat_box_title">Assistant</string>
+    <string name="scout_chat_box_empty_title">No chats yet</string>
+    <string name="scout_chat_box_empty_description">You don’t have a conversation yet. Start chatting with Assistant to discover places and get recommendations.</string>
+    <string name="scout_chat_box_create_button">Create new chat</string>
+    <string name="scout_chat_box_previous_chats">Previous chats</string>
+    <string name="scout_chat_box_no_messages">No messages yet</string>
+    <string name="scout_chat_box_edit_title">Edit chat</string>
+    <string name="scout_chat_box_title_label">Title</string>
+    <string name="scout_chat_box_update_title_button">Update title</string>
+    <string name="scout_chat_box_delete_button">Delete chat</string>
+    <string name="scout_chat_box_create_failed">Could not create chat</string>
+    <string name="scout_chat_box_update_failed">Could not update chat</string>
+    <string name="scout_chat_box_delete_failed">Could not delete chat</string>
+    <string name="scout_chat_box_subtitle_count">%1$d conversations</string>
+    <string name="scout_chat_box_subtitle_count_one">1 conversation</string>
+    <string name="scout_chat_box_subtitle_empty">Ready when you are</string>
+    <string name="scout_chat_box_section_today">Today</string>
+    <string name="scout_chat_box_section_yesterday">Yesterday</string>
+    <string name="scout_chat_box_section_this_week">Last 7 days</string>
+    <string name="scout_chat_box_section_older">Earlier</string>
+    <string name="scout_chat_box_options_title">Conversation options</string>
+    <string name="scout_chat_box_save_button">Save</string>
+    <string name="scout_chat_box_empty_hint">Find a café, plan a weekend — just ask.</string>
+
+    <!-- Events -->
+    <string name="events_home_card_title">Don\'t Miss Nearby Events</string>
+    <string name="events_home_card_desc">Discover what\'s happening around you</string>
+    <string name="events_home_card_badge">Live Nearby</string>
+    <string name="events_home_card_city">Around %1$s</string>
+    <string name="events_home_card_cta">Explore now</string>
+    <string name="events_home_card_count">%1$d picks</string>
+    <string name="events_screen_title">Events</string>
+    <string name="events_screen_subtitle">Curated around %1$s</string>
+    <string name="events_screen_count">%1$d events available</string>
+    <string name="events_screen_page">%1$d / %2$d</string>
+    <string name="events_empty">No events found for this area</string>
+    <string name="events_empty_hint">Try another city or check back later.</string>
+    <string name="events_tickets">Tickets</string>
+    <string name="events_about_title">About this event</string>
+    <string name="event_details_button">View Event Details</string>
+    <string name="navigate_back">Back</string>
+    <string name="travel_entry_topbar_title">Plan Your Trip</string>
+    <string name="travel_entry_eyebrow">Choose your flow</string>
+    <string name="travel_entry_greeting_prefix">Hello</string>
+    <string name="travel_entry_greeting_suffix">, how would you like to start your trip?</string>
+    <string name="travel_entry_title">How do you want to start this trip?</string>
+    <string name="travel_entry_description">Choose the fastest way to start and continue with the flow that fits you.</string>
+    <string name="travel_entry_section_title">Start options</string>
+    <string name="travel_entry_auto_title">Create for me</string>
+    <string name="travel_entry_auto_description">Answer a few questions and get a ready trip built around your destination and style.</string>
+    <string name="travel_entry_auto_badge">Recommended</string>
+    <string name="travel_entry_manual_title">I’ll create it myself</string>
+    <string name="travel_entry_manual_description">Choose a point on the map and build your days place by place.</string>
+    <string name="travel_entry_manual_badge">Manual</string>
+    <string name="travel_entry_existing_title">I already have trips</string>
+    <string name="travel_entry_existing_description">Open your saved trips and continue where you left off.</string>
+    <string name="travel_entry_existing_badge">Trips</string>
+    <string name="travel_entry_tap_to_continue">Tap to continue</string>
+    <string name="vision_atlas_home_card_badge">Vision Atlas</string>
+    <string name="vision_atlas_home_card_title">Find the spot from the link</string>
+    <string name="vision_atlas_home_card_desc">Drop an Instagram or TikTok link to uncover the location and discover similar nearby spots.</string>
+    <string name="travel_generation_day_progress_title">Daily progress</string>
+    <string name="travel_generation_day_label">Day %1$d</string>
+    <string name="travel_generation_more_places">+%1$d more</string>
+    <string name="travel_manual_select_day_title">Which day should this be added to?</string>
+    <string name="travel_manual_day_already_added">%1$s (added)</string>
+    <string name="travel_manual_cancel">Cancel</string>
+    <string name="travel_manual_discard_trip_title">Discard trip?</string>
+    <string name="travel_manual_discard_trip_message">You have %1$d places added. Are you sure you want to discard?</string>
+    <string name="travel_manual_discard">Discard</string>
+    <string name="travel_manual_keep_planning">Keep planning</string>
+    <string name="travel_manual_filters_title">Filters</string>
+    <string name="travel_manual_filter_close">Close filters</string>
+    <string name="travel_manual_search_radius_title">Search Radius</string>
+    <string name="travel_manual_categories_title">Categories</string>
+    <string name="travel_manual_apply">Apply</string>
+    <string name="travel_manual_loading_categories">Loading selected categories...</string>
+    <string name="travel_manual_radius_min">1 km</string>
+    <string name="travel_manual_radius_max">50 km</string>
+    <string name="travel_manual_search_placeholder">Search places...</string>
+    <string name="travel_manual_filter_cd">Open filters</string>
+    <string name="travel_manual_trip_default_name">My Trip</string>
+    <string name="travel_manual_trip_summary">%1$d places · %2$d days</string>
+    <string name="travel_manual_no_places_hint">No places yet — tap markers to add</string>
+    <string name="travel_manual_add_day">Add Day</string>
+    <string name="travel_manual_save_trip">Save Trip</string>
+    <string name="travel_manual_places_badge">📋 %1$d Places</string>
+    <string name="travel_manual_close">Close</string>
+    <string name="travel_manual_remove_day_cd">Remove day</string>
+    <string name="travel_manual_drag_reorder_cd">Drag to reorder</string>
+    <string name="travel_manual_remove_place_cd">Remove place</string>
+    <string name="travel_place_search_placeholder">Search places...</string>
+    <string name="travel_place_search_adding_to_day">Adding to: Day %1$d</string>
+    <string name="travel_place_search_optimize_route">Optimize Route</string>
+    <string name="travel_place_search_day_chip">Day %1$d</string>
+    <string name="travel_place_search_no_results">No results found. Try a different search.</string>
+    <string name="travel_place_search_add_to_which_day">Add to which day?</string>
+    <string name="travel_place_search_day_option">Day %1$d — %2$s (%3$d places)</string>
+    <string name="travel_place_search_add_to_trip_cd">Add to trip</string>
+    <string name="travel_manual_form_title">Create Manual Trip</string>
+    <string name="travel_manual_form_description">Plan your own trip by manually searching and adding places.</string>
+    <string name="travel_manual_form_trip_name_label">Trip Name (optional)</string>
+    <string name="travel_manual_form_trip_name_placeholder">e.g. Summer Vacation</string>
+    <string name="travel_manual_form_city_label">City</string>
+    <string name="travel_manual_form_city_placeholder">e.g. Istanbul</string>
+    <string name="travel_manual_form_duration_label">Duration (days)</string>
+    <string name="travel_manual_form_create">Create</string>
+    <string name="travel_manual_form_cancel">Cancel</string>
+    <string name="scout_sources_title">Sources</string>
+    <string name="scout_flights_title">Flights</string>
+    <string name="scout_hotels_title">Hotels</string>
+    <string name="scout_flight_nonstop">Nonstop</string>
+    <string name="scout_flight_1stop">1 stop</string>
+    <string name="scout_flight_stops">%1$d stops</string>
+    <string name="scout_view_offer">View offer</string>
+    <string name="scout_research_title">Researching your request</string>
+    <string name="scout_research_subtitle_loading">Checking sources and organizing the best answer</string>
+    <string name="scout_research_subtitle_done">I checked the sources and organized the final answer</string>
+    <string name="scout_activity_understand_request">Understanding your request</string>
+    <string name="scout_activity_check_location_context">Checking location context</string>
+    <string name="scout_activity_search_places">Searching matching places</string>
+    <string name="scout_activity_rank_results">Ranking the best matches</string>
+    <string name="scout_activity_search_web">Searching the web</string>
+    <string name="scout_activity_review_sources">Reviewing sources</string>
+    <string name="scout_activity_resolve_trip_details">Resolving trip details</string>
+    <string name="scout_activity_search_flights">Searching flights</string>
+    <string name="scout_activity_search_hotels">Searching hotels</string>
+    <string name="scout_activity_request_details">Waiting for missing details</string>
+    <string name="scout_activity_prepare_answer">Preparing the final answer</string>
+    <string name="scout_activity_status_completed">Done</string>
+    <string name="scout_activity_status_active">In progress</string>
+    <string name="scout_activity_status_pending">Pending</string>
+    <string name="scout_activity_status_needs_input">Need details</string>
+    <string name="collection_title_saved">Saved</string>
+    <string name="collection_title_chat_history">Places from chat history</string>
+    <string name="collection_title_recently_viewed">Recently viewed</string>
+    <string name="chip_prompt_hotels">Can you show me hotels nearby?</string>
+    <string name="chip_prompt_camping">Can you show me campsites nearby?</string>
+    <string name="chip_prompt_gas_station">Can you show me gas stations nearby?</string>
+    <string name="chip_prompt_auto_service">Can you show me auto repair shops nearby?</string>
+    <string name="chip_prompt_pharmacy">Can you tell me the nearest on-duty pharmacy?</string>
+    <string name="chip_prompt_atm">Can you show me ATMs nearby?</string>
+    <string name="chip_prompt_bank">Can you show me banks nearby?</string>
+    <string name="chip_prompt_hospital">Can you show me hospitals nearby?</string>
+    <string name="chip_prompt_market">Can you show me markets nearby?</string>
+    <string name="chip_prompt_parking">Can you show me parking lots nearby?</string>
+    <string name="chip_prompt_restroom">Can you show me public restrooms nearby?</string>
+    <string name="chip_prompt_museum">Can you show me museums nearby?</string>
+    <string name="chip_prompt_art_gallery">Can you show me art galleries nearby?</string>
+    <string name="chip_prompt_library">Can you show me libraries nearby?</string>
+    <string name="chip_prompt_book_store">Can you show me bookstores nearby?</string>
+    <string name="chip_prompt_religious_places">Can you show me places of worship nearby?</string>
+    <string name="chip_prompt_restaurants">Can you show me restaurants nearby?</string>
+    <string name="chip_prompt_shopping">Can you show me shopping spots nearby?</string>
+    <string name="chip_prompt_beauty_hair">Can you show me hair salons nearby?</string>
+    <string name="chip_prompt_spa">Can you show me spa centers nearby?</string>
+    <string name="chip_prompt_coffee">Can you show me cafes nearby?</string>
+    <string name="chip_prompt_bakery">Can you show me bakeries nearby?</string>
+    <string name="chip_prompt_attractions">Can you show me attractions nearby?</string>
+    <string name="chip_prompt_beach">Can you show me beaches nearby?</string>
+    <string name="chip_prompt_parks">Can you show me parks nearby?</string>
+    <string name="chip_prompt_dog_park">Can you show me dog parks nearby?</string>
+    <string name="chip_prompt_nightlife">Can you show me nightlife venues nearby?</string>
+    <string name="chip_prompt_cinema">Can you show me cinemas nearby?</string>
+    <string name="chip_prompt_gym">Can you show me gyms nearby?</string>
+    <string name="select_all">Select all</string>
+    <string name="deselect_all">Deselect all</string>
+    <string name="delete_with_count">Delete (%1$d)</string>
+
+    <string name="rec_list_title">Announcements</string>
+    <string name="rec_list_empty_title">No announcements yet</string>
+    <string name="rec_list_empty_body">As you chat with the assistant, we\'ll drop personalized suggestions here in the mornings.</string>
+    <string name="rec_list_error_fetch">Could not load. Pull down to retry.</string>
+    <string name="rec_list_unread_label">%1$d new</string>
+    <string name="rec_detail_back">Back</string>
+    <string name="rec_detail_error_fetch">Could not load this announcement.</string>
+    <string name="rec_places_title_generic">%1$d places we picked for you</string>
+    <string name="rec_places_title_with_location">%1$d places we picked for you in %2$s</string>
+    <string name="rec_places_subtitle">Based on your interest in &#8220;%1$s&#8221;</string>
+    <string name="rec_hotels_title_generic">%1$d hotel suggestions</string>
+    <string name="rec_hotels_title_with_location">%1$d hotel suggestions in %2$s</string>
+    <string name="rec_hotels_subtitle">Based on your interest in &#8220;%1$s&#8221;</string>
+    <string name="rec_flights_title_generic">%1$d flight ideas</string>
+    <string name="rec_flights_title_with_location">%1$d flight ideas to %2$s</string>
+    <string name="rec_flights_subtitle">Based on your interest in &#8220;%1$s&#8221;</string>
+    <string name="rec_profile_card_label">Announcements</string>
+    <string name="rec_perm_dialog_title">Stay in the loop</string>
+    <string name="rec_perm_dialog_body">Turn on notifications so we can ping you with handpicked suggestions in the morning. You can turn this off anytime in settings.</string>
+    <string name="rec_perm_dialog_allow">Allow notifications</string>
+    <string name="rec_perm_dialog_dismiss">Maybe later</string>
+
+    <string name="roam_card_title">Roam Mode</string>
+    <string name="roam_card_subtitle_off">Quietly discover as you wander</string>
+    <string name="roam_card_subtitle_on">Active — %1$d min left · %2$d places found</string>
+    <string name="roam_sheet_title">Start Roaming Mode</string>
+    <string name="roam_sheet_categories_label">Categories (max 3)</string>
+    <string name="roam_sheet_radius_label">Discovery radius</string>
+    <string name="roam_sheet_radius_value">%1$d m</string>
+    <string name="roam_sheet_radius_value_km">%1$.1f km</string>
+    <string name="roam_sheet_duration_label">Duration</string>
+    <string name="roam_sheet_duration_value">%1$d min</string>
+    <string name="roam_sheet_duration_value_hr">%1$d h %2$d min</string>
+    <string name="roam_sheet_notify_label">Notify me as discoveries arrive</string>
+    <string name="roam_sheet_info">We won\'t track you. Your location is used only while the mode is on, and is automatically deleted within 24 hours. You can stop anytime.</string>
+    <string name="roam_sheet_info_learn_more">Learn more</string>
+    <string name="roam_sheet_show_more">Show more</string>
+    <string name="roam_sheet_show_less">Show less</string>
+    <string name="roam_sheet_info_radius_title">Discovery radius</string>
+    <string name="roam_sheet_info_radius_body">As you walk, we look for places within this distance from where you are right now. A wider radius surfaces more options; a tighter one keeps things truly nearby.</string>
+    <string name="roam_sheet_info_duration_title">Duration</string>
+    <string name="roam_sheet_info_duration_body">How long the mode stays on. We\'ll stop on our own when the time is up, or you can stop early anytime.</string>
+    <string name="roam_sheet_info_ok">Got it</string>
+    <string name="roam_sheet_mode_walking">Walking</string>
+    <string name="roam_sheet_mode_driving">Driving</string>
+    <string name="roam_sheet_start_button">Start</string>
+    <string name="roam_sheet_start_error">Could not start. Try again in a moment.</string>
+    <string name="roam_off_dialog_title">Stop Roaming Mode?</string>
+    <string name="roam_off_dialog_body">We\'ll stop discovering places. You\'ll find what we collected so far in your timeline.</string>
+    <string name="roam_off_dialog_confirm">Stop</string>
+    <string name="roam_off_dialog_cancel">Keep going</string>
+
+
+    <string name="roam_svc_channel_name">Roaming Mode</string>
+    <string name="roam_svc_channel_desc">Persistent notification while Roaming Mode is running.</string>
+    <string name="roam_svc_notif_title">Roaming Mode is on</string>
+    <string name="roam_svc_notif_body">%1$d min left · discovering nearby places</string>
+    <string name="roam_svc_notif_body_with_count">%1$d min left · %2$d places discovered</string>
+    <string name="roam_svc_notif_body_live">Discovering nearby places</string>
+    <string name="roam_svc_notif_body_live_with_count">%1$d places discovered so far</string>
+    <string name="roam_svc_notif_body_countdown">%1$s left · discovering nearby places</string>
+    <string name="roam_svc_notif_body_countdown_with_count">%1$s left · %2$d places discovered</string>
+    <string name="roam_svc_notif_stop">Stop</string>
+
+    <string name="roam_perm_dialog_title">Permission needed</string>
+    <string name="roam_perm_dialog_body_location">Roaming Mode needs your location so we can discover places around you while you walk. We never store pings older than 24 hours.</string>
+    <string name="roam_perm_dialog_body_background">For Roaming Mode to keep working when you switch apps, please choose &#8220;Allow all the time&#8221; for location.</string>
+    <string name="roam_perm_dialog_body_notifications">Allow notifications so we can show you discoveries and the Roaming Mode status.</string>
+    <string name="roam_perm_dialog_body_location_service">Roaming Mode needs your device location to be turned on. Tap below to open Settings and enable Location.</string>
+    <string name="roam_perm_dialog_open_settings">Open settings</string>
+    <string name="roam_perm_dialog_grant">Grant</string>
+    <string name="roam_perm_dialog_cancel">Not now</string>
+
+    <string name="roam_timeline_title">Timeline</string>
+    <string name="roam_timeline_empty">No discoveries yet. Walk a little and check back in a bit.</string>
+    <string name="roam_timeline_summary">%1$d places discovered · %2$d min session</string>
+    <string name="roam_history_title">Past walks</string>
+    <string name="roam_history_empty">You haven\'t tried Roaming Mode yet.</string>
+    <string name="roam_history_item_subtitle">%1$d places · %2$s</string>
+    <string name="roam_history_status_active">Active</string>
+    <string name="roam_history_status_completed">Completed</string>
+    <string name="roam_history_status_cancelled">Cancelled</string>
+    <string name="roam_history_status_expired">Expired</string>
+
+    <string name="roam_sheet_duration_chip_hr">%1$d hr</string>
+    <string name="roam_sheet_duration_chip_min">%1$d min</string>
+
+    <string name="roam_consent_title">Explicit consent</string>
+    <string name="roam_consent_intro">To start Roam Mode we need your explicit consent under the EU GDPR (Art. 6(1)(a), Art. 7) and equivalent local data protection laws for the processing described below.</string>
+    <string name="roam_consent_bullet_data">Data processed: approximate location coordinates (latitude/longitude), the categories you select and the session duration. Your location is also accessed when the app is in the background or closed.</string>
+    <string name="roam_consent_bullet_purpose">Purpose: solely to power Roam Mode — discover nearby places while the app runs in the background and notify you, for the duration you choose.</string>
+    <string name="roam_consent_bullet_retention">Retention: location pings are deleted within 24 hours and your route is stored only on your device — never on our servers; session history is deleted within 30 days. You can export or delete it at any time.</string>
+    <string name="roam_consent_bullet_thirdparty">Third parties: place queries are sent to an external search service; raw location is not shared.</string>
+    <string name="roam_consent_bullet_withdraw">Right to withdraw: you may withdraw consent at any time from Settings &gt; Data management. Withdrawal does not affect the lawfulness of processing prior to withdrawal.</string>
+    <string name="roam_consent_bullet_rights">Your rights under GDPR Arts. 15–22 (access, rectification, erasure, portability) can be exercised by contacting sketchhero.team@gmail.com.</string>
+    <string name="roam_consent_legal_footer">This consent is specific, informed and freely given under GDPR Art. 6(1)(a) and equivalent provisions.</string>
+    <string name="roam_consent_legal_link">See the Privacy Policy</string>
+    <string name="roam_consent_controller">Data controller: SketchHero (operated by Mert Melih Aytemur, natural person). Contact for GDPR Arts. 15–22 requests: sketchhero.team@gmail.com</string>
+    <string name="roam_consent_accept">I give explicit consent</string>
+    <string name="roam_consent_decline">Cancel</string>
+
+    <string name="roam_settings_section_title">Data management</string>
+    <string name="roam_settings_wipe_history">Delete my Roam history</string>
+    <string name="roam_settings_withdraw_consent">Withdraw consent</string>
+
+    <string name="roam_withdraw_dialog_title">Withdraw consent</string>
+    <string name="roam_withdraw_dialog_message">Withdrawing will cancel any active Roam session, permanently delete all your Roam history (sessions, location pings, discoveries) and require a new explicit consent to use Roam Mode again.</string>
+    <string name="roam_withdraw_dialog_confirm">Withdraw and delete</string>
+    <string name="roam_withdraw_dialog_success">Consent withdrawn, history deleted.</string>
+    <string name="roam_withdraw_dialog_error">Could not complete. Please try again.</string>
+
+    <string name="roam_wipe_dialog_title">Delete my Roam history</string>
+    <string name="roam_wipe_dialog_message">All your Roam session history, location pings and discoveries will be permanently deleted. Your consent stays valid; you can start a new Roam any time.</string>
+    <string name="roam_wipe_dialog_confirm">Delete history</string>
+    <string name="roam_wipe_dialog_success">Roam history deleted.</string>
+    <string name="roam_wipe_dialog_error">Could not delete history. Please try again.</string>
+
+    <string name="location_primer_title">Let NearBy suggest places around you</string>
+    <string name="location_primer_body">If you share your location, the Assistant and Discover can recommend cafés, restaurants and places near you. If you skip, we use a default city and you can pick a different location manually any time. You can change this later in your device settings.</string>
+    <string name="location_primer_use_location">Use my location</string>
+    <string name="location_primer_use_default">Use default location</string>
+
+    <string name="roam_card_view_history">View Roam history on the map</string>
+    <string name="roam_history_map_title">Roam History</string>
+    <string name="roam_history_map_empty_title">No Roam discoveries yet</string>
+    <string name="roam_history_map_empty_body">Start a Roam session and the places you discover along the way will appear on this map.</string>
+    <string name="roam_history_map_rating">%1$.1f ★ · %2$d reviews</string>
+    <string name="roam_history_map_discovered_at">Discovered %1$s</string>
+
+    <string name="discover_country_sheet_title">Change country</string>
+    <string name="discover_country_sheet_confirm">Confirm</string>
+    <string name="discover_country_sheet_loading">Loading countries…</string>
+
+    <string name="roam_info_dialog_title">What is Roam Mode?</string>
+    <string name="roam_info_dialog_body">Roam Mode quietly discovers interesting places near you while you walk or drive. Pick the categories you care about and a session duration; NearBy uses background location to find matching places within your chosen radius and notifies you when something is worth a stop. Location data is auto-deleted within 24 hours and session history within 30 days. You can withdraw consent or wipe your history any time from Settings.</string>
+    <string name="roam_info_dialog_ok">Got it</string>
+
+    <string name="roam_settings_history_row">My past Roams</string>
+
+    <string name="roam_card_status_active">Active</string>
+    <string name="roam_card_discoveries_count">%1$d places</string>
+
+
+    <string name="roam_history_map_rating_count_only">%1$d places</string>
+    <string name="roam_session_detail_title">Session detail</string>
+    <string name="roam_detail_discovering">Discovering nearby</string>
+    <string name="roam_detail_open_live">Live view</string>
+    <string name="roam_session_detail_window">%1$s – %2$s</string>
+    <string name="roam_session_metric_duration">Duration</string>
+    <string name="roam_session_metric_radius">Radius</string>
+    <string name="roam_session_metric_discoveries">Discoveries</string>
+    <string name="roam_live_label">LIVE</string>
+    <string name="roam_live_metric_distance">Distance</string>
+    <string name="roam_result_title">Trip complete</string>
+    <string name="roam_result_done">Done</string>
+    <string name="roam_result_places_header">Places found</string>
+    <string name="transit_open_in_maps">Open in maps app</string>
+    <string name="roam_session_no_discoveries">No places were discovered during this session.</string>
+    <string name="roam_session_load_error">Couldn\'t load this session. Please try again.</string>
+    <string name="roam_session_rename">Rename</string>
+    <string name="roam_session_rename_hint">Trip name</string>
+    <string name="roam_session_rename_save">Save</string>
+    <string name="roam_session_delete_title">Delete this session?</string>
+    <string name="roam_session_delete_body">This session\'s record, location pings and discoveries will be permanently deleted. Your other sessions stay intact.</string>
+    <string name="roam_session_delete_confirm">Delete</string>
+
+    <string name="assistant_settings_wipe_history">Clear Assistant history</string>
+    <string name="assistant_wipe_dialog_title">Clear Assistant history?</string>
+    <string name="assistant_wipe_dialog_message">All your chat threads with the Assistant will be permanently deleted. Heads up: the Assistant uses these conversations to learn your taste — your dietary needs, the cities you care about, the kind of places you like — and tailor recommendations. Wiping them resets that memory and the Assistant will start fresh.</string>
+    <string name="assistant_wipe_dialog_confirm">Clear history</string>
+    <string name="assistant_wipe_dialog_success">Assistant history cleared.</string>
+    <string name="assistant_wipe_dialog_error">Could not clear history. Please try again.</string>
+    <string name="roam_push_discovery_title">Roam Mode — %1$d new places</string>
+    <string name="roam_push_discovery_body">%1$s</string>
+    <string name="roam_push_summary_title">Your Roam recap is ready</string>
+    <string name="roam_push_summary_body_count">You discovered %1$d places — open the recap</string>
+    <string name="roam_push_summary_body_zero">No places found this session</string>
+    <string name="assistant_trip_regenerate_day">Refresh this day</string>
+    <string name="assistant_trip_regen_failed">Couldn\'t refresh this day — tap to dismiss</string>
+    <string name="trip_wizard_title">Trip wizard</string>
+    <string name="trip_wizard_step_format">Step %1$d / %2$d</string>
+    <string name="trip_wizard_close">Close</string>
+    <string name="trip_wizard_back">Back</string>
+    <string name="trip_wizard_next">Continue</string>
+    <string name="trip_wizard_create">Create plan</string>
+    <string name="trip_wizard_step_destination_title">Where are you headed?</string>
+    <string name="trip_wizard_step_destination_hint">e.g. Rome, Lisbon, Tokyo</string>
+    <string name="trip_wizard_step_dates_title">Dates and length</string>
+    <string name="trip_wizard_step_dates_days_label">Number of days</string>
+    <string name="trip_wizard_step_dates_when_label">When</string>
+    <string name="trip_wizard_step_dates_flexible">Flexible dates</string>
+    <string name="trip_wizard_step_dates_fixed">Specific day</string>
+    <string name="trip_wizard_step_dates_date_hint">YYYY-MM-DD (e.g. 2026-06-10)</string>
+    <string name="trip_wizard_step_party_title">Who\'s going?</string>
+    <string name="trip_wizard_step_party_size_label">Headcount</string>
+    <string name="trip_wizard_party_solo">Solo</string>
+    <string name="trip_wizard_party_couple">Couple</string>
+    <string name="trip_wizard_party_family">Family</string>
+    <string name="trip_wizard_party_friends">Friends</string>
+    <string name="trip_wizard_step_budget_title">Budget</string>
+    <string name="trip_wizard_step_budget_subtitle">Average spend per night</string>
+    <string name="trip_wizard_budget_economy">Budget</string>
+    <string name="trip_wizard_budget_balanced">Mid</string>
+    <string name="trip_wizard_budget_premium">Premium</string>
+    <string name="trip_wizard_step_interests_title">Interests</string>
+    <string name="trip_wizard_step_interests_subtitle">Pick a few (1 minimum, 5 suggested)</string>
+    <string name="trip_wizard_interest_first_time">First-time visitor</string>
+    <string name="trip_wizard_interest_local_like">Explore like a local</string>
+    <string name="trip_wizard_interest_hidden_gems">Hidden gems</string>
+    <string name="trip_wizard_interest_food_route">Food trail</string>
+    <string name="trip_wizard_interest_photo_reels">Photo &amp; Reels</string>
+    <string name="trip_wizard_interest_romantic">Romantic day</string>
+    <string name="trip_wizard_interest_family">Family trip</string>
+    <string name="trip_wizard_interest_nature">Nature &amp; views</string>
+    <string name="trip_wizard_interest_history_culture">History &amp; culture</string>
+    <string name="trip_wizard_interest_chill">Slow escape</string>
+    <string name="trip_wizard_interest_budget">Budget friendly</string>
+    <string name="trip_wizard_interest_short_time">Short on time</string>
+    <string name="trip_interest_art">Art</string>
+    <string name="trip_interest_nightlife">Nightlife</string>
+    <string name="trip_interest_beach">Beach</string>
+    <string name="trip_interest_shopping">Shopping</string>
+    <string name="trip_interest_architecture">Architecture</string>
+    <string name="trip_plan_your_choice">Your pick: %1$s</string>
+    <string name="trip_wizard_step_pace_title">Pace</string>
+    <string name="trip_wizard_pace_relaxed">Relaxed</string>
+    <string name="trip_wizard_pace_balanced">Balanced</string>
+    <string name="trip_wizard_pace_packed">Packed</string>
+    <string name="trip_wizard_step_diet_title">Diet</string>
+    <string name="trip_wizard_diet_none">None</string>
+    <string name="trip_wizard_diet_vegan">Vegan</string>
+    <string name="trip_wizard_diet_vegetarian">Vegetarian</string>
+    <string name="trip_wizard_diet_gluten_free">Gluten-free</string>
+    <string name="trip_wizard_step_confirm_title">Summary</string>
+    <string name="trip_wizard_confirm_destination">Destination</string>
+    <string name="trip_wizard_confirm_length">Length</string>
+    <string name="trip_wizard_confirm_start">Start</string>
+    <string name="trip_wizard_confirm_dates">Dates</string>
+    <string name="trip_wizard_confirm_who">Who</string>
+    <string name="trip_wizard_confirm_budget">Budget</string>
+    <string name="trip_wizard_confirm_pace">Pace</string>
+    <string name="trip_wizard_confirm_diet">Diet</string>
+    <string name="trip_wizard_confirm_interests">Interests</string>
+    <string name="trip_wizard_confirm_dash">—</string>
+    <string name="trip_wizard_confirm_flexible">Flexible</string>
+    <string name="trip_wizard_confirm_days_format">%1$d days</string>
+    <string name="trip_wizard_confirm_who_format">%1$s (%2$d)</string>
+    <string name="trip_wizard_confirm_footer">When you tap "Create plan", the assistant starts building your itinerary right away with these choices.</string>
+    <string name="trip_wizard_cancel_ack">Plan cancelled. Try a different destination or tweak the parameters whenever you\'re ready.</string>
+    <string name="trip_wizard_cancel_dialog_title">Cancel this plan?</string>
+    <string name="trip_wizard_cancel_dialog_body">Your choices haven\'t been used yet — closing now drops them.</string>
+    <string name="trip_wizard_cancel_dialog_confirm">Yes, cancel</string>
+    <string name="trip_wizard_cancel_dialog_dismiss">Keep editing</string>
+    <string name="rec_push_places_title">%1$d new places for you</string>
+    <string name="rec_push_places_title_location">%1$d places for you in %2$s</string>
+    <string name="rec_push_hotels_title">%1$d hotel suggestions for you</string>
+    <string name="rec_push_flights_title">%1$d flight deals for you</string>
+    <string name="rec_push_body_query">About "%1$s" you searched — tap to open</string>
+    <string name="rec_push_body_generic">Tap to open</string>
+    <string name="chat_voice_stop">Stop recording</string>
+    <string name="chat_voice_start">Voice input — tap once</string>
+    <string name="chat_voice_cancel">Cancel</string>
+    <string name="chat_transcribing">Transcribing…</string>
+    <string name="transit_options_count">%1$d options</string>
+    <string name="transit_steps_count">%1$d steps</string>
+    <string name="transit_walking_route">Walking route</string>
+    <string name="transit_walk_duration">Walk %1$s</string>
+    <string name="transit_walk">Walk</string>
+    <string name="transit_stops">%1$d stops</string>
+    <string name="transit_public_transport">Public transport</string>
+    <string name="trip_plan_duration">%1$d days · %2$d places</string>
+    <string name="trip_plan_destination_duration">%1$s · %2$d days · %3$d places</string>
+    <string name="trip_plan_view_full">View full plan</string>
+    <string name="trip_plan_ready_title">%1$s — your %2$d-day plan is ready</string>
+    <string name="trip_plan_day_chip">Day %1$d</string>
+    <string name="trip_plan_total_walk">%1$s total walk</string>
+    <string name="trip_plan_steps">%1$s steps</string>
+    <string name="trip_plan_stops_count">%1$d stops</string>
+    <string name="trip_plan_view_plan">View plan</string>
+    <string name="trip_plan_pill_peak">peak</string>
+    <string name="trip_plan_pill_final">final</string>
+    <string name="trip_plan_source_reviews">Reviews</string>
+    <string name="trip_plan_source_web">Web</string>
+    <string name="trip_plan_source_hours">Opening hours</string>
+    <string name="guide_places_count">%1$d places</string>
+    <string name="curated_places_count">%1$d places</string>
+    <string name="flight_more_count">+%1$d more flights</string>
+    <string name="flight_nonstop">Nonstop</string>
+    <string name="flight_stops">%1$d stops</string>
+    <string name="flight_book">Book ticket</string>
+    <string name="flight_duration_hours_minutes">%1$dh %2$dm</string>
+    <string name="flight_duration_minutes">%1$dm</string>
+    <string name="flight_best_title">Best flights: %1$s → %2$s</string>
+    <string name="flight_passengers">%1$d passenger(s)</string>
+    <string name="flight_change_dates">Change dates</string>
+    <string name="flight_change_dates_prompt">I\'d like to change the flight dates.</string>
+    <string name="flight_see_all">See all flights</string>
+    <string name="flight_cabin_economy">Economy</string>
+    <string name="flight_cabin_premium">Premium Economy</string>
+    <string name="flight_cabin_business">Business</string>
+    <string name="flight_cabin_first">First</string>
+    <string name="travel_segment_flights">Flights</string>
+    <string name="travel_segment_hotels">Hotels</string>
+    <string name="flight_form_title">Search flights</string>
+    <string name="flight_form_origin">From</string>
+    <string name="flight_form_destination">To</string>
+    <string name="flight_form_one_way">One way</string>
+    <string name="flight_form_round_trip">Round trip</string>
+    <string name="flight_form_departure">Departure</string>
+    <string name="flight_form_return">Return</string>
+    <string name="flight_form_passengers">Passengers</string>
+    <string name="flight_form_date_label">%1$s:</string>
+    <string name="flight_form_pick_date">Pick date</string>
+    <string name="hotel_per_night">/night</string>
+    <string name="hotel_nights_total">%1$d nights • %2$s</string>
+    <string name="hotel_to_center">%1$s to center</string>
+    <string name="hotel_count_header">%1$d hotels found in %2$s</string>
+    <string name="travel_library_load_error">Couldn\'t load your trips. Want to try again?</string>
+    <string name="travel_trip_days_count">%1$d days</string>
+    <string name="travel_trip_nights_suffix"> · %1$d nights</string>
+    <string name="travel_empty_trips_title">Plan your perfect trip</string>
+    <string name="travel_empty_trips_body">Tell the assistant where you want to go — your day-by-day trip plan appears here, mapped out.</string>
+    <string name="discovery_detail_load_error">Couldn\'t load this discovery.</string>
+    <string name="trip_detail_load_error">Couldn\'t load this trip.</string>
+    <string name="trip_day_label">Day %1$d</string>
+    <string name="trip_detail_summary">%1$s · %2$d days · %3$d places</string>
+    <string name="trip_distance_km">%1$.1f km</string>
+    <string name="trip_distance_m">%1$d m</string>
+    <string name="trip_walking_distance">Walking: %1$s</string>
+    <string name="trip_transit_walk_min">%1$d min walk</string>
+    <string name="trip_transit_drive_min">%1$d min drive</string>
+    <string name="trip_stop_day_peak">day\'s highlight</string>
+    <string name="trip_note_type_tip">Tip</string>
+    <string name="trip_note_type_caveat">Heads-up</string>
+    <string name="trip_note_type_highlight">Highlight</string>
+    <string name="trip_note_type_context">Good to know</string>
+    <string name="trip_note_type_timing">Timing</string>
+    <string name="marker_cd_close">Close</string>
+    <string name="discover_list_not_found">List not found.</string>
+    <string name="discover_open_place_detail">Open place details</string>
+    <string name="discover_feed_title">Discover</string>
+    <string name="discover_modes_title">Discovery Modes</string>
+    <string name="discover_modes_status_title">NearBy is working for you</string>
+    <string name="discover_modes_status_subtitle">Discover, remember, plan and never miss picks made for you.</string>
+    <string name="roam_intro_title">Let NearBy explore while you wander</string>
+    <string name="roam_intro_point_background">No need to keep the app open.</string>
+    <string name="roam_intro_point_local">Your route stays on your device.</string>
+    <string name="roam_intro_point_stop">You can stop anytime.</string>
+    <string name="roam_intro_point_duration">It runs only for the time you choose.</string>
+    <string name="roam_intro_primary">Set up Roam Mode</string>
+    <string name="roam_intro_secondary">How does it work?</string>
+    <string name="roam_setup_title">Roam settings</string>
+    <string name="roam_setup_wip">Coming soon</string>
+    <string name="roam_setup_travel_label">How are you traveling?</string>
+    <string name="roam_setup_categories_counter">%1$d/3 selected</string>
+    <string name="roam_setup_radius_desc">We\'ll scan about %1$s around your route.</string>
+    <string name="roam_setup_end_time">Active until %1$s today</string>
+    <string name="roam_setup_continue">Continue</string>
+    <string name="roam_prep_title">Get ready</string>
+    <string name="roam_prep_location_title">Location access</string>
+    <string name="roam_prep_location_body">Used to find places around you while you roam.</string>
+    <string name="roam_prep_background_title">Background location</string>
+    <string name="roam_prep_background_body">Lets Roam keep working when the app isn\'t open.</string>
+    <string name="roam_prep_notif_title">Notifications</string>
+    <string name="roam_prep_notif_body">Get a heads-up as new places are found.</string>
+    <string name="roam_prep_consent_title">Privacy consent</string>
+    <string name="roam_prep_consent_body">Your route stays on your device; location pings are deleted within 24 hours.</string>
+    <string name="roam_prep_optional">Optional</string>
+    <string name="roam_prep_status_ok">Ready</string>
+    <string name="roam_prep_status_needed">Needed</string>
+    <string name="roam_prep_start">Start roaming</string>
+    <string name="roam_live_status_active">Roam Mode on</string>
+    <string name="roam_live_empty_title">Listening to your surroundings</string>
+    <string name="roam_live_empty_body">As you move, places near your route will start to appear here.</string>
+    <string name="roam_live_metric_remaining">Time left</string>
+    <string name="roam_live_menu_privacy">Privacy info</string>
+    <string name="roam_live_menu_stop">Stop roaming</string>
+    <string name="roam_live_recenter">Recenter</string>
+    <string name="roam_live_discovered_at">Found %1$s</string>
+    <string name="roam_result_inspect">See discoveries</string>
+    <string name="roam_result_restart">Start again with same settings</string>
+    <string name="roam_hub_start_new">Start a new trip</string>
+    <string name="discover_mode_roam_title">Roam Mode</string>
+    <string name="discover_mode_coming_soon">Coming soon</string>
+    <string name="discover_mode_roam_desc">NearBy explores your surroundings for you as you wander.</string>
+    <string name="discover_mode_roam_action">Turn on Roam Mode</string>
+    <string name="discover_mode_reminder_title">Saved Place Reminders</string>
+    <string name="discover_mode_reminder_desc">Reminds you when you pass near a place you saved.</string>
+    <string name="discover_mode_reminder_action">See your saves</string>
+    <string name="discover_mode_group_title">Group Trips</string>
+    <string name="discover_mode_group_desc">Brings everyone\'s favorites together into one shared trip.</string>
+    <string name="discover_mode_group_action">Create a group trip</string>
+    <string name="discover_mode_personal_title">Picks For You</string>
+    <string name="discover_mode_personal_desc">NearBy learns your taste and serves picks made just for you.</string>
+    <string name="discover_mode_personal_action">Start exploring</string>
+    <string name="discover_preparing_banner">Preparing content for %1$s — this takes a few seconds</string>
+    <string name="discover_empty_state">We haven\'t added any lists for %1$s yet — coming soon.</string>
+    <string name="placedetail_load_error">Couldn\'t load details.</string>
+    <string name="placedetail_action_directions">Directions</string>
+    <string name="placedetail_action_call">Call</string>
+    <string name="placedetail_action_share">Share</string>
+    <string name="placedetail_sources">Sources</string>
+    <string name="settings_title">Settings</string>
+    <string name="travel_chat_greeting">Hi! 👋 I\'m here to help with your travel plan. Ask me about route changes, place suggestions, or anything else.</string>
+    <string name="travel_chat_place_open_now">Open</string>
+    <string name="travel_chat_show_on_map">Show on map</string>
+    <string name="notification_channel_discovery_name">Morning Discovery</string>
+    <string name="notification_channel_discovery_desc">Start your day with nearby discoveries</string>
+    <string name="notification_channel_food_name">Food &amp; Dining</string>
+    <string name="notification_channel_food_desc">Discover restaurants and cafes nearby</string>
+    <string name="notification_channel_adventure_name">Afternoon Adventure</string>
+    <string name="notification_channel_adventure_desc">Explore attractions and parks</string>
+    <string name="notification_channel_evening_name">Evening Gems</string>
+    <string name="notification_channel_evening_desc">Discover nightlife and evening spots</string>
+    <string name="notification_default_title">NearBy</string>
+    <string name="notification_default_body">Discover places nearby!</string>
+    <string name="login_error_no_id_token">Sign in failed: No ID Token</string>
+    <string name="login_error_sign_in_failed">Sign in failed: %1$s</string>
+    <string name="login_error_unknown">Unknown error</string>
+    <string name="error_load_generic">Couldn\'t load</string>
+    <string name="travel_trip_delete">Delete trip</string>
+    <string name="convert_to_trip_cta">Turn into a trip plan</string>
+    <string name="convert_sheet_title">Create a trip plan</string>
+    <string name="convert_days_label">How many days?</string>
+    <plurals name="convert_day_chip">
+        <item quantity="one">%1$d day</item>
+        <item quantity="other">%1$d days</item>
+    </plurals>
+    <string name="convert_tempo_label">Pace</string>
+    <string name="convert_tempo_relaxed">Relaxed</string>
+    <string name="convert_tempo_balanced">Balanced</string>
+    <string name="convert_tempo_intensive">Intensive</string>
+    <string name="convert_seed_count">%1$d discoveries will seed the plan</string>
+    <string name="convert_create">Create plan</string>
+    <string name="convert_cancel">Cancel</string>
+    <string name="convert_error">Couldn\'t create the plan</string>
+    <string name="convert_roam_default_title">Discovery trip</string>
+    <string name="curation_sheet_title">One thing to decide</string>
+    <string name="curation_outlier">%1$s is ~%2$d min from the rest — it really wants its own day.</string>
+    <string name="curation_capacity">%1$d places won\'t fit in a single day.</string>
+    <string name="curation_redundant">%1$s and %2$s overlap — keep one, drop %2$s</string>
+    <string name="curation_add_day">Give it its own day</string>
+    <string name="curation_drop">Leave it out</string>
+    <!-- Phase 2 trip lifecycle -->
+    <string name="trip_visited_cd">Mark as visited</string>
+    <string name="trip_progress_label">%1$d/%2$d visited</string>
+    <string name="trip_add_date">Add date</string>
+    <string name="trip_countdown_days">%1$d days to go</string>
+    <string name="trip_countdown_today">Starts today</string>
+    <string name="trip_action_start">Start trip</string>
+    <string name="trip_action_complete">Complete trip</string>
+    <string name="trip_status_completed_badge">Completed</string>
+    <string name="trip_date_confirm">Select</string>
+    <string name="trip_date_cancel">Cancel</string>
+    <string name="trip_status_active_badge">Active</string>
+    <string name="trip_status_planned_badge">Planned</string>
+    <string name="trip_party_count">%1$d people</string>
+    <string name="trip_completed_banner">%1$d%% complete · %2$d/%3$d visited</string>
+    <string name="trip_recap_open">Memories</string>
+    <string name="trip_recap_close">Close</string>
+    <string name="trip_recap_stat_days">Days</string>
+    <string name="trip_recap_stat_places">Places</string>
+    <string name="trip_recap_stat_distance">On foot</string>
+    <string name="trip_recap_categories_title">Where your time went</string>
+    <string name="trip_recap_highlights_title">Highlights</string>
+    <string name="trip_reminder_push_title">%1$s starts tomorrow</string>
+    <string name="trip_reminder_push_body">Day 1 is ready — take a look at your route</string>
+    <string name="travel_hub_subtitle">Plans and discoveries in one place.</string>
+    <string name="travel_upcoming_trip">Upcoming trip</string>
+    <string name="travel_saved_plans">Saved plans</string>
+    <string name="travel_lens_empty_trips">No trips yet</string>
+    <string name="travel_lens_empty_discoveries">No discoveries yet</string>
+    <string name="discovery_estimated_route">≈ Estimated route</string>
+    <string name="convert_date_label">Date</string>
+    <string name="convert_date_optional">Optional</string>
+    <string name="convert_date_add">Add date</string>
+    <string name="convert_date_later">Later</string>
+    <string name="travel_roam_live_badge">ROAM MODE ON</string>
+    <string name="travel_roam_live_title">A roam is in progress</string>
+    <string name="travel_roam_resume">Back to the roam</string>
+    <string name="travel_last_roam">Latest discovery</string>
+    <string name="travel_roam_history">Discovery history</string>
+    <string name="travel_see_all">See all</string>
+    <string name="travel_assistant_discoveries">Assistant discoveries</string>
+    <string name="travel_start_discovery_title">Start a new discovery</string>
+    <string name="travel_start_discovery_body">Walk and let NearBy spot places around you, or ask the assistant for a curated guide.</string>
+    <string name="travel_start_roam_cta">Start Roam Mode</string>
+    <string name="travel_ask_assistant_cta">Ask the assistant</string>
+    <string name="travel_roam_discovery_count">%1$d discoveries</string>
+    <string name="travel_view_discovery">View discovery</string>
+    <string name="travel_recent_plans">Recent plans</string>
+    <string name="travel_plan_stop_count">%1$d stops</string>
+    <string name="trip_pct_complete">%1$d%% complete</string>
+    <string name="trip_stop_why_label">Why this place</string>
+    <string name="trip_auto_complete_hint">Check off every stop — the trip completes automatically.</string>
+    <string name="profile_stat_discoveries">Discoveries</string>
+    <string name="trip_needs_title">Your travel needs</string>
+    <string name="trip_needs_hotel_label">Hotel</string>
+    <string name="trip_explore_3d_title">Explore in 3D</string>
+    <string name="trip_explore_3d_coming_soon">Coming soon</string>
+    <string name="trip_explore_3d_subtitle">See day %1$d in 3D</string>
+    <string name="trip_budget_estimate_total">Estimated total</string>
+    <string name="flight_picker_title">Search flights</string>
+    <string name="flight_picker_from_country">Departure country</string>
+    <string name="flight_picker_from_airport">Departure airport</string>
+    <string name="flight_picker_to_country">Arrival country</string>
+    <string name="flight_picker_to_airport">Arrival airport</string>
+    <string name="flight_picker_search">Search flights</string>
+    <string name="flight_picker_select">Select</string>
+    <string name="flight_picker_search_hint">Search…</string>
+    <string name="trip_booking_added">Added to trip</string>
+    <string name="trip_booking_remove_cd">Remove from trip</string>
+    <string name="chat_add_to_trip">+ Add to trip</string>
+    <string name="add_to_trip_picker_title">Add to which trip?</string>
+    <string name="add_to_trip_empty">Create a trip plan first — then you can attach flights and hotels to it.</string>
+    <string name="trip_add_flight">Add flight</string>
+    <string name="trip_add_hotel">Add hotel</string>
+    <string name="trip_search_failed">Search didn\'t work — try again in a moment.</string>
+    <string name="onboarding_interview_greeting">Hi! I\'m your NearBy guide. A couple of quick questions so I can get your taste right 👋</string>
+    <string name="onboarding_interview_q1">What kind of places excite you most?</string>
+    <string name="onboarding_interview_q2">Anything I should know about how you eat?</string>
+    <string name="onboarding_interview_closing">Perfect — I\'ve got a feel for your taste. Let\'s explore! ✨</string>
+    <string name="onboarding_interview_assistant_name">NearBy</string>
+    <string name="onboarding_interview_assistant_subtitle">Your local guide</string>
+    <string name="onboarding_interest_food">Food &amp; drink</string>
+    <string name="onboarding_interest_nature">Nature</string>
+    <string name="onboarding_interest_history_culture">History &amp; culture</string>
+    <string name="onboarding_interest_photo">Photo spots</string>
+    <string name="onboarding_interest_romantic">Romantic</string>
+    <string name="onboarding_interest_family">Family-friendly</string>
+    <string name="onboarding_interest_quiet">Calm &amp; quiet</string>
+    <string name="trip_wizard_diet_halal">Halal</string>
+    <string name="onboarding_interview_q3">What\'s your usual budget when you go out?</string>
+    <string name="onboarding_interview_q4">Who do you usually explore with?</string>
+    <string name="onboarding_interview_capabilities">One more thing — here\'s the kind of thing you can ask me anytime:</string>
+    <string name="onboarding_interview_example_find">Find a cozy cafe near me</string>
+    <string name="onboarding_interview_example_trip">Plan a 3-day trip to Rome</string>
+    <string name="onboarding_interview_example_vibe">Best spot for a date tonight</string>
+    <string name="onboarding_interview_lets_go">Let\'s go</string>
+    <string name="trip_action_stop">Stop trip</string>
+    <string name="trip_start_confirm_title">You have an active trip</string>
+    <string name="trip_start_confirm_message">%1$s is currently active. Stop it and start this trip?</string>
+    <string name="trip_start_confirm_action">Stop &amp; start</string>
+    <string name="travel_active_trip">Active trip</string>
+    <string name="travel_upcoming_trips">Upcoming</string>
+    <string name="travel_discovery_delete">Delete discovery</string>
+    <string name="travel_empty_discoveries_title">Discover what\'s around you</string>
+    <string name="travel_empty_discoveries_body">Ask the assistant what\'s nearby — the best coffee, a spot for tonight, somewhere worth the walk. Your finds land here.</string>
+    <string name="guest_wall_save_place_title">Save this place</string>
+    <string name="guest_wall_save_place_body">Sign in to save places you love and find them again anytime.</string>
+    <string name="guest_wall_save_trip_title">Keep this trip</string>
+    <string name="guest_wall_save_trip_body">Sign in to save this trip plan to your library.</string>
+    <string name="guest_wall_convert_title">Turn this into a trip</string>
+    <string name="guest_wall_convert_body">Sign in to turn this discovery into a trip plan.</string>
+    <string name="guest_wall_roam_title">Start Roam mode</string>
+    <string name="guest_wall_roam_body">Sign in to start discovering what\'s around you.</string>
+    <string name="assistant_starter_trip_label">2-day trip to Rome</string>
+    <string name="assistant_starter_trip_prompt">Plan a 2-day trip to Rome</string>
+
+    <!-- Interactive onboarding (new flow) -->
+    <string name="onboarding_interactive_hub_title">Ask the assistant anything</string>
+    <string name="onboarding_interactive_hub_subtitle">Places, trips, flights, hotels, and transit in one chat.</string>
+    <string name="onboarding_interactive_hub_button">Let\'s start</string>
+    <string name="onboarding_interactive_trip_title">Build your whole trip in one chat</string>
+    <string name="onboarding_interactive_trip_subtitle">Flights, hotels, route, budget, and transit in the same flow.</string>
+    <string name="onboarding_interactive_places_title">Let the assistant find places nearby</string>
+    <string name="onboarding_interactive_places_subtitle">Sort cafes, restaurants, hotels, or events by your taste.</string>
+    <string name="onboarding_interactive_personalize_title">Let the assistant get to know you</string>
+    <string name="onboarding_interactive_personalize_subtitle">When I know your taste, suggestions get sharper.</string>
+    <string name="onboarding_interactive_ready_title">Nearby is ready</string>
+    <string name="onboarding_interactive_ready_subtitle">With location and notifications, suggestions arrive right on time.</string>
+    <string name="onboarding_interactive_ready_button">Start</string>
+    <string name="onboarding_interactive_skip">Skip</string>
+    <string name="onboarding_interactive_perm_location_title">Turn on location</string>
+    <string name="onboarding_interactive_perm_location_done">Your location choice is saved.</string>
+    <string name="onboarding_interactive_perm_location_desc">See nearby places and deals.</string>
+    <string name="onboarding_interactive_perm_notification_title">Turn on notifications</string>
+    <string name="onboarding_interactive_perm_notification_done">Your notification choice is saved.</string>
+    <string name="onboarding_interactive_perm_notification_desc">Don\'t miss suggestions and deals.</string>
+    <string name="onboarding_interactive_rate_title">Rate us</string>
+    <string name="onboarding_interactive_rate_desc">If you enjoy Nearby, leave us a star on Google Play.</string>
+    <string name="onboarding_interactive_rate_button">Rate on Google Play</string>
+    <string name="onboarding_interactive_assistant_greeting">Hi! Where would you like to go? I can plan places, routes, and travel together.</string>
+    <string name="onboarding_interactive_cap_place">Places</string>
+    <string name="onboarding_interactive_cap_trip">Trips</string>
+    <string name="onboarding_interactive_cap_flight">Flights</string>
+    <string name="onboarding_interactive_cap_hotel">Hotels</string>
+    <string name="onboarding_interactive_cap_transit">Transit</string>
+    <string name="onboarding_interactive_cap_route">Route</string>
+    <string name="onboarding_interactive_trip_prompt">Plan a 4-day trip to Rome</string>
+    <string name="onboarding_interactive_trip_flight_detail">Direct · 2h 40m</string>
+    <string name="onboarding_interactive_trip_hotel_detail">Central · 4 nights</string>
+    <string name="onboarding_interactive_badge_ready">Ready</string>
+    <string name="onboarding_interactive_day_format">Day %1$d</string>
+    <string name="onboarding_interactive_route_day1_desc">Historic center</string>
+    <string name="onboarding_interactive_route_day2_desc">Vatican tour</string>
+    <string name="onboarding_interactive_route_day3_desc">Local flavors</string>
+    <string name="onboarding_interactive_places_prompt">Find a quiet cafe with a nice view</string>
+    <string name="onboarding_interactive_places_reply">I found calm spots that match your vibe.</string>
+    <string name="onboarding_interactive_place1_meta">240 m · City center</string>
+    <string name="onboarding_interactive_place2_meta">450 m · Waterfront</string>
+    <string name="onboarding_interactive_personalize_prompt">Let\'s tune recommendations to your taste.</string>
+    <string name="onboarding_interactive_interest_food">Food</string>
+    <string name="onboarding_interactive_interest_nature">Nature</string>
+    <string name="onboarding_interactive_interest_history">History</string>
+    <string name="onboarding_interactive_interest_photo">Photo</string>
+    <string name="onboarding_interactive_interest_romantic">Romantic</string>
+    <string name="onboarding_interactive_interest_quiet">Quiet</string>
+    <string name="onboarding_interactive_diet_any">Any</string>
+    <string name="onboarding_interactive_diet_vegetarian">Vegetarian</string>
+    <string name="onboarding_interactive_budget_mid">Mid budget</string>
+    <string name="onboarding_interactive_budget_premium">Premium</string>
+    <string name="onboarding_interactive_party_couple">Couple</string>
+    <string name="onboarding_interactive_party_family">Family</string>
+    <string name="onboarding_interactive_trip_flight_route" translatable="false">Istanbul → Rome</string>
+    <string name="onboarding_interactive_trip_hotel_name" translatable="false">Hotel Artemide</string>
+    <string name="onboarding_interactive_trip_hotel_rating" translatable="false">4.8</string>
+    <string name="onboarding_interactive_place1_name" translatable="false">Skyline Garden Cafe</string>
+    <string name="onboarding_interactive_place1_rating" translatable="false">4.7 (1.2k)</string>
+    <string name="onboarding_interactive_place2_name" translatable="false">Harbor Window Cafe</string>
+    <string name="onboarding_interactive_place2_rating" translatable="false">4.6 (980)</string>
+</resources>

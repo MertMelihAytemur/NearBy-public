@@ -1,0 +1,2132 @@
+<resources>
+    <string name="app_name">NearBy</string>
+    <string name="search_hint">Yakındaki yerleri ara</string>
+    <string name="tab_home">Ana Sayfa</string>
+    <string name="tab_saved">Mekanlarım</string>
+    <string name="tab_profile">Profil</string>
+    <string name="directions">Yol Tarifi</string>
+    <string name="call">Ara</string>
+    <string name="save">Kaydet</string>
+    <string name="share">Paylaş</string>
+    <string name="open_now">Şu an açık</string>
+    <string name="closed">Kapalı</string>
+    <string name="no_results">Yer bulunamadı</string>
+    <string name="no_saved_places">Henüz kaydedilmiş yer yok</string>
+    <string name="enable_location">Konumu Etkinleştir</string>
+    <string name="location_access_needed">Konum erişimi gerekli</string>
+    <string name="location_access_description">Yakındaki yerleri bulmak için konumu etkinleştirin</string>
+    <string name="continue_without_location">Konum olmadan devam et</string>
+    <string name="get_started">Başla</string>
+    <string name="next">İleri</string>
+    <string name="skip">Atla</string>
+    <string name="retry">Yeniden Dene</string>
+    <string name="common_ok">Tamam</string>
+    <string name="app_error_title">Bir sorun oluştu</string>
+    <string name="app_error_message_generic">Bir sorun oluştu. Lütfen daha sonra tekrar deneyin.</string>
+    <string name="app_error_message_not_found">Bu mekan artık bulunamıyor.</string>
+    <string name="app_error_message_server">Sunucuda geçici bir sorun var. Lütfen biraz sonra tekrar deneyin.</string>
+    <string name="app_error_message_network">İnternet bağlantını kontrol edip tekrar dene.</string>
+    <string name="powered_by_google_places">Google Yerler tarafından desteklenmektedir</string>
+
+    <!-- Common -->
+    <string name="back">Geri</string>
+    <string name="clear">Temizle</string>
+    <string name="cancel">İptal</string>
+    <string name="edit">Düzenle</string>
+    <string name="delete">Sil</string>
+    <string name="search">Ara</string>
+    <string name="remove">Kaldır</string>
+    <string name="reorder">Yeniden Sırala</string>
+    <string name="open">Açık</string>
+    <string name="see_all">Tümünü gör</string>
+    <string name="points">Puan</string>
+    <string name="miles">%1$s mil</string>
+    <string name="kilometers">%1$.1f km</string>
+    <string name="away">%1$s uzaklıkta</string>
+    <string name="view_details">Detayları Görüntüle</string>
+
+    <!-- Splash Screen -->
+    <string name="splash_logo_description">NearBy Logosu</string>
+    <string name="splash_tagline">Keşfet &amp; Seyahat et</string>
+    <string name="splash_locating">Konumun ayarlanıyor</string>
+    <string name="travel_section_discoveries">Keşifler</string>
+    <string name="travel_section_trips">Seyahatler</string>
+    <string name="travel_create_trip_cta">Seyahat planı oluştur</string>
+
+    <!-- Trip form -->
+    <string name="trip_form_hero_title_empty">Yeni bir gezi</string>
+    <string name="trip_form_hero_title_with_destination">%1$s için planlıyorum</string>
+    <string name="trip_form_hero_subtitle">Detayları birlikte seçelim, gerisi bende.</string>
+    <string name="trip_form_destination_label">Nereye gidiyorsun?</string>
+    <string name="trip_form_section_duration">Süre</string>
+    <string name="trip_form_section_party">Kiminle</string>
+    <string name="trip_form_section_pace">Tempo</string>
+    <string name="trip_form_section_interests">İlgi alanların</string>
+    <string name="trip_form_section_budget">Bütçe</string>
+    <string name="trip_form_days_label">%1$d gün</string>
+    <string name="trip_plan_day_header">Gün %1$d</string>
+    <string name="trip_form_party_count_label">Kişi sayısı</string>
+    <string name="trip_form_party_count_format">%1$s (%2$d)</string>
+    <string name="trip_form_party_solo">Yalnız</string>
+    <string name="trip_form_party_couple">Çift</string>
+    <string name="trip_form_party_family">Aile</string>
+    <string name="trip_form_party_friends">Arkadaş</string>
+    <string name="trip_form_pace_relaxed">Sakin</string>
+    <string name="trip_form_pace_balanced">Dengeli</string>
+    <string name="trip_form_pace_packed">Yoğun</string>
+    <string name="trip_form_pace_summary">%1$s tempo</string>
+    <string name="trip_form_interest_food">Yemek</string>
+    <string name="trip_form_interest_history">Tarih</string>
+    <string name="trip_form_interest_art">Müze &amp; Sanat</string>
+    <string name="trip_form_interest_nature">Doğa</string>
+    <string name="trip_form_interest_nightlife">Gece hayatı</string>
+    <string name="trip_form_interest_beach">Plaj</string>
+    <string name="trip_form_interest_shopping">Alışveriş</string>
+    <string name="trip_form_interest_count_summary">%1$d ilgi</string>
+    <string name="trip_form_budget_economy">Ekonomik</string>
+    <string name="trip_form_budget_balanced">Dengeli</string>
+    <string name="trip_form_budget_premium">Lüks</string>
+    <string name="trip_form_cta">Planı oluştur</string>
+
+    <!-- Trip plan skeleton -->
+    <string name="trip_skeleton_title_empty">Planın çıkıyor</string>
+    <string name="trip_skeleton_title_with_destination">%1$s planın çıkıyor</string>
+    <string name="trip_skeleton_subtitle">Günler ve duraklar yerleşiyor</string>
+
+    <!-- Activity trace — done labels per tool -->
+    <string name="assistant_done_search_places">Bulundu</string>
+    <string name="assistant_done_present_places">Haritada hazır</string>
+    <string name="assistant_done_update_user_profile">Not edildi</string>
+    <string name="assistant_done_ask_clarify">Hazır</string>
+    <string name="assistant_done_plan_day">Gün hazır</string>
+    <string name="assistant_done_plan_trip">Plan hazır</string>
+    <string name="assistant_done_recommend_accommodation_zone">Bölge belirlendi</string>
+    <string name="assistant_done_explain_place">Detaylar hazır</string>
+    <string name="assistant_done_get_place_reviews">Yorumlar hazır</string>
+    <string name="assistant_done_recall_saved_places">Tarandı</string>
+    <string name="assistant_done_find_similar_places">Benzerler bulundu</string>
+    <string name="assistant_done_search_flights">Uçuşlar bulundu</string>
+    <string name="assistant_done_search_hotels">Oteller bulundu</string>
+    <string name="assistant_done_search_pharmacy_on_duty">Eczane bulundu</string>
+    <string name="assistant_done_web_research">Araştırma tamam</string>
+    <string name="assistant_running_rank_attractions">En iyi yerler sıralanıyor</string>
+    <string name="assistant_done_rank_attractions">Yerler sıralandı</string>
+    <string name="assistant_running_request_trip_form">Gezi planlayıcı açılıyor</string>
+    <string name="assistant_done_request_trip_form">Gezi planlayıcı hazır</string>
+    <string name="assistant_running_request_flight_form">Uçuş arama açılıyor</string>
+    <string name="assistant_done_request_flight_form">Uçuş arama hazır</string>
+    <string name="assistant_running_get_world_state">Konum kontrol ediliyor</string>
+    <string name="assistant_done_get_world_state">Konum hazır</string>
+    <string name="assistant_running_present_curated_picks">Seçkiler hazırlanıyor</string>
+    <string name="assistant_done_present_curated_picks">Seçkiler hazır</string>
+    <string name="assistant_running_present_hotels">Oteller hazırlanıyor</string>
+    <string name="assistant_done_present_hotels">Oteller hazır</string>
+    <string name="assistant_running_get_events">Etkinlikler aranıyor</string>
+    <string name="assistant_done_get_events">Etkinlikler hazır</string>
+    <string name="assistant_done_get_wikipedia_summary">Wikipedia hazır</string>
+    <string name="assistant_done_get_weather">Hava hazır</string>
+    <string name="assistant_done_suggest_followups">Öneriler hazır</string>
+    <string name="assistant_done_get_route">Rota hazır</string>
+    <string name="assistant_done_get_transit_route">Yol bulundu</string>
+    <string name="assistant_done_present_travel_guide">Rehber hazır</string>
+    <string name="assistant_done_optimize_trip_stops">Sıra hazır</string>
+    <string name="assistant_done_get_reachable_area">Alan hazır</string>
+    <string name="assistant_running_search_places">Yerler aranıyor</string>
+    <string name="assistant_running_present_places">Harita güncelleniyor</string>
+    <string name="assistant_running_update_user_profile">Tercihlerin kaydediliyor</string>
+    <string name="assistant_running_ask_clarify">Soru hazırlanıyor</string>
+    <string name="assistant_running_plan_day">Günün hazırlanıyor</string>
+    <string name="assistant_running_plan_trip">Gezi planın hazırlanıyor</string>
+    <string name="assistant_running_recommend_accommodation_zone">Konaklama bölgeleri değerlendiriliyor</string>
+    <string name="assistant_running_explain_place">Detaylar hazırlanıyor</string>
+    <string name="assistant_running_get_place_reviews">Yorumlar ve puanlar değerlendiriliyor</string>
+    <string name="assistant_running_recall_saved_places">Kayıtlı yerlerin taranıyor</string>
+    <string name="assistant_running_find_similar_places">Benzer yerler aranıyor</string>
+    <string name="assistant_running_search_flights">Uçuşlar taranıyor</string>
+    <string name="assistant_running_search_hotels">Oteller taranıyor</string>
+    <string name="assistant_running_search_pharmacy_on_duty">Nöbetçi eczaneler aranıyor</string>
+    <string name="assistant_running_web_research">Web araştırılıyor</string>
+    <string name="assistant_running_get_wikipedia_summary">Wikipedia okunuyor</string>
+    <string name="assistant_running_get_weather">Hava durumu kontrol ediliyor</string>
+    <string name="assistant_running_suggest_followups">Öneriler hazırlanıyor</string>
+    <string name="assistant_running_get_route">Rota hazırlanıyor</string>
+    <string name="assistant_running_get_transit_route">Toplu taşıma seçenekleri kontrol ediliyor</string>
+    <string name="assistant_running_present_travel_guide">Rehber hazırlanıyor</string>
+    <string name="assistant_running_optimize_trip_stops">Sıralama optimize ediliyor</string>
+    <string name="assistant_running_get_reachable_area">Ulaşılabilir alan hesaplanıyor</string>
+    <string name="assistant_running_trip_prefs">Tercihler analiz ediliyor</string>
+    <string name="assistant_done_trip_prefs">Tercihler hazır</string>
+    <string name="assistant_running_trip_research">Görülecek yerler araştırılıyor</string>
+    <string name="assistant_done_trip_research">Yerler bulundu</string>
+    <string name="assistant_running_trip_days">Günlere göre gruplanıyor</string>
+    <string name="assistant_done_trip_days">Günler hazır</string>
+    <string name="assistant_running_trip_map">Duraklar haritalanıyor</string>
+    <string name="assistant_done_trip_map">Duraklar hazır</string>
+    <string name="assistant_running_trip_notes">Açıklamalar hazırlanıyor</string>
+    <string name="assistant_done_trip_notes">Açıklamalar hazır</string>
+
+    <string name="assistant_welcome_label">Merhaba! Ben NearBy Asistan</string>
+    <string name="assistant_welcome_title">Bugün nereye gitmek istiyorsun?</string>
+    <string name="assistant_welcome_subtitle">Yakındaki yerleri keşfet, plan yap ya da sana özel öneri iste.</string>
+    <string name="assistant_starter_coffee_label">Sakin bir kahveci bul</string>
+    <string name="assistant_starter_coffee_prompt">Yakınımda sakin, çalışmaya uygun bir kahveci önerir misin?</string>
+    <string name="assistant_starter_evening_label">Akşam için plan öner</string>
+    <string name="assistant_starter_evening_prompt">Bu akşam için yakınımda güzel bir plan önerir misin?</string>
+    <string name="assistant_starter_pharmacy_label">Yakınımda açık eczane</string>
+    <string name="assistant_starter_pharmacy_prompt">Yakınımdaki nöbetçi eczaneleri gösterir misin?</string>
+    <string name="assistant_starter_route_label">1 günlük gezi rotası oluştur</string>
+    <string name="assistant_starter_route_prompt">Bulunduğum şehir için 1 günlük bir gezi rotası oluşturur musun?</string>
+    <string name="assistant_walk_minutes">%1$d dk yürüme</string>
+    <string name="assistant_distance_km">%1$s km</string>
+    <string name="assistant_distance_m">%1$d m</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_maybe_later">Belki sonra</string>
+    <string name="onboarding_open_settings">Ayarları Aç</string>
+    <string name="enable_notifications">Bildirimleri Etkinleştir</string>
+    <string name="onboarding_continue">Devam</string>
+    <string name="onboarding_get_started">Başla</string>
+    <string name="onboarding_tap_continue">Devam etmek için dokun</string>
+    <string name="onboarding_explore_start">Asistanı gör</string>
+    <string name="onboarding_travel_start">Seyahat modunu gör</string>
+    <string name="onboarding_permissions_next">İzinlere geç</string>
+    <string name="onboarding_location_allow">Konum izni ver</string>
+    <string name="onboarding_notification_allow">Bildirim izni ver</string>
+    <string name="onboarding_welcome_title_new">Nearby uygulamasına hoş geldin</string>
+    <string name="onboarding_explore_problem_one">Sana gerçekten uyan bir mekanı bulmak bazen gereğinden uzun sürer.</string>
+    <string name="onboarding_explore_problem_two">Çok seçenek olduğunda son kararı vermek daha da zorlaşır.</string>
+    <string name="onboarding_problem_tap_hint">Sıradaki fikri görmek için ekrana dokun.</string>
+    <string name="onboarding_explore_assistant_title_new">Keşif asistanın</string>
+    <string name="onboarding_explore_assistant_desc_new">Mekan, uçuş veya otel isteğini tek bir doğal sohbette sor.</string>
+    <string name="onboarding_chat_header_title">Nearby Asistan</string>
+    <string name="onboarding_chat_header_subtitle">Mekanlar, uçuşlar, oteller</string>
+    <string name="onboarding_chat_placeholder">Nearby asistanına bir şey sor...</string>
+    <string name="onboarding_chat_prompt_place">Yakınımda manzaralı bir kafe bul</string>
+    <string name="onboarding_chat_reply_place">Manzaralı ve sakin bir kafe buldum. Kategori ve 3 km yarıçapa göre de daralttım.</string>
+    <string name="onboarding_chat_prompt_flight">İstanbul Roma uçuşu göster</string>
+    <string name="onboarding_chat_reply_flight">Rotan için direkt ve saatleri iyi olan seçenekleri toparladım.</string>
+    <string name="onboarding_chat_prompt_hotel">3 gecelik merkezi oteller bul</string>
+    <string name="onboarding_chat_reply_hotel">Gezmek istediğin yerlere yakın konaklamaları gecelik ve toplam fiyatlarıyla buldum.</string>
+    <string name="onboarding_place_distance">1.2 km</string>
+    <string name="onboarding_place_filter_radius">3 km</string>
+    <string name="onboarding_place_filter_view">Manzara</string>
+    <string name="onboarding_flight_card_title">Uçuş eşleşmesi</string>
+    <string name="onboarding_flight_card_desc">Sabah direkt uçuşlar ve akıllı alternatifler.</string>
+    <string name="onboarding_hotel_card_title">Otel eşleşmesi</string>
+    <string name="onboarding_hotel_card_desc">Merkezi konaklamalar, gecelik ve toplam fiyatlarla.</string>
+    <string name="onboarding_travel_problem_title_new">Peki ya seyahat planlamak?</string>
+    <string name="onboarding_travel_problem_one">Gün gün gezi planı çıkarmak yorucu olabilir.</string>
+    <string name="onboarding_travel_problem_two">Otel, uçuş ve bütçeyi bir arada tutmak daha da zorlaşır.</string>
+    <string name="onboarding_travel_create_title_new">Hedefini seç</string>
+    <string name="onboarding_travel_create_desc_new">Ülke, şehir ve süreyi seç. Nearby bunu gün gün gezi planına dönüştürsün.</string>
+    <string name="onboarding_travel_ai_choice">Benim için oluştur</string>
+    <string name="onboarding_travel_manual_choice">Manuel plan</string>
+    <string name="onboarding_travel_country_label">Ülke</string>
+    <string name="onboarding_travel_country_value">İtalya</string>
+    <string name="onboarding_travel_city_label">Şehir</string>
+    <string name="onboarding_travel_city_value">Roma</string>
+    <string name="onboarding_travel_duration_label">Süre</string>
+    <string name="onboarding_travel_duration_value">5 gün</string>
+    <string name="onboarding_travel_day_one">Kahve, manzara noktaları ve akşam rotası.</string>
+    <string name="onboarding_travel_day_two">Simgesel yerler, müzeler ve rahat bir akşam.</string>
+    <string name="onboarding_travel_complete_title_new">Seyahatin tek yerde toplansın</string>
+    <string name="onboarding_travel_complete_desc_new">Otel, uçuş, rota ve tahmini bütçe aynı plana bağlı kalsın.</string>
+    <string name="onboarding_travel_hotel_label">Otel</string>
+    <string name="onboarding_travel_hotel_desc">Günlük rotana yakın, 3 gece için fiyatlandırılmış.</string>
+    <string name="onboarding_travel_flight_label">Uçuş</string>
+    <string name="onboarding_travel_flight_desc">Seyahat tarihlerine uygun en iyi rota seçenekleri.</string>
+    <string name="onboarding_travel_budget_label">Bütçe</string>
+    <string name="onboarding_travel_budget_total">Tahmini toplam</string>
+    <string name="onboarding_travel_budget_desc">Konaklama, uçuş, transfer ve günlük plan tek özette.</string>
+    <string name="onboarding_location_title_new">Yakınındaki doğru yerleri daha iyi bul</string>
+    <string name="onboarding_location_desc_new">Konum izni Nearby uygulamasının çevrendeki yerleri daha doğru sıralamasını sağlar. Şimdilik geçebilirsin.</string>
+    <string name="onboarding_notification_title_new">İşe yarayan güncellemeleri kaçırma</string>
+    <string name="onboarding_notification_desc_new">Bildirimler, kaydettiğin yerleri ve gezi güncellemelerini doğru zamanda hatırlatabilir.</string>
+    <string name="onboarding_title_1">Çevrende neler var\nkeşfet</string>
+    <string name="onboarding_desc_1">Restoranlar, kafeler, oteller, otoparklar ve daha fazlası — yakınındaki en iyi yerleri saniyeler içinde bul.</string>
+
+    <string name="onboarding_title_2">Tüm kategoriler,\ntek uygulamada</string>
+    <string name="onboarding_desc_2">Sabah kahvesinden geç akşam yemeğine — yüzlerce kategoriyi keşfet ve tam ihtiyacın olanı bul.</string>
+
+    <string name="onboarding_title_3">Kaydır,\nkeşfet,\nkaydet</string>
+    <string name="onboarding_desc_3">Yakındaki yerleri kart destesi gibi kaydır. Sevdiklerini kaydet, diğerlerini geç — bu kadar basit.</string>
+
+    <string name="onboarding_title_4">Yapay zekâ ile\nseyahat planla</string>
+    <string name="onboarding_desc_4">Yapay zekâ destekli rehberimiz senin için mükemmel rotayı oluştursun. Sadece şehir ve ilgi alanlarını seç — gerisini bize bırak.</string>
+
+    <string name="onboarding_title_5">Favori yerlerini\nkaydet</string>
+    <string name="onboarding_desc_5">İstediğin yeri kaydet ve istediğin zaman eriş — hatta offline. Kişisel şehir rehberin her zaman cebinde.</string>
+
+    <string name="onboarding_title_6">Konumu etkinleştir</string>
+    <string name="onboarding_desc_6">Yakınındaki yerleri gösterebilmemiz için konum erişimine izin ver. Gizliliğin önemli — yalnızca yer keşfi için kullanıyoruz.</string>
+
+    <string name="onboarding_title_7">Güncel kal</string>
+    <string name="onboarding_desc_7">Yakınındaki yerler için kişiselleştirilmiş öneriler al — sabah kahvesi, öğle arası ve akşam favorileri için öneriler.</string>
+
+    <!-- Step 0: Problem — Discovery -->
+    <string name="onboarding_problem_discover_title">Yeni Bir Yerdesin.\nŞimdi Ne Yapacaksın?</string>
+    <string name="onboarding_problem_discover_desc">Tanımadığın bir yerde doğru restoranı, kafeyi veya oteli bulmak sinir bozucu. Sonsuz kaydırma, güvenilmez yorumlar, boşa harcanan zaman.</string>
+    <string name="onboarding_problem_discover_solution">NearBy bunu çözüyor. Nasıl olduğunu gösterelim.</string>
+
+    <!-- Step 1: Discover — Location Picker -->
+    <string name="onboarding_discover_location_title">Her Yeri Keşfet</string>
+    <string name="onboarding_discover_location_desc">Mevcut konumunu kullan veya haritadan bir nokta seç. İstediğin şehirde, istediğin zaman yerleri keşfet.</string>
+
+    <!-- Step 2: Discover — Category Selection -->
+    <string name="onboarding_discover_category_title">Kategori Seç</string>
+    <string name="onboarding_discover_category_desc">Restoranlar, kafeler, oteller, otoparklar — her şey düzenli. Keşfetmek için bir kategoriye dokun.</string>
+
+    <!-- Step 3: Discover — Place Card -->
+    <string name="onboarding_discover_card_title">Harika Yerleri Keşfet</string>
+    <string name="onboarding_discover_card_desc">Puanları, mesafeyi, adresi ve fotoğrafları bir bakışta gör. Detayları keşfetmek için herhangi bir yere dokun.</string>
+
+    <!-- Step 4: Discover — Guide Chat -->
+    <string name="onboarding_discover_chat_title">AI Keşif Rehberin</string>
+    <string name="onboarding_discover_chat_desc">Sesle veya yazıyla her şeyi sor — yakındaki yerler hakkında anında, kişiselleştirilmiş yanıtlar al.</string>
+
+    <!-- Step 5: Discover — Place Search -->
+    <string name="onboarding_discover_search_title">Ara \u0026 Filtrele</string>
+    <string name="onboarding_discover_search_desc">İsme göre ara, kategoriye göre filtrele, liste ve harita görünümü arasında geçiş yap. Tam ihtiyacın olanı bul.</string>
+
+    <!-- Step 6: Problem — Travel -->
+    <string name="onboarding_problem_travel_title">Gezi Planlamak\nSaatler Alıyor</string>
+    <string name="onboarding_problem_travel_desc">Uçuş aramak, otelleri karşılaştırmak, günlük plan yapmak… yorucu. Ya AI hepsini yapabilseydi?</string>
+    <string name="onboarding_problem_travel_solution">AI seyahat planlayıcımız saniyeler içinde hallediyor.</string>
+
+    <!-- Step 7: Travel — Country/City -->
+    <string name="onboarding_travel_destination_title">Hedefini Seç</string>
+    <string name="onboarding_travel_destination_desc">Bir ülke ve şehir seç — AI seyahat planlayıcımız gerisini halleder.</string>
+
+    <!-- Step 8: Travel — Dates & Interests -->
+    <string name="onboarding_travel_details_title">Tarih \u0026 İlgi Alanı Belirle</string>
+    <string name="onboarding_travel_details_desc">Seyahat tarihlerini ve ilgi alanlarını seç. AI sana özel bir gezi planı oluştursun.</string>
+
+    <!-- Step 9: Travel — AI Plan Result -->
+    <string name="onboarding_travel_result_title">Gezin, AI Tarafından Planlandı</string>
+    <string name="onboarding_travel_result_desc">Oteller, uçuşlar ve günlük plan içeren eksiksiz bir gezi programı — saniyeler içinde oluşturuldu.</string>
+
+    <!-- Step 10: Location Permission -->
+    <string name="onboarding_location_title">Konumu Etkinleştir</string>
+    <string name="onboarding_location_desc">Yakınındaki yerleri gösterebilmemiz için konum erişimine izin ver. Gizliliğin önemli — bunu sadece yerel keşif için kullanıyoruz.</string>
+
+    <!-- Step 11: Notification Permission -->
+    <string name="onboarding_notification_title">Haberleri Kaçırma</string>
+    <string name="onboarding_notification_desc">Yakınındaki yerler için kişiselleştirilmiş öneriler al — sabah kahve noktaları, öğle yemeği keşifleri ve akşam favorileri.</string>
+
+    <!-- Onboarding Storyboard -->
+    <string name="onboarding_story_welcome_title">NearBy\'a Hoş Geldin</string>
+    <string name="onboarding_story_welcome_line_1">Etrafındaki harika yerleri bul.</string>
+    <string name="onboarding_story_welcome_line_2">Yola çıkmadan daha iyi geziler planla.</string>
+    <string name="onboarding_story_welcome_line_3">İkisi için de tek uygulama.</string>
+    <string name="onboarding_story_cta_explore">Keşfet</string>
+    <string name="onboarding_story_cta_continue">Devam Et</string>
+    <string name="onboarding_story_cta_plan_trip">Gezini planla</string>
+    <string name="onboarding_story_cta_start">NearBy ile başla</string>
+    <string name="onboarding_story_paris_title">Paris\'tesin.</string>
+    <string name="onboarding_story_paris_desc">Durmaya değecek bir yer bulalım.</string>
+    <string name="onboarding_story_paris_location" translatable="false">Paris, Le Marais</string>
+    <string name="onboarding_story_paris_search">iyi tatlıları olan kahve</string>
+    <string name="onboarding_story_chip_coffee">Kahve</string>
+    <string name="onboarding_story_chip_restaurants">Restoranlar</string>
+    <string name="onboarding_story_chip_top_rated">En yüksek puanlı</string>
+    <string name="onboarding_story_chip_quiet">Sakin yer</string>
+    <string name="onboarding_story_paris_scene_cafes">Yakındaki kafelerle başla.</string>
+    <string name="onboarding_story_paris_scene_restaurants">Fikrin mi değişti? Restoranlara geç.</string>
+    <string name="onboarding_story_paris_scene_chat">Daha spesifik bir şey mi istiyorsun? Chat\'te sor.</string>
+    <string name="onboarding_story_paris_scene_detail">Karar vermeden önce detayları aç.</string>
+    <string name="onboarding_story_paris_scene_map">Sonra haritada çevreyi kontrol et.</string>
+    <string name="onboarding_story_paris_coffee_one_name" translatable="false">Maison Miel</string>
+    <string name="onboarding_story_paris_coffee_one_address" translatable="false">12 Rue Vieille du Temple</string>
+    <string name="onboarding_story_paris_coffee_two_name" translatable="false">Cafe Marais Corner</string>
+    <string name="onboarding_story_paris_coffee_two_address" translatable="false">8 Rue des Francs Bourgeois</string>
+    <string name="onboarding_story_paris_restaurant_one_name" translatable="false">Bistro Rosette</string>
+    <string name="onboarding_story_paris_restaurant_one_address" translatable="false">21 Rue de Bretagne</string>
+    <string name="onboarding_story_paris_restaurant_two_name" translatable="false">Atelier du Diner</string>
+    <string name="onboarding_story_paris_restaurant_two_address" translatable="false">4 Rue de Turenne</string>
+    <string name="onboarding_story_chat_prompt">Sessiz ve iyi tatlıları olan bir kafe bul</string>
+    <string name="onboarding_story_chat_reply">Maison Miel\'i dene. Sakin bir ortamı, güçlü kahvesi ve kaydetmeye değer tatlıları var.</string>
+    <string name="onboarding_story_paris_detail_name" translatable="false">Maison Miel</string>
+    <string name="onboarding_story_paris_detail_address" translatable="false">12 Rue Vieille du Temple, Paris</string>
+    <string name="onboarding_story_detail_status_open">Şu an açık</string>
+    <string name="onboarding_story_map_caption">Sadece mekanı değil, çevresini de gör.</string>
+    <string name="onboarding_story_paris_footer_line_1">Hızlıca bak, netleştir ve karar ver.</string>
+    <string name="onboarding_story_paris_footer_line_2">Bugünün planı bir sonraki seyahatine dönüştüğünde NearBy seninle devam eder.</string>
+    <string name="onboarding_story_bridge_title">Olduğun yerden sıradaki rotana.</string>
+    <string name="onboarding_story_bridge_desc">NearBy keşifle başlar, sonra önündeki yolculuğu kurmana yardım eder.</string>
+    <string name="onboarding_story_new_york_label" translatable="false">New York</string>
+    <string name="onboarding_story_ny_title">Sıradaki durak: New York.</string>
+    <string name="onboarding_story_ny_desc">Havasını bir kez seç. NearBy gezini kursun.</string>
+    <string name="onboarding_story_ny_chip_days">4 gün</string>
+    <string name="onboarding_story_ny_chip_budget">Orta bütçe</string>
+    <string name="onboarding_story_ny_chip_style">Çift</string>
+    <string name="onboarding_story_ny_chip_food">Yemek</string>
+    <string name="onboarding_story_ny_chip_art">Sanat</string>
+    <string name="onboarding_story_ny_chip_walkable">Yürünebilir</string>
+    <string name="onboarding_story_tab_plan">Plan</string>
+    <string name="onboarding_story_tab_hotels">Oteller</string>
+    <string name="onboarding_story_tab_flights">Uçuşlar</string>
+    <string name="onboarding_story_tab_summary">Özet</string>
+    <string name="onboarding_story_day_one">1. Gün: SoHo, High Line, rooftop akşam yemeği</string>
+    <string name="onboarding_story_trip_ready">Gezi hazır</string>
+    <string name="onboarding_story_ny_scene_plan">Destinasyonu, zamanı ve stilini belirle.</string>
+    <string name="onboarding_story_ny_scene_hotels">Rezervasyondan önce nerede kalacağını gör.</string>
+    <string name="onboarding_story_ny_scene_flights">En iyi uçuş seçeneklerini hızlıca karşılaştır.</string>
+    <string name="onboarding_story_ny_scene_summary">Tüm geziyi tek bakışta gör.</string>
+    <string name="onboarding_story_hotel_title">Planına yakın konakla</string>
+    <string name="onboarding_story_hotel_desc">Otelleri planına, bölgene ve gezi tempona göre birlikte değerlendir.</string>
+    <string name="onboarding_story_flight_title">Akışına uyan uçuşu seç</string>
+    <string name="onboarding_story_flight_desc">En iyi rota, saat ve aktarma konforunu geziden çıkmadan karşılaştır.</string>
+    <string name="onboarding_story_summary_title">Her şey tek planda kalır</string>
+    <string name="onboarding_story_summary_desc">Oteller, uçuşlar, rota ve günlük akış tek gezi görünümünde birleşir.</string>
+    <string name="onboarding_story_ny_footer_line_1">Tek plan. Haritada hazır.</string>
+    <string name="onboarding_story_ny_footer_line_2">Uçuşlar, konaklama ve günlük akış tek yerde.</string>
+
+    <!-- Login Screen (EKLENDİ) -->
+    <string name="login_eyebrow">Nearby</string>
+    <string name="login_title">Nearby\u0027a giriş yap</string>
+    <string name="login_subtitle">Nereye gideceğine daha hızlı karar ver, sonra otel, uçuş ve bütçesiyle tüm seyahatini tek planda topla.</string>
+    <string name="login_explore_section_title">Keşfet modu</string>
+    <string name="login_explore_section_subtitle">Yakında nereye gideceğini hızla netleştir.</string>
+    <string name="login_travel_section_title">Seyahat modu</string>
+    <string name="login_travel_section_subtitle">Fikri gerçek bir geziye dönüştüren 2 güçlü akış.</string>
+    <string name="login_feature_explore_ai_title">O an ne istediğini AI’a söyle</string>
+    <string name="login_feature_explore_ai_desc">Asistana ne istediğini yaz — rastgele liste değil, sana uyan yerleri seç.</string>
+    <string name="login_feature_explore_visual_title">Fotoğraftan veya ekrandan yer bul</string>
+    <string name="login_feature_explore_visual_desc">Geziyorum Modu açıkken yürürken yakındaki ilgini çekecek yerler bildirimle düşsün.</string>
+    <string name="login_feature_explore_detail_title">Karar verdiren detayları hemen gör</string>
+    <string name="login_feature_explore_detail_desc">Açık mı, yoğun mu, gitmeye değer mi — yola çıkmadan tüm yer bilgisi elinde.</string>
+    <string name="login_feature_travel_build_title">İster Nearby oluştursun, ister sen kur</string>
+    <string name="login_feature_travel_build_desc">Keşfet akışı bulunduğun şehre göre ayarlanır, hareket ettikçe yenilenir.</string>
+    <string name="login_feature_travel_bundle_title">Otel, uçuş ve bütçeyi birlikte gör</string>
+    <string name="login_feature_travel_bundle_desc">Beğendiğin yerleri kaydet — koleksiyonun her zaman yanında olsun.</string>
+    <string name="login_sign_in_hint">Yerlerin ve gezilerinle devam etmek için giriş yap.</string>
+    <string name="login_feature_discover">Yakındaki restoranları, kafeleri, parkları \u0026 daha fazlasını keşfet</string>
+    <string name="login_feature_visual_search">Fotoğraf çek \u0026 AI ile herhangi bir yeri tanı</string>
+    <string name="login_feature_save">Favori yerlerini kaydet \u0026 istediğin zaman eriş</string>
+    <string name="login_feature_routes">Birden fazla yer arasında özel rotalar oluştur</string>
+    <string name="login_feature_ai">Seyahat rehberinden kişiselleştirilmiş planlar al</string>
+    <string name="login_feature_sync">Verilerini tüm cihazlarda güvenle senkronize et</string>
+    <string name="login_sign_in_google">Google ile Devam Et</string>
+    <string name="login_continue_as_guest">Misafir olarak devam et</string>
+    <string name="guest_wall_title">Kaydetmek için giriş yap</string>
+    <string name="guest_wall_subtitle">Yerlerini, gezilerini ve keşiflerini saklamak için ücretsiz bir hesap aç.</string>
+    <string name="guest_wall_sign_in">Giriş yap</string>
+    <string name="guest_wall_dismiss">Şimdilik değil</string>
+    <string name="profile_guest_title">Misafir olarak geziyorsun</string>
+    <string name="profile_guest_subtitle">Yerleri kaydetmek, gezi planlamak ve cihazlar arası eşitlemek için giriş yap.</string>
+    <string name="login_footer">Giriş yaparak Gizlilik Politikamızı ve Hizmet Koşullarımızı kabul etmiş olursun.</string>
+    <string name="login_legal_intro">Devam ederek</string>
+    <string name="login_legal_privacy">Gizlilik Politikası</string>
+    <string name="login_legal_and">ve</string>
+    <string name="login_legal_terms">Hizmet Koşulları</string>
+    <string name="login_legal_outro">\'nı kabul etmiş olursunuz</string>
+
+    <!-- Home Screen -->
+    <string name="home_search_hint_1">Nereye?</string>
+    <string name="home_search_hint_2">Kahve mi arıyorsun?</string>
+    <string name="home_search_hint_3">Yakındaki parkları bul...</string>
+    <string name="home_search_hint_4">Civardaki en iyi pizza?</string>
+    <string name="home_search_hint_5">Müze mi bakıyorsun?</string>
+    <string name="home_search_hint_6">Yakındaki eczaneler?</string>
+    <string name="home_search_hint_7">Yakındaki benzin istasyonları?</string>
+    <string name="home_welcome">Hoş Geldin</string>
+    <string name="home_discovery_nearby">%1$s yakında</string>
+    <string name="home_places_searching">Yakındaki yerler aranıyor…</string>
+    <string name="home_places_found">%1$d yer bulundu</string>
+    <string name="home_finding_nearby">Yakındakiler bulunuyor...</string>
+    <string name="home_tap_to_find">%1$s yer bulmak için dokun</string>
+    <string name="home_remove_from_saved">Kaydedilenlerden kaldır</string>
+    <string name="home_category_coffee">Kafeler</string>
+    <string name="home_category_restaurants">Restoranlar</string>
+    <string name="home_category_parks">Parklar</string>
+    <string name="home_category_hotels">Oteller</string>
+    <string name="home_category_attractions">Turistik</string>
+    <string name="category_pharmacy">Eczane</string>
+    <string name="category_atm">ATM</string>
+    <string name="category_gas_station">Benzinlik</string>
+    <string name="category_hospital">Hastane</string>
+    <string name="category_market">Market</string>
+    <string name="category_parking">Otopark</string>
+    <string name="category_restroom">Tuvalet</string>
+    <string name="category_auto_service">Oto Servis</string>
+    <string name="category_camping">Kamp</string>
+    <string name="category_bank">Banka</string>
+    <string name="category_museum">Müze</string>
+    <string name="category_religious_places">Dini Yerler</string>
+    <string name="category_shopping">Alışveriş</string>
+    <string name="category_beauty_hair">Kuaför</string>
+    <string name="category_cinema">Sinema</string>
+    <string name="category_nightlife">Gece Hayatı</string>
+    <string name="category_gym">Spor Salonu</string>
+    <string name="home_category_options">%1$d seçenek</string>
+
+    <string name="home_category_recommended">Önerilenler</string>
+
+    <!-- Profile Screen -->
+    <string name="profile_title">Profil &amp; Ayarlar</string>
+    <string name="profile_discovery_preferences">KEŞİF TERCİHLERİ</string>
+    <string name="profile_distance_unit">Mesafe Birimi</string>
+    <string name="profile_search_radius">Arama Yarıçapı</string>
+    <string name="profile_app_settings">UYGULAMA AYARLARI</string>
+    <string name="profile_notifications">Bildirimler</string>
+    <string name="profile_dark_mode">Karanlık Mod</string>
+    <string name="profile_home_radius">Keşif Yarıçapı</string>
+    <string name="profile_quick_actions">HIZLI İŞLEMLER</string>
+    <string name="profile_stat_conversations">Sohbet</string>
+    <string name="profile_stat_saved">Beğeni</string>
+    <string name="profile_stat_trips">Seyahat</string>
+    <string name="profile_information">BİLGİ</string>
+    <string name="profile_account">HESAP</string>
+    <string name="profile_settings_title">Ayarlar</string>
+    <string name="profile_open_settings">Diğer ayarlar</string>
+    <string name="profile_open_settings_subtitle">Gizlilik, hesap ve yasal seçenekler</string>
+    <string name="profile_about">Hakkında</string>
+    <string name="profile_version">Versiyon %1$s</string>
+    <string name="profile_feedback">Geri Bildirim</string>
+    <string name="profile_restore_purchase">Satın Alımı Geri Yükle</string>
+    <string name="profile_restore_success">Satın alımlar başarıyla geri yüklendi.</string>
+    <string name="profile_store_unavailable">Mağaza sayfası açılamadı.</string>
+    <string name="profile_privacy_policy">Gizlilik Politikası</string>
+    <string name="profile_terms">Kullanım Koşulları</string>
+    <string name="profile_sign_out">Çıkış Yap</string>
+    <string name="feedback_title">Geri Bildirim</string>
+    <string name="feedback_subtitle">Nelerin iyi çalıştığını veya neleri geliştirmemiz gerektiğini bizimle paylaş.</string>
+    <string name="feedback_hint">Mesajını buraya yaz</string>
+    <string name="feedback_send">Gönder</string>
+    <string name="feedback_success">Teşekkürler, geri bildirimin gönderildi.</string>
+    <string name="feedback_pending_message">Geri bildirim gönderimi yakında aktif olacak.</string>
+    <string name="profile_sub_active">%1$s abonelik aktif</string>
+    <string name="profile_sub_unlock">Premium özelliklerin kilidini aç</string>
+    <string name="profile_sub_active_badge">Aktif</string>
+    <string name="profile_sub_upgrade">Pro\'ya Yükselt</string>
+
+    <!-- EKLENDİ: English'te olup TR'de eksik olan logout dialog -->
+    <string name="logout_dialog_title">Çıkış Yap</string>
+    <string name="logout_dialog_message">Çıkış yapmak istediğine emin misin?</string>
+    <string name="logout_confirm">Çıkış Yap</string>
+
+    <!-- Hesap Silme Dialogları -->
+    <string name="delete_account_title">Hesabı Sil?</string>
+    <string name="delete_account_message">Hesabın, kayıtlı mekanların, gezilerin, arama geçmişin ve tüm kişisel verilerin kalıcı olarak silinecek.\n\nBu işlem geri alınamaz.</string>
+    <string name="delete_account_continue">Devam Et</string>
+    <string name="delete_account_final_title">Kesinlikle emin misin?</string>
+    <string name="delete_account_final_message">Tüm verilerin sunucularımızdan kalıcı olarak silinecek. Bu adımdan sonra hesabını veya ilişkili hiçbir veriyi kurtaramazsın.</string>
+    <string name="delete_account_confirm">Hesabımı Sil</string>
+    <string name="delete_account_deleting">Hesap siliniyor…</string>
+    <string name="delete_account_error">Hesap silinemedi. Lütfen tekrar dene.</string>
+
+    <!-- Saved Screen -->
+    <string name="saved_places_title">Kaydedilen Yerler</string>
+    <string name="saved_empty_title">Kaydedilmiş Yer Yok</string>
+    <string name="saved_empty_desc">Keşfetmeye başla ve hatırlamak istediğin\nyerleri kaydet</string>
+    <string name="saved_explore_button">Yerleri Keşfet</string>
+
+    <!-- Routes Screen -->
+    <string name="routes_title">Rotalarım</string>
+    <string name="routes_new_button">Yeni Rota</string>
+    <string name="routes_empty_title">Kayıtlı Rota Yok</string>
+    <string name="routes_empty_desc">İlk özel rotanı oluştur\nve şehri keşfet</string>
+    <string name="routes_create_button">Yeni Rota Oluştur</string>
+    <string name="routes_stops_badge">DURAK</string>
+
+    <!-- Search Screen -->
+    <string name="search_where_explore">Nereyi keşfetmek istersiniz?</string>
+    <string name="search_use_current_location">Mevcut konumumu kullan</string>
+    <string name="search_locations">KONUMLAR</string>
+    <string name="search_recent">SON ARAMALAR</string>
+    <string name="search_clear_all">Tümünü temizle</string>
+    <string name="search_places_title">Yakınlarda Keşfet</string>
+    <string name="search_places_hint">Kahve dükkanları, restoranlar...</string>
+    <string name="search_list_view">Liste Görünümü</string>
+    <string name="search_map_view">Harita Görünümü</string>
+    <string name="search_filters">Filtreler</string>
+    <string name="search_region_title">Bölge Ara</string>
+    <string name="search_nearby_location_label">%1$s yakınlarında keşfet</string>
+    <string name="search_quick_filters">HIZLI FİLTRELER</string>
+    <string name="search_apply_filters">Filtreleri Uygula</string>
+    <string name="search_view_details">Detayları Gör</string>
+    <string name="search_sort_by">SIRALAMA</string>
+    <string name="search_sort_distance">En Yakın</string>
+    <string name="search_sort_rating">En Yüksek Puan</string>
+    <string name="search_sort_relevance">İlgililik</string>
+    <string name="search_max_distance">MAKSİMUM MESAFE</string>
+    <string name="search_browse_category">Kategoriye Göre Göz At</string>
+    <string name="search_no_places_found">Yer bulunamadı</string>
+    <string name="search_no_places_desc">Aramanı veya filtrelerini ayarlamayı dene</string>
+    <string name="search_found_n_places">Yakınında %1$d yer bulundu</string>
+    <string name="search_selected_location">Seçili Konum</string>
+    <string name="search_searching_around">Buralarda aranıyor</string>
+    <string name="search_reviews_count">(%1$s değerlendirme)</string>
+    <string name="category_bakery">Fırın</string>
+    <string name="category_beach">Plaj</string>
+    <string name="category_art_gallery">Sanat Galerisi</string>
+    <string name="category_book_store">Kitapçı</string>
+    <string name="category_spa">Spa</string>
+    <string name="category_dog_park">Köpek Parkı</string>
+
+    <!-- Place Detail (redesigned, unified) -->
+    <string name="place_detail_field_address">Adres</string>
+    <string name="place_detail_field_phone">Telefon</string>
+    <string name="place_detail_field_price">Fiyat</string>
+    <string name="place_detail_field_cuisine">Mutfak</string>
+    <string name="place_status_closed">Kapalı</string>
+    <string name="place_detail_analysis_more">Detaylı analizi gör</string>
+    <string name="place_detail_analysis_less">Daha az göster</string>
+    <string name="place_detail_analysis_title">NearBy Analizi</string>
+    <string name="place_detail_insights_title">Öne çıkan içgörüler</string>
+    <string name="place_detail_why_title">Sana neden uygun olabilir?</string>
+    <string name="place_detail_amenities_title">Olanaklar</string>
+    <string name="place_detail_practical_title">Pratik bilgiler</string>
+    <string name="place_detail_sources_title">Kaynaklar</string>
+    <string name="place_detail_ratings_count">%1$s değerlendirme</string>
+    <string name="place_detail_score_value">%1$s/10</string>
+    <string name="place_detail_category_label">Kategori</string>
+
+    <!-- Place Details -->
+    <string name="place_details_photo_description">%1$s fotoğrafı %2$d</string>
+    <string name="place_details_free_wifi">Ücretsiz Wi-Fi</string>
+    <string name="place_details_website">Web Sitesi</string>
+    <string name="place_details_share_chooser">Yeri paylaş</string>
+    <string name="place_details_add_to_route">Rotaya Ekle</string>
+    <string name="place_details_hours_not_available">Çalışma saatleri mevcut değil</string>
+    <string name="place_details_what_people_say">İnsanlar ne diyor?</string>
+    <string name="place_details_reviews">değerlendirme</string>
+    <string name="place_details_reviews_with_count">(%1$s değerlendirme)</string>
+    <string name="place_details_rating_breakdown">Puan Dağılımı</string>
+    <string name="saved">Kaydedildi</string>
+
+    <!-- Explore Category -->
+    <string name="explore_category_discover">Keşfet</string>
+    <string name="explore_category_top_rated">En Yüksek Puan</string>
+    <string name="explore_category_empty">Yakınlarda %1$s bulunamadı</string>
+    <string name="explore_category_empty_desc">Filtrelerini değiştirmeyi veya başka bir bölgede aramayı dene.</string>
+
+    <!-- Route Planner -->
+    <string name="route_planner_create_title">Rota Oluştur</string>
+    <string name="route_planner_set_anchor">Bir başlangıç noktası belirle</string>
+    <string name="route_planner_search_hint">Şehir, mahalle ara..</string>
+    <string name="route_planner_select_places">Yerleri Seç</string>
+    <string name="route_planner_selected_badge">SEÇİLDİ</string>
+    <string name="route_planner_select_category_prompt">Başlamak için bir kategori seçin</string>
+    <string name="route_planner_review_title">Rotayı İncele</string>
+    <string name="route_planner_fine_tune">Rotayı düzenle</string>
+    <string name="route_planner_name_hint">Rota Adı</string>
+    <string name="route_planner_unnamed_place">Adsız Yer</string>
+    <string name="route_planner_save_button">Rotayı Kaydet</string>
+    <string name="close">Kapat</string>
+
+    <string name="distance_unit_kilometers">Kilometre</string>
+    <string name="distance_unit_miles">Mil</string>
+    <string name="optimization_fastest">En Hızlı</string>
+    <string name="optimization_open_now">Açık Olan Öncelikli</string>
+    <string name="optimization_shortest">En Kısa Mesafe</string>
+
+    <!-- Route Tags -->
+    <string name="tag_food">Yemek</string>
+    <string name="tag_walking">Gezinti</string>
+    <string name="tag_nature">Doğa</string>
+    <string name="tag_shopping">Alışveriş</string>
+    <string name="tag_business">İş</string>
+    <string name="tag_nightlife">Gece Hayatı</string>
+    <string name="tag_culture">Kültür</string>
+    <string name="tag_sports">Spor</string>
+
+    <!-- Travel Modes -->
+    <string name="travel_mode_walking">Yürüyüş</string>
+    <string name="travel_mode_driving">Araç</string>
+    <string name="travel_mode_transit">Toplu Taşıma</string>
+
+    <!-- Amenities -->
+    <string name="amenity_electricity">Elektrik</string>
+    <string name="amenity_water">Su</string>
+    <string name="amenity_wifi">Wi-Fi</string>
+    <string name="amenity_toilet">Tuvalet</string>
+    <string name="amenity_shower">Duş</string>
+    <string name="amenity_fire">Ateş Alanı</string>
+    <string name="amenity_parking">Otopark</string>
+    <string name="amenity_market">Market</string>
+    <string name="amenity_dogs_allowed">Köpek Dostu</string>
+    <string name="amenity_wheelchair">Engelli Erişimi</string>
+    <string name="amenity_vegetarian">Vejetaryen</string>
+    <string name="amenity_outdoor_seating">Açık Hava</string>
+    <string name="amenity_kids_friendly">Çocuk Dostu</string>
+
+    <!-- Location Selector -->
+    <string name="location_selector_title">Konum Seçin</string>
+    <string name="location_selector_search_placeholder">Konum ara...</string>
+    <string name="location_selector_use_current">Mevcut konumumu kullan</string>
+    <string name="location_selector_or">veya</string>
+    <string name="location_selector_select_country">Ülke Seçin</string>
+    <string name="location_selector_select_city">Şehir Seçin</string>
+    <string name="location_selector_confirm">Onayla</string>
+    <string name="location_selector_pick_on_map">Haritadan seç</string>
+    <string name="location_selector_pick_on_map_desc">Konum seçmek için haritayı sürükleyin</string>
+    <string name="map_picker_confirm">Konumu Onayla</string>
+    <string name="map_picker_loading">Aranıyor…</string>
+    <string name="map_picker_unknown_location">Bilinmeyen Konum</string>
+    <string name="location_default_name">İstanbul (Varsayılan)</string>
+    <string name="location_permission_rationale_title">Konum İzni Gerekli</string>
+    <string name="location_permission_rationale_message">Yakınındaki yerleri göstermek için konumuna erişmemiz gerekiyor.</string>
+    <string name="location_services_rationale_title">Konum Servisleri Kapalı</string>
+    <string name="location_services_rationale_message">Lütfen cihaz ayarlarından konum servislerini etkinleştirin.</string>
+    <string name="location_permission_denied_permanently_title">İzin Kalıcı Olarak Reddedildi</string>
+    <string name="location_permission_denied_permanently_message">Konum izni kalıcı olarak reddedildi. Mevcut konumunuzu kullanmak için lütfen uygulama ayarlarından izni etkinleştirin.</string>
+    <string name="location_permission_open_settings">Uygulama Ayarlarını Aç</string>
+
+    <!-- Home Sort -->
+    <string name="home_sort_title">Mekanları Sırala</string>
+    <string name="home_sort_by_rating">PUANA GÖRE</string>
+    <string name="home_sort_rating_desc">En yüksek puan önce</string>
+    <string name="home_sort_rating_asc">En düşük puan önce</string>
+    <string name="home_sort_by_distance">MESAFEYE GÖRE</string>
+    <string name="home_sort_distance_asc">En yakın önce</string>
+    <string name="home_sort_distance_desc">En uzak önce</string>
+    <string name="home_sort_apply">Değişiklikleri Uygula</string>
+
+    <!-- Empty Places State -->
+    <string name="home_empty_title">Yakında mekan bulunamadı</string>
+    <string name="home_empty_radius_desc">Daha fazla mekan keşfetmek için arama yarıçapını artırmayı deneyin</string>
+    <string name="home_radius_info_note">Bu yarıçap içindeki sonuçlar tam kesinlikte olmayabilir. En doğru mesafe ve rota detayları için harita uygulamanızı kullanın.</string>
+    <string name="home_empty_location_desc">Veya farklı bir konum seçin</string>
+    <string name="home_empty_change_location">Konum Değiştir</string>
+
+    <!-- Visual Search (EKLENDİ: English'te olup TR'de eksik olanlar) -->
+    <string name="visual_search_title">Görsel Arama</string>
+    <string name="visual_search_select_image_title">Fotoğrafındaki Yeri Bul</string>
+    <string name="visual_search_select_image_desc">Bir anıtın, binanın veya turistik noktanın fotoğrafını çek — biz bulalım ve yakındaki yerleri gösterelim!</string>
+    <string name="visual_search_select_button">Görsel Seç</string>
+    <string name="visual_search_analyzing">Bu yer aranıyor...</string>
+    <string name="visual_search_analyzing_landmarks">Görsel analiz ediliyor</string>
+    <string name="visual_search_landmarks_found">🎉 Bulduk!</string>
+    <string name="visual_search_nearby_places">Benzer Yakın Mekanlar</string>
+    <string name="visual_search_confidence">Güven: %1$s</string>
+    <string name="visual_search_location_available">Konum mevcut</string>
+    <string name="visual_search_no_landmark_title">Bir Yer Bulunamadı</string>
+    <string name="visual_search_no_landmark_desc">Bu fotoğrafta belirli bir yer tanınamadı. Ünlü bir anıt, bina veya turistik yerin net bir fotoğrafını çekmeyi deneyin.</string>
+    <string name="visual_search_try_different">Başka Bir Fotoğraf Dene</string>
+    <string name="visual_search_select_new">Yeni Görsel Seç</string>
+    <string name="visual_search_select_source">Görsel Kaynağı Seç</string>
+    <string name="visual_search_camera">Kamera</string>
+    <string name="visual_search_gallery">Galeri</string>
+    <string name="visual_search_camera_desc">Yeni fotoğraf çek</string>
+    <string name="visual_search_gallery_desc">Galeriden seç</string>
+    <string name="visual_search_no_landmark_snackbar">Tanınabilir bir yer bulunamadı</string>
+    <string name="visual_search_analysis_failed">Analiz başarısız</string>
+    <string name="visual_search_social_hint">Instagram veya TikTok linki yapıştır</string>
+    <string name="visual_search_social_search">Ara</string>
+    <string name="visual_search_or_divider">veya</string>
+    <string name="visual_search_social_title">Sosyal Medyadan Ara</string>
+    <string name="visual_search_social_desc">Konumu bulmak için Instagram veya TikTok linki yapıştır</string>
+    <string name="visual_search_social_location">📍 %1$s</string>
+    <string name="visual_search_social_no_location">Bu paylaşımda konum bulunamadı</string>
+    <string name="visual_search_history_title">Son Analizler</string>
+    <string name="visual_search_history_subtitle">Tekrar aç</string>
+    <string name="visual_search_history_link_badge">LİNK</string>
+    <string name="visual_search_history_image_badge">FOTO</string>
+
+    <!-- Visual Search - zaten TR’de olanlar -->
+    <string name="visual_search_status_queued">Analiz sırasına alındı...</string>
+    <string name="visual_search_status_processing_link">İçerik işleniyor...</string>
+    <string name="visual_search_status_scanning_visuals">Görsel ipuçları taranıyor...</string>
+    <string name="visual_search_status_analyzing_audio">Ses ve ortam analizi yapılıyor...</string>
+    <string name="visual_search_status_matching_database">Dünya veri tabanıyla eşleştiriliyor...</string>
+    <string name="visual_search_status_finalizing">Konum ayrıntıları doğrulanıyor...</string>
+    <string name="visual_search_error_generic">Beklenmedik bir hata oluştu</string>
+    <string name="visual_search_error_file_read">Dosya okunamadı</string>
+    <string name="visual_search_error_link_analysis">Link analizi başarısız oldu</string>
+    <string name="visual_search_error_no_location">Lokasyon bulunamadı</string>
+    <string name="visual_search_error_timeout">Zaman aşımı: Sunucu çok geç yanıt verdi</string>
+    <string name="visual_search_error_search_failed">Mekan araması başarısız: %1$s</string>
+    <string name="visual_search_error_no_places">Bu görselde tanınabilir bir yer bulunamadı</string>
+    <string name="visual_search_error_social_no_location">Bu paylaşımda konum bilgisi bulunamadı</string>
+    <string name="visual_search_error_enter_link">Lütfen bir link girin</string>
+    <string name="visual_search_powered_by">VisionAtlas™ ile güçlendirildi</string>
+    <string name="visual_search_subtitle_ready">Yapay zeka destekli konum tespiti</string>
+    <string name="visual_search_subtitle_processing">İşleniyor…</string>
+    <string name="visual_search_subtitle_complete">Analiz tamamlandı</string>
+    <string name="visual_search_subtitle_no_results">Sonuç bulunamadı</string>
+    <string name="visual_search_cancel_title">Analizi İptal Et?</string>
+    <string name="visual_search_cancel_desc">Yapay zeka hâlâ görselinizi analiz ediyor. İptal etmek istediğinize emin misiniz?</string>
+    <string name="visual_search_cancel_yes">Analizi İptal Et</string>
+    <string name="visual_search_cancel_no">Devam Et</string>
+
+    <!-- Travel Agent Wizard -->
+    <string name="wizard_title_destination">Hedef Seçin</string>
+    <string name="wizard_title_city">Şehir Seçin</string>
+    <string name="wizard_title_dates">Tarih Seçin</string>
+    <string name="wizard_title_interests">İlgi Alanları Seçin</string>
+
+    <string name="wizard_country_title">Nereye gidiyoruz?</string>
+    <string name="wizard_country_subtitle">Hedefinizi arayın</string>
+    <string name="wizard_no_countries">Ülke bulunamadı</string>
+
+    <string name="wizard_city_title">Hangi şehir?</string>
+    <string name="wizard_no_cities">Şehir bulunamadı</string>
+
+    <string name="wizard_date_title">Kaç gün?</string>
+    <string name="wizard_date_subtitle">Mükemmel seyahat sürenizi planlayacağız</string>
+    <string name="wizard_days_suffix">Gün</string>
+
+    <!-- Travel Type Step -->
+    <string name="wizard_title_travel_type">Seyahat Tipi</string>
+    <string name="wizard_travel_type_title">Kiminle seyahat ediyorsunuz?</string>
+    <string name="wizard_travel_type_subtitle">Planınızı kişiselleştirmemize yardımcı olur</string>
+    <string name="wizard_travel_solo">Yalnız</string>
+    <string name="wizard_travel_solo_desc">Bağımsız &amp; esnek</string>
+    <string name="wizard_travel_couple">Çift</string>
+    <string name="wizard_travel_couple_desc">Romantik kaçamak</string>
+    <string name="wizard_travel_family">Aile</string>
+    <string name="wizard_travel_family_desc">Her yaşa uygun eğlence</string>
+    <string name="wizard_travel_friends">Arkadaşlar</string>
+    <string name="wizard_travel_friends_desc">Grup macerası</string>
+    <string name="wizard_children_title">Çocukların yaşları</string>
+    <string name="wizard_add_child">Çocuk ekle</string>
+    <string name="wizard_child_age">Yaş %1$d</string>
+    <string name="wizard_remove_child">Kaldır</string>
+
+    <!-- Budget Step -->
+    <string name="wizard_title_budget">Bütçe</string>
+    <string name="wizard_budget_title">Bütçeniz nedir?</string>
+    <string name="wizard_budget_subtitle">Önerilerimizi bütçenize göre ayarlayacağız</string>
+    <string name="wizard_budget_low">Ekonomik</string>
+    <string name="wizard_budget_low_desc">Ücretsiz yerler, sokak yemekleri, parklar</string>
+    <string name="wizard_budget_mid">Orta Seviye</string>
+    <string name="wizard_budget_mid_desc">Ücretsiz &amp; ücretli karışım, yerel restoranlar</string>
+    <string name="wizard_budget_premium">Premium</string>
+    <string name="wizard_budget_premium_desc">Lüks restoranlar, özel deneyimler</string>
+
+    <!-- Pace Step -->
+    <string name="wizard_title_pace">Günlük Tempo</string>
+    <string name="wizard_pace_title">Nasıl seyahat etmeyi seversiniz?</string>
+    <string name="wizard_pace_subtitle">Günlük ritminizi belirleyin</string>
+    <string name="wizard_pace_relaxed">Rahat</string>
+    <string name="wizard_pace_relaxed_desc">2–3 yer · Bol serbest zaman</string>
+    <string name="wizard_pace_moderate">Dengeli</string>
+    <string name="wizard_pace_moderate_desc">4–5 yer · Dengeli gün</string>
+    <string name="wizard_pace_intensive">Yoğun</string>
+    <string name="wizard_pace_intensive_desc">6–7 yer · Mümkün olduğunca çok gör</string>
+
+    <!-- Transport in Pace step -->
+    <string name="wizard_transport_title">Nasıl ulaşım kullanırsınız?</string>
+    <string name="wizard_transport_walking">Yürüyerek</string>
+    <string name="wizard_transport_driving">Araç</string>
+    <string name="wizard_transport_public">Toplu Taşıma</string>
+    <string name="wizard_transport_mixed">Karışık</string>
+
+    <string name="wizard_interests_title">Neye odaklanmak istiyorsunuz?</string>
+    <string name="wizard_interests_subtitle">Uygun olanları seçin.</string>
+    <string name="wizard_create_route">Rota Oluştur</string>
+    <string name="wizard_inspire_me">Bana İlham Ver</string>
+    <string name="wizard_inspire_empty">Şu anda ilham verici destinasyonlar bulamadık. Lütfen biraz sonra tekrar deneyin.</string>
+    <string name="wizard_inspire_flight_price">Uçuş: %1$s</string>
+
+    <string-array name="wizard_interests_list">
+        <item>🍔 Yemek &amp; Kafeler</item>
+        <item>🏛️ Kültür &amp; Tarih</item>
+        <item>🌲 Doğa &amp; Parklar</item>
+        <item>🛍️ Alışveriş</item>
+        <item>🎉 Gece Hayatı</item>
+        <item>🎨 Sanat &amp; Müzeler</item>
+        <item>🌅 Manzara Noktaları</item>
+        <item>🧘 Rahatlama &amp; Wellness</item>
+        <item>🏖️ Sahil &amp; Deniz Kenarı</item>
+        <item>🥂 Gurme Mekanlar</item>
+        <item>🚶 Yerel Gizli Noktalar</item>
+        <item>⚽ Spor &amp; Aktiviteler</item>
+        <item>👨‍👩‍👧‍👦 Aile Dostu</item>
+        <item>📸 Instagram Noktaları</item>
+    </string-array>
+
+    <!-- Revision (Phase 2) -->
+    <string name="revision_title">Günü Düzenle</string>
+    <string name="revision_lighten">Hafiflet</string>
+    <string name="revision_intensify">Daha Fazla</string>
+    <string name="revision_change_theme">Yeni Tema</string>
+    <string name="revision_replace">Değiştir</string>
+    <string name="revision_freeform_hint">AI\'a ne değiştirmesini söyleyin…</string>
+    <string name="revision_send">Gönder</string>
+    <string name="revision_in_progress">AI düzenliyor…</string>
+
+    <!-- Assistant (Phase 3) -->
+    <string name="assistant_ask">AI Rehbere Sor</string>
+    <string name="assistant_hint">Bu bölge hakkında bir şey sorun…</string>
+    <string name="assistant_loading">Öneriler alınıyor…</string>
+    <string name="assistant_close">Kapat</string>
+
+    <!-- Budget (Phase 4) -->
+    <string name="budget_estimate">Bütçe Hesapla</string>
+    <string name="budget_loading">Maliyetler hesaplanıyor…</string>
+    <string name="budget_total">Toplam Tahmin</string>
+    <string name="budget_daily_avg">Günlük Ortalama</string>
+    <string name="budget_day_title">Gün %1$d</string>
+    <string name="budget_tips">Tasarruf İpuçları</string>
+    <string name="budget_close">Kapat</string>
+    <string name="chip_budget">Bütçe</string>
+
+    <!-- Chat -->
+    <string name="chat_title">Sohbet</string>
+    <string name="chat_empty_hint">Geziniz hakkında soru sorun veya değişiklik isteyin</string>
+    <string name="chat_input_hint">Soru sorun veya değişiklik isteyin…</string>
+    <string name="chat_send">Gönder</string>
+    <string name="chat_view_plan">Planı Gör</string>
+    <string name="chat_applying_changes">Değişiklikler uygulanıyor…</string>
+
+    <!-- Travel Map Screen -->
+    <string name="travel_plan_your_trip">Seyahatini Planla</string>
+    <string name="travel_create_ai_itinerary">Bir sonraki maceran için yapay zeka destekli bir gezi planı oluştur</string>
+    <string name="travel_start_planning">Planlamaya Başla</string>
+    <string name="travel_tab_plan">Plan</string>
+    <string name="travel_tab_trips">Geziler</string>
+    <string name="travel_tab_flights">Uçuşlar</string>
+    <string name="travel_tab_hotels">Oteller</string>
+    <string name="travel_tab_search">Ara</string>
+    <string name="travel_toolbar_generating">Plan hazırlanıyor</string>
+    <string name="travel_toolbar_draft_plan">Taslak plan</string>
+    <string name="travel_toolbar_choose_location">Konum seç</string>
+    <string name="travel_toolbar_build_route">Rotanı oluştur</string>
+    <string name="travel_toolbar_organize_trip">Gezini düzenle</string>
+    <string name="travel_map_create_ai_plan">Yapay Zeka Planı</string>
+    <string name="travel_map_create_manual_plan">Manuel Plan</string>
+    <string name="travel_day_number">Gün %1$d</string>
+    <string name="travel_trip_to">%1$s Gezisi</string>
+    <string name="travel_days_places">%1$d Gün • %2$d Yer</string>
+    <string name="travel_n_days">%1$d Gün</string>
+    <string name="travel_n_places"> • %1$d Yer</string>
+    <string name="travel_n_min">%1$d dk</string>
+    <string name="travel_approve_plan">Planı Onayla – Haritada Göster</string>
+    <string name="travel_add_suggestion">Öneri Ekle</string>
+    <string name="travel_create_plan">Plan Oluştur</string>
+    <string name="travel_saved_trips_empty">Kayıtlı gezileriniz burada görünecek</string>
+    <string name="travel_create_first_trip">Başlamak için ilk gezinizi oluşturun!</string>
+    <string name="travel_trips_load_more">Daha fazla (%1$d / %2$d)</string>
+    <string name="travel_trips_loading_more">Yükleniyor…</string>
+    <string name="travel_trips_all_loaded">%1$d gezinin tamamı yüklendi</string>
+    <string name="travel_i_have_trips">Zaten gezilerim var</string>
+    <string name="travel_no_countries">Ülke bulunamadı</string>
+
+    <!-- Travel Content Descriptions -->
+    <string name="travel_cd_back">Geri</string>
+    <string name="travel_cd_discard">İptal</string>
+    <string name="travel_cd_delete_trip">Geziyi sil</string>
+    <string name="travel_rename_trip">Geziyi yeniden adlandır</string>
+    <string name="travel_cd_remove">Kaldır</string>
+
+    <!-- Travel Error/Toast Messages -->
+    <string name="travel_error_generation_expired">Oluşturma süresi doldu veya başarısız oldu</string>
+    <string name="travel_error_generation_failed">Oluşturma başlatılamadı</string>
+    <string name="travel_error_approval_failed">Onaylama başarısız oldu</string>
+    <string name="travel_place_removed">Yer kaldırıldı</string>
+    <string name="travel_undo">Geri Al</string>
+    <string name="travel_regenerating_day">Gün %1$d yeniden oluşturuluyor…</string>
+    <string name="travel_trip_ended">Gezi sona erdi ve geçmişe kaydedildi</string>
+    <string name="travel_load_failed">Gezi yüklenemedi</string>
+    <string name="travel_trip_deleted">Gezi silindi</string>
+    <string name="travel_delete_failed">Gezi silinemedi</string>
+    <string name="travel_trip_duplicated">Gezi yeni taslak olarak kopyalandı</string>
+
+    <!-- Travel Generation Steps -->
+    <string name="travel_gen_step1_title">Tercihleriniz Analiz Ediliyor</string>
+    <string name="travel_gen_step1_subtitle">İlgi alanlarınız anlaşılıyor</string>
+    <string name="travel_gen_step2_title">Gizli Hazineler Keşfediliyor</string>
+    <string name="travel_gen_step2_subtitle">En iyi noktalar aranıyor</string>
+    <string name="travel_gen_step3_title">Yolculuğunuz Haritalanıyor</string>
+    <string name="travel_gen_step3_subtitle">Mükemmel lokasyonlar bulunuyor</string>
+    <string name="travel_gen_step4_title">Rotanız Optimize Ediliyor</string>
+    <string name="travel_gen_step4_subtitle">İdeal güzergah oluşturuluyor</string>
+    <string name="travel_gen_step5_title">Maceranız Tamamlanıyor</string>
+    <string name="travel_gen_step5_subtitle">Neredeyse hazır</string>
+    <string name="travel_driving_minutes">🚗 %1$d dk</string>
+    <string name="talk_to_the_guide">Rehber ile konuş</string>
+
+    <!-- Travel - Uçuşlar & Oteller -->
+    <string name="travel_flights_empty">Bu gezi için uçuş bulunamadı</string>
+    <string name="travel_flights_empty_hint">Uygun uçuşlar olduğunda burada görünecek</string>
+    <string name="travel_hotels_empty">Bu gezi için otel bulunamadı</string>
+    <string name="travel_hotels_empty_hint">Uygun oteller olduğunda burada görünecek</string>
+    <string name="travel_hotel_per_night">gecelik</string>
+    <string name="travel_hotel_total_price">%1$s toplam</string>
+    <string name="travel_hotel_nights_compact">x%1$d gece</string>
+    <string name="travel_view_book">Görüntüle ve Rezerve Et</string>
+    <string name="travel_flight_duration">%1$ds %2$ddk</string>
+    <string name="travel_flight_nonstop">Aktarmasız</string>
+    <string name="travel_flight_1stop">1 aktarma</string>
+    <string name="travel_flight_stops">%1$d aktarma</string>
+    <string name="travel_dialog_select">Seç</string>
+    <string name="travel_dialog_cancel">İptal</string>
+    <string name="travel_flights_empty_adjust_hint">Tarih veya rota bilgilerini değiştirmeyi deneyin.</string>
+    <string name="travel_flight_search_title">Uçuş Ara</string>
+    <string name="travel_flight_search_subtitle">Sonuçları getirmeden önce rota, tarih ve tercihlerini belirle.</string>
+    <string name="travel_flight_trip_type">Seyahat tipi</string>
+    <string name="travel_flight_one_way">Tek yön</string>
+    <string name="travel_flight_round_trip">Gidiş-dönüş</string>
+    <string name="travel_flight_multi_city">Çoklu şehir</string>
+    <string name="travel_flight_segments">Segmentler</string>
+    <string name="travel_flight_add_segment">Segment ekle</string>
+    <string name="travel_flight_from">Nereden</string>
+    <string name="travel_flight_to">Nereye</string>
+    <string name="travel_flight_departure">Gidiş</string>
+    <string name="travel_flight_return">Dönüş</string>
+    <string name="travel_flight_date">Tarih</string>
+    <string name="travel_flight_times">Saatler</string>
+    <string name="travel_flight_travel_class">Kabin sınıfı</string>
+    <string name="travel_flight_class_economy">Ekonomi</string>
+    <string name="travel_flight_class_premium">Premium</string>
+    <string name="travel_flight_class_business">Business</string>
+    <string name="travel_flight_class_first">First</string>
+    <string name="travel_flight_sort_by">Sırala</string>
+    <string name="travel_flight_sort_top">Öne çıkan</string>
+    <string name="travel_flight_sort_price">Fiyat</string>
+    <string name="travel_flight_sort_duration">Süre</string>
+    <string name="travel_flight_sort_departure">Kalkış</string>
+    <string name="travel_flight_sort_arrival">Varış</string>
+    <string name="travel_flight_localization">Yerelleştirme</string>
+    <string name="travel_flight_language">Dil</string>
+    <string name="travel_flight_country">Ülke</string>
+    <string name="travel_flight_currency">Para birimi</string>
+    <string name="travel_flight_passengers_title">Yolcular</string>
+    <string name="travel_flight_passengers_subtitle">Arama öncesi yolcu dağılımını düzenle.</string>
+    <string name="travel_flight_adults">Yetişkin</string>
+    <string name="travel_flight_children">Çocuk</string>
+    <string name="travel_flight_infants_in_seat">Koltukta bebek</string>
+    <string name="travel_flight_infants_on_lap">Kucakta bebek</string>
+    <string name="travel_flight_search_button">Uçuş ara</string>
+    <string name="travel_flight_current_search_title">Mevcut arama</string>
+    <string name="travel_flight_current_search_subtitle">Sonuçlar bu rota ve filtre ayarına bağlıdır.</string>
+    <string name="travel_flight_multi_city_route">Çoklu şehir rotası</string>
+    <string name="travel_flight_any_stops">Tüm aktarmalar</string>
+    <string name="travel_flight_2plus_stops">2+ aktarma</string>
+    <string name="travel_flight_max_price_chip">Maks. %1$s</string>
+    <string name="travel_flight_edit_search">Aramayı düzenle</string>
+    <string name="travel_flights_mode_auto">Senin için</string>
+    <string name="travel_flights_mode_manual">Manuel ara</string>
+    <string name="travel_flight_open_booking">Rezervasyonu aç</string>
+    <string name="travel_flight_segment_title">Segment %1$d</string>
+    <string name="travel_flight_remove_segment">Segmenti kaldır</string>
+    <string name="travel_flight_searching_airports">Havalimanları aranıyor…</string>
+    <string name="travel_flight_airport_placeholder">Havalimanı veya şehir ara</string>
+    <string name="travel_flight_filter_stops">Aktarma</string>
+    <string name="travel_flight_filter_max_price">Maksimum fiyat</string>
+    <string name="travel_flight_filter_airlines">Hava yolları</string>
+    <string name="travel_flight_route_details">Rota detayları</string>
+    <string name="travel_flight_layover_in">%1$s aktarması • %2$s</string>
+    <string name="travel_flight_airport_fallback">havalimanı</string>
+    <string name="travel_flight_overnight">Geceleme</string>
+    <string name="travel_flight_emissions_vs_typical">Emisyon %1$s tipik rotaya göre</string>
+    <string name="travel_flight_emissions_mass">Emisyon %1$s</string>
+    <string name="travel_flight_date_range">%1$s - %2$s</string>
+    <string name="travel_flight_segments_count">%1$d segment</string>
+    <string name="travel_flight_date_flexible">Esnek tarih</string>
+    <string name="travel_flight_traveler_single">1 yolcu</string>
+    <string name="travel_flight_travelers_plural">%1$d yolcu</string>
+    <string name="travel_action_decrease">Azalt</string>
+    <string name="travel_action_increase">Artır</string>
+
+    <!-- Alt Navigasyon -->
+    <string name="bottom_nav_discover">Keşif</string>
+    <string name="bottom_nav_assistant">Asistan</string>
+    <string name="bottom_nav_scout">Asistan</string>
+    <string name="bottom_nav_search">Ara</string>
+    <string name="bottom_nav_saved">Kaydedilenler</string>
+    <string name="bottom_nav_routes">Rotalar</string>
+    <string name="bottom_nav_profile">Profil</string>
+    <string name="bottom_nav_travel">Seyahat</string>
+
+    <!-- Assistant v2 — yüzeye çıkan tüm metinler -->
+    <string name="assistant_brand_name">Asistan</string>
+    <string name="assistant_status_online">Çevrimiçi</string>
+    <string name="assistant_status_thinking">Yazıyor...</string>
+    <string name="assistant_banner_subtitle">Yeni bir mesajınız var</string>
+
+    <!-- Aksiyonlar -->
+    <string name="assistant_action_back">Geri</string>
+    <string name="assistant_action_clear">Temizle</string>
+    <string name="assistant_action_retry">Tekrar dene</string>
+    <string name="assistant_action_save">Kaydet</string>
+    <string name="assistant_action_saved">Kaydedildi</string>
+    <string name="assistant_action_remove">Sil</string>
+    <string name="assistant_action_details">Detayları gör</string>
+    <string name="assistant_action_options">Seçenekler</string>
+
+    <!-- Sheet başlığı -->
+    <string name="assistant_sheet_expand">Genişlet</string>
+    <string name="assistant_sheet_collapse">Daralt</string>
+    <string name="assistant_sheet_unread_label">Yeni mesaj</string>
+    <string name="assistant_sheet_options">Seçenekler</string>
+    <string name="assistant_clear_chat">Sohbeti temizle</string>
+    <string name="day_plan_save">Keşiflere kaydet</string>
+    <string name="day_plan_saved">Kaydedildi</string>
+
+    <!-- Üst bar (arama + konum) -->
+    <string name="assistant_topbar_location_placeholder">Konum</string>
+    <string name="assistant_topbar_search_placeholder">Bir yer ara…</string>
+    <string name="assistant_topbar_search_no_results">Sonuç bulunamadı</string>
+    <string-array name="assistant_topbar_search_hints">
+        <item>Galata Kulesi</item>
+        <item>Beyoğlu kafe</item>
+        <item>Yakındaki müze</item>
+        <item>Karaköy lokanta</item>
+        <item>Tarihi yerler</item>
+        <item>Sahil yürüyüş</item>
+    </string-array>
+
+    <!-- Harita CTA -->
+    <string name="assistant_show_on_map">Haritada göster</string>
+    <string name="assistant_show_on_map_with_count">Haritada göster (%1$d)</string>
+    <string name="assistant_load_more_markers">Daha fazla öner</string>
+
+    <!-- Favoriler / koleksiyon listeleri -->
+    <string name="assistant_collections_load_failed">Koleksiyonlar yüklenemedi</string>
+    <string name="assistant_list_load_failed">Liste yüklenemedi</string>
+    <string name="assistant_collection_empty">Henüz yer yok</string>
+    <string name="assistant_place_count">%1$d yer</string>
+
+    <string name="assistant_empty_saved_title">Henüz kaydedilen yer yok</string>
+    <string name="assistant_empty_saved_body">Asistanın önerdiklerini bookmark ile kaydedersen burada toplanır.</string>
+    <string name="assistant_empty_chat_history_title">Henüz sohbet geçmişi yok</string>
+    <string name="assistant_empty_chat_history_body">Asistanla konuştuğunda önerilen yerler burada birikir.</string>
+    <string name="assistant_empty_recently_viewed_title">Henüz ziyaret edilmiş yer yok</string>
+    <string name="assistant_empty_recently_viewed_body">Bir yerin detayını açtığında burada görünür.</string>
+    <string name="assistant_empty_action_discover">Asistanla keşfet</string>
+
+    <!-- Seyahat placeholder -->
+    <string name="assistant_travel_empty_headline">Yakında</string>
+    <string name="assistant_travel_empty_body">Asistan, seyahatlerini de bu sekmeden planlayacak. Şimdilik Keşfet\'ten devam edebilirsin.</string>
+    <string name="assistant_travel_empty_pill">Geçmiş seyahatlerin profilinde toplanır.</string>
+
+    <!-- v2 Seyahat girişi (asistan) -->
+    <string name="travel_v2_greeting_named">Merhaba %1$s, nereye?</string>
+    <string name="travel_v2_greeting_generic">Bugün nereye?</string>
+    <string name="travel_v2_subtitle">Asistanla seyahat planla veya daha önce oluşturduklarına bak.</string>
+    <string name="travel_v2_new_section">Yeni seyahat</string>
+    <string name="travel_v2_existing_section">Geçmiş gezilerim</string>
+    <string name="travel_v2_auto_title">Benim için planla</string>
+    <string name="travel_v2_auto_subtitle">Bana seyahati anlat, rotanı hazırlayayım.</string>
+    <string name="travel_v2_manual_title">Kendim oluştur</string>
+    <string name="travel_v2_manual_subtitle">Yerleri gün gün kendim seçeyim.</string>
+    <string name="travel_v2_coming_soon">Çok yakında</string>
+    <string name="travel_v2_existing_title">Gezilerime bak</string>
+    <string name="travel_v2_existing_subtitle">Daha önce planladıklarını aç.</string>
+
+    <!-- Etkinlik kartı -->
+    <string name="assistant_event_ticket_default">Bilet</string>
+
+    <!-- Sohbet input üstündeki başlangıç chip'leri -->
+    <string-array name="assistant_starter_chips">
+        <item>Yakında ne yapabilirim?</item>
+        <item>Akşam yemeği önerisi</item>
+        <item>Açık bir kafe bul</item>
+        <item>Bu hafta etkinlik var mı?</item>
+        <item>Bugünlük plan</item>
+    </string-array>
+
+    <!-- Kategori chip etiketleri v1'in mevcut `home_category_*` /
+         `category_*` key'lerini kullanır (boşuna duplikasyon yok).
+         AssistantCategoryBar.kt'ye bak. -->
+
+    <!-- v1'de eksik kalmış TR çevirisi -->
+    <string name="category_library">Kütüphane</string>
+
+    <!-- Uygulama Modu Değiştirici -->
+    <string name="mode_discover">Keşfet</string>
+    <string name="mode_travel">Seyahat</string>
+
+    <!-- Swipe Deck -->
+    <string name="swipe_section_title">Keşfet &amp; Bul</string>
+    <string name="swipe_section_subtitle">Kaydetmek için sağa, geçmek için sola kaydır</string>
+    <string name="swipe_saved">Kaydedildi!</string>
+    <string name="swipe_skipped">Geçildi</string>
+    <string name="swipe_no_more">Keşfedilecek başka yer kalmadı</string>
+    <string name="swipe_loading">Senin için yerler bulunuyor…</string>
+    <string name="swipe_error">Yerler yüklenemedi</string>
+    <string name="swipe_save_label">KAYDET</string>
+    <string name="swipe_skip_label">GEÇ</string>
+    <string name="swipe_retry">Tekrar Dene</string>
+    <string name="swipe_onboarding_title">Yeni Yerler Keşfet</string>
+    <string name="swipe_onboarding_description">Beğendiğin yerleri kaydetmek için sağa kaydır.\nGeçmek için sola kaydır.\nGünde 10 kart hakkın var!</string>
+    <string name="swipe_onboarding_start">Hadi Başlayalım!</string>
+    <string name="swipe_daily_limit_title">Günlük Limit Doldu</string>
+    <string name="swipe_daily_limit_desc">Bugünkü 10 kaydırma hakkını kullandın.\nYarın tekrar gel!</string>
+    <string name="swipe_all_done_title">Tamamlandı!</string>
+    <string name="swipe_all_done_desc">%1$d yer keşfettin. Harika!</string>
+    <string name="swipe_home_card_title">Yerleri Keşfet</string>
+    <string name="swipe_home_card_desc">Yakındaki mekanları keşfetmek için kaydır</string>
+    <string name="swipe_deck_discover_for_you">SENİN İÇİN KEŞFEDİLDİ</string>
+    <string name="swipe_deck_building_taste_map">ZEVK HARİTAN OLUŞTURULUYOR</string>
+    <string name="swipe_deck_preview_bullet">• %1$s</string>
+    <string name="swipe_deck_ready_empty_desc">Benzer ama yeni yerler seni bekliyor.</string>
+    <string name="swipe_deck_not_ready_empty_desc">Kaydettiğin ve baktığın yerlerden zevk profilini çıkarıyoruz.</string>
+    <string name="swipe_deck_taste_signals">%1$d zevk sinyali</string>
+    <string name="swipe_deck_signals_collected">%1$d sinyal toplandı</string>
+
+    <!-- Paywall Screen -->
+    <string name="paywall_processing">İşleniyor…</string>
+    <string name="paywall_loading_offers">Teklifler yükleniyor…</string>
+    <string name="paywall_title">Sınırsız Keşfet</string>
+    <string name="paywall_brand">NearBy Pro</string>
+    <string name="paywall_subtitle">Seyahat rehberi, görsel arama ve daha\nfazlasına sınırsız erişim sağla.</string>
+    <string name="paywall_plan_monthly">AYLIK</string>
+    <string name="paywall_plan_yearly">YILLIK</string>
+    <string name="paywall_period_month">/ay</string>
+    <string name="paywall_period_year">/yıl</string>
+    <string name="paywall_standard">Standart</string>
+    <string name="paywall_save_badge">%%50 Tasarruf</string>
+    <string name="paywall_best_value">EN AVANTAJLI</string>
+    <string name="paywall_priority">Öncelikli</string>
+    <string name="paywall_unlimited">Sınırsız</string>
+    <string name="paywall_cta_yearly">YILLIK PLAN İLE BAŞLA</string>
+    <string name="paywall_cta_monthly">AYLIK PLAN İLE BAŞLA</string>
+    <string name="paywall_terms">Kullanım Şartları</string>
+    <string name="paywall_privacy">Gizlilik Politikası</string>
+    <string name="paywall_restore">Geri Yükle</string>
+    <string name="paywall_features_title">Pro ile neler kazanırsın:</string>
+    <string name="paywall_feature_ai_guide">Seyahat Rehberi</string>
+    <string name="paywall_feature_visual_search">Görsel Arama</string>
+    <string name="paywall_feature_travel_planner">Seyahat Planlayıcı</string>
+    <string name="paywall_feature_unlimited_save">Sınırsız Kaydetme</string>
+    <string name="paywall_feature_priority_support">Öncelikli Destek</string>
+    <string name="paywall_feature_no_ads">Reklamsız Deneyim</string>
+    <string name="paywall_upsell_title">Daha Fazla Keşfet</string>
+    <string name="paywall_upsell_subtitle">Pro ile tüm yerlerin kilidini aç</string>
+    <string name="paywall_upsell_search_title">Premium\'a Geç</string>
+    <string name="paywall_upsell_search_subtitle">Sınırsız arama, reklamsız \u0026 daha fazlası</string>
+    <string name="paywall_error_package_not_found">Paket bulunamadı. Lütfen tekrar deneyin.</string>
+    <string name="paywall_error_purchase">Satın alma hatası: %1$s</string>
+    <string name="paywall_error_no_subscription">Aktif abonelik bulunamadı.</string>
+    <string name="paywall_error_restore">Geri yükleme hatası: %1$s</string>
+    <!-- Paywall v2 (redesign) -->
+    <string name="paywall_headline">NearBy Pro\'nun kilidini aç</string>
+    <string name="paywall_subtitle2">Daha akıllı seyahat ve unutulmaz keşifler için tam erişim.</string>
+    <string name="paywall_feat_ai_chat">Sınırsız AI asistan sohbeti</string>
+    <string name="paywall_feat_trip">Sınırsız çok günlü gezi planı</string>
+    <string name="paywall_feat_flight">Uçuş araması</string>
+    <string name="paywall_feat_hotel">Otel araması</string>
+    <string name="paywall_feat_guides">Sınırsız AI yer rehberi</string>
+    <string name="paywall_feat_roam">Sürekli canlı keşif</string>
+    <string name="paywall_feat_saves">Sınırsız kayıtlı yer</string>
+    <string name="paywall_feat_no_ads">Reklamsız deneyim</string>
+    <string name="paywall_feat_3d_map">3D harita görünümü</string>
+    <string name="paywall_badge_soon">Yakında</string>
+    <string name="paywall_social_proof">Gezginler NearBy Pro ile daha fazlasını keşfediyor.</string>
+    <string name="paywall_weekly_title">Haftalık</string>
+    <string name="paywall_yearly_title">Yıllık</string>
+    <string name="paywall_billed_weekly">Her hafta faturalandırılır</string>
+    <string name="paywall_billed_yearly">Yılda bir faturalandırılır</string>
+    <string name="paywall_per_week">/hafta</string>
+    <string name="paywall_per_year">/yıl</string>
+    <string name="paywall_best_value_label">En avantajlı</string>
+    <string name="paywall_save_percent">%%%1$d tasarruf</string>
+    <string name="paywall_trial_badge">%1$d gün ücretsiz deneme</string>
+    <string name="paywall_trial_line">%1$d gün ücretsiz, sonra %2$s/hafta</string>
+    <string name="paywall_cta_trial">Ücretsiz dene</string>
+    <string name="paywall_cta_subscribe">Abone ol</string>
+    <string name="paywall_restore_purchases">Satın alımları geri yükle</string>
+    <string name="paywall_auto_renew">Deneme süresi bitince abonelik otomatik yenilenir.\nGoogle Play\'den istediğin zaman iptal edebilirsin.</string>
+    <string name="paywall_auto_renew_no_trial">Abonelik otomatik yenilenir.\nGoogle Play\'den istediğin zaman iptal edebilirsin.</string>
+    <string name="paywall_cancel_anytime">İstediğin zaman iptal et</string>
+    <!-- Profile subscription card -->
+    <string name="profile_sub_upgrade_title">NearBy Pro\'ya geç</string>
+    <string name="profile_sub_upgrade_desc">Sınırsız sohbet, gezi, uçuş ve otel ve fazlası.</string>
+    <string name="profile_sub_upgrade_cta">Yükselt</string>
+    <string name="profile_sub_active_desc">Tüm Pro özelliklerine tam erişimin var.</string>
+    <string name="pro_badge_label">PRO</string>
+    <string name="chat_limit_reached_upgrade">Günlük limite ulaşıldı · Pro\'ya yükselt</string>
+    <string name="login_welcome_toast">Hoşgeldin!</string>
+
+    <!-- Dil Seçimi -->
+    <string name="profile_language">Dil</string>
+    <string name="language_selection_title">Dil</string>
+    <string name="language_apply">Uygula</string>
+    <string name="language_english">English</string>
+    <string name="language_turkish">Türkçe</string>
+    <string name="language_german">Deutsch</string>
+    <string name="language_italian">Italiano</string>
+    <string name="language_french">Français</string>
+    <string name="language_russian">Русский</string>
+    <string name="language_portuguese">Português</string>
+    <string name="language_spanish">Español</string>
+
+    <!-- Mekan Detay - Yorumlar/İletişim/Saatler -->
+    <string name="place_details_reviews_title">Yorumlar</string>
+    <string name="premium_reviews_overlay">Yorumları görmek için\nPro\'ya geç</string>
+    <string name="place_details_n_reviews">%1$d değerlendirme</string>
+    <string name="place_details_contact">İletişim</string>
+    <string name="place_details_opening_hours">Çalışma Saatleri</string>
+    <string name="place_details_service_options">Hizmet Seçenekleri</string>
+    <string name="place_details_photos_title">Fotoğraflar</string>
+    <string name="place_details_popular_times">Popüler Saatler</string>
+    <string name="place_details_open_now">Şu an açık</string>
+
+    <!-- Seyahat Harita Ekranı -->
+    <string name="travel_could_not_open_maps">Harita açılamadı</string>
+    <string name="travel_cancel_dialog_title">İşlem Devam Ediyor</string>
+    <string name="travel_cancel_dialog_message">Şu anda rota planlama işlemi devam ediyor. İptal etmek ister misiniz?</string>
+    <string name="travel_cancel_dialog_confirm">Evet, İptal Et</string>
+    <string name="travel_cancel_dialog_dismiss">Hayır, Devam Et</string>
+    <string name="travel_open_in_maps">Haritada Aç</string>
+
+    <!-- Seyahat - Yer Listesi -->
+    <string name="travel_visited">Ziyaret edildi</string>
+    <string name="travel_mark_visited">Ziyaret edildi olarak işaretle</string>
+    <string name="travel_remove_from_route">Rotadan kaldır</string>
+    <string name="options">Seçenekler</string>
+
+    <!-- Zeka Kartı -->
+    <string name="intelligence_report">ZEKA RAPORU</string>
+    <string name="intelligence_high_confidence">YÜKSEK GÜVEN</string>
+    <string name="intelligence_rating">Puan</string>
+    <string name="intelligence_ai_grade">AI Değerlendirme</string>
+    <string name="intelligence_ai_grade_value">Zeka</string>
+    <string name="intelligence_visual_pivot_points">GÖRSEL REFERANS NOKTALARI</string>
+    <string name="intelligence_ai_insights">AI İÇGÖRÜLERİ</string>
+
+    <!-- Giriş Uyarısı -->
+    <string name="login_prompt_title">Giriş Gerekli</string>
+    <string name="login_prompt_description">Bu ozellige erismek ve uygulamadan en iyi sekilde yararlanmak icin giris yap.</string>
+    <string name="login_prompt_sign_in">Giriş Yap</string>
+    <string name="login_prompt_not_now">Şimdi Değil</string>
+    <string name="chat_input_placeholder">Bir şeyler sor...</string>
+    <string name="scout_empty_title">Hayal et, biz bulalım</string>
+    <string name="scout_empty_description">Konuşarak veya yazarak ne\naradığını detaylıca tarif et.</string>
+    <string name="scout_empty_location_hint">Konumu açıkça belirtmezsen, seçili konumun olan %1$s baz alınacaktır.</string>
+    <string name="scout_continue_title">Devam et</string>
+    <string name="scout_references_title">Kaynaklar</string>
+    <string name="scout_recommendation_pin_label">Önerim</string>
+    <string name="scout_recommendation_why_label">Neden bu</string>
+    <string name="scout_suggestion_scenic_cafe">Manzaralı kafe önerisi</string>
+    <string name="scout_suggestion_quiet_workspace">Sessiz çalışılacak yer</string>
+    <string name="scout_suggestion_romantic_dinner">Romantik akşam yemeği</string>
+
+    <!-- ... -->
+    <string name="scout_suggestion_nightlife">Gece hayatı</string>
+    <string name="scout_photo_pager_index">%1$d/%2$d</string>
+    <string name="scout_rating_count_inline"> (%1$d)</string>
+    <string name="scout_search_error_short">Arama hatası</string>
+    <string name="scout_save_failed">Kaydetme işlemi başarısız oldu</string>
+    <string name="scout_chat_box_title">Asistan</string>
+    <string name="scout_chat_box_empty_title">Henüz sohbet yok</string>
+    <string name="scout_chat_box_empty_description">Henüz bir konuşman yok. Mekan keşfetmek ve öneriler almak için Asistan ile konuşmaya başla.</string>
+    <string name="scout_chat_box_create_button">Yeni sohbet oluştur</string>
+    <string name="scout_chat_box_previous_chats">Önceki sohbetler</string>
+    <string name="scout_chat_box_no_messages">Henüz mesaj yok</string>
+    <string name="scout_chat_box_edit_title">Sohbeti düzenle</string>
+    <string name="scout_chat_box_title_label">Başlık</string>
+    <string name="scout_chat_box_update_title_button">Başlığı güncelle</string>
+    <string name="scout_chat_box_delete_button">Sohbeti sil</string>
+    <string name="scout_chat_box_create_failed">Sohbet oluşturulamadı</string>
+    <string name="scout_chat_box_update_failed">Sohbet güncellenemedi</string>
+    <string name="scout_chat_box_delete_failed">Sohbet silinemedi</string>
+    <string name="scout_chat_box_subtitle_count">%1$d sohbet</string>
+    <string name="scout_chat_box_subtitle_count_one">1 sohbet</string>
+    <string name="scout_chat_box_subtitle_empty">Hazır olduğunda burada olacağım</string>
+    <string name="scout_chat_box_section_today">Bugün</string>
+    <string name="scout_chat_box_section_yesterday">Dün</string>
+    <string name="scout_chat_box_section_this_week">Son 7 gün</string>
+    <string name="scout_chat_box_section_older">Daha eski</string>
+    <string name="scout_chat_box_options_title">Sohbet seçenekleri</string>
+    <string name="scout_chat_box_save_button">Kaydet</string>
+    <string name="scout_chat_box_empty_hint">Bir kafe öner, hafta sonu planla — sadece sor.</string>
+    <string name="nearby_restaurants">Yakındaki Restoranlar</string>
+    <string name="nearby_attractions">Yakındaki Gezilecek Yerler</string>
+
+    <string name="events_home_card_title">Yakındaki Etkinlikleri Kaçırma</string>
+    <string name="events_home_card_desc">Etrafında neler olduğunu keşfet</string>
+    <string name="events_home_card_badge">Yakında Canlı</string>
+    <string name="events_home_card_city">%1$s civarında</string>
+    <string name="events_home_card_cta">Hemen keşfet</string>
+    <string name="events_home_card_count">%1$d seçim</string>
+    <string name="events_screen_title">Etkinlikler</string>
+    <string name="events_screen_subtitle">%1$s için öne çıkan seçimler</string>
+    <string name="events_screen_count">%1$d etkinlik mevcut</string>
+    <string name="events_screen_page">%1$d / %2$d</string>
+    <string name="events_empty">Bu bölgede etkinlik bulunamadı</string>
+    <string name="events_empty_hint">Başka bir şehir deneyin ya da daha sonra tekrar bakın.</string>
+    <string name="events_tickets">Biletler</string>
+    <string name="events_about_title">Etkinlik hakkında</string>
+    <string name="event_details_button">Etkinlik Detaylarını Gör</string>
+    <string name="navigate_back">Geri</string>
+    <string name="travel_tab_summary">Özet</string>
+    <string name="travel_select_flight">Uçuş seç</string>
+    <string name="travel_select_hotel">Otel seç</string>
+    <string name="travel_selected">Seçildi</string>
+    <string name="travel_summary_title">Seyahat özetin</string>
+    <string name="travel_summary_ready">Gezi özeti</string>
+    <string name="travel_summary_pick_items">Seyahat planını tamamlamak için uçuşunu ve otelini seç</string>
+    <string name="travel_summary_flight">Uçuş</string>
+    <string name="travel_summary_transfer">Varış transferi</string>
+    <string name="travel_summary_stay">Konaklama</string>
+    <string name="travel_summary_select_flight">Seyahat planına devam etmek için bir uçuş seç</string>
+    <string name="travel_summary_select_hotel">Konaklaman için bir otel seç</string>
+    <string name="travel_summary_select_hotel_first">Varış akışını hesaplamak için önce bir otel seç</string>
+    <string name="travel_summary_transfer_hint">Havalimanından %1$s konumuna</string>
+    <string name="travel_summary_transfer_loading">Havalimanından otele transfer hesaplanıyor…</string>
+    <string name="travel_summary_transfer_value">%1$s → %2$s • %3$s • %4$s</string>
+    <string name="travel_entry_topbar_title">Seyahat Planla</string>
+    <string name="travel_entry_eyebrow">Akışını seç</string>
+    <string name="travel_entry_greeting_prefix">Merhaba</string>
+    <string name="travel_entry_greeting_suffix">, seyahatine nasıl başlamak istersin?</string>
+    <string name="travel_entry_title">Bu geziye nasıl başlamak istiyorsun?</string>
+    <string name="travel_entry_description">Sana en uygun başlangıcı seç ve o akıştan devam et.</string>
+    <string name="travel_entry_section_title">Başlangıç seçenekleri</string>
+    <string name="travel_entry_auto_title">Benim için oluştur</string>
+    <string name="travel_entry_auto_description">Birkaç soruyu yanıtla, destinasyonuna ve tarzına uygun hazır bir gezi oluşturulsun.</string>
+    <string name="travel_entry_auto_badge">Önerilen</string>
+    <string name="travel_entry_manual_title">Kendim oluşturacağım</string>
+    <string name="travel_entry_manual_description">Haritada bir nokta seç ve günlerini mekan mekan kendin oluştur.</string>
+    <string name="travel_entry_manual_badge">Manuel</string>
+    <string name="travel_entry_existing_title">Zaten gezilerim var</string>
+    <string name="travel_entry_existing_description">Kayıtlı gezilerini aç ve kaldığın yerden devam et.</string>
+    <string name="travel_entry_existing_badge">Gezilerim</string>
+    <string name="travel_entry_tap_to_continue">Devam etmek için dokun</string>
+    <string name="vision_atlas_home_card_badge">Vision Atlas</string>
+    <string name="vision_atlas_home_card_title">Linkten mekanı bul</string>
+    <string name="vision_atlas_home_card_desc">Bir Instagram veya TikTok linki bırak, konumu bulalım ve benzer yakın spotları çıkaralım.</string>
+    <string name="travel_generation_day_progress_title">Günlük ilerleme</string>
+    <string name="travel_generation_day_label">Gün %1$d</string>
+    <string name="travel_generation_more_places">+%1$d yer daha</string>
+    <string name="travel_manual_select_day_title">Hangi güne eklensin?</string>
+    <string name="travel_manual_day_already_added">%1$s (eklendi)</string>
+    <string name="travel_manual_cancel">İptal</string>
+    <string name="travel_manual_discard_trip_title">Plan silinsin mi?</string>
+    <string name="travel_manual_discard_trip_message">%1$d mekan ekledin. Bu planı silmek istediğine emin misin?</string>
+    <string name="travel_manual_discard">Sil</string>
+    <string name="travel_manual_keep_planning">Planlamaya devam et</string>
+    <string name="travel_manual_filters_title">Filtreler</string>
+    <string name="travel_manual_filter_close">Filtreleri kapat</string>
+    <string name="travel_manual_search_radius_title">Arama Yarıçapı</string>
+    <string name="travel_manual_categories_title">Kategoriler</string>
+    <string name="travel_manual_apply">Onayla</string>
+    <string name="travel_manual_loading_categories">Seçilen kategoriler yükleniyor...</string>
+    <string name="travel_manual_radius_min">1 km</string>
+    <string name="travel_manual_radius_max">50 km</string>
+    <string name="travel_manual_search_placeholder">Mekan ara...</string>
+    <string name="travel_manual_filter_cd">Filtreleri aç</string>
+    <string name="travel_manual_trip_default_name">Gezim</string>
+    <string name="travel_manual_trip_summary">%1$d mekan · %2$d gün</string>
+    <string name="travel_manual_no_places_hint">Henüz mekan yok — eklemek için markerlara dokun</string>
+    <string name="travel_manual_add_day">Gün Ekle</string>
+    <string name="travel_manual_save_trip">Geziyi Kaydet</string>
+    <string name="travel_manual_places_badge">📋 %1$d mekan</string>
+    <string name="travel_manual_close">Kapat</string>
+    <string name="travel_manual_remove_day_cd">Günü sil</string>
+    <string name="travel_manual_drag_reorder_cd">Sıralamak için sürükle</string>
+    <string name="travel_manual_remove_place_cd">Mekanı kaldır</string>
+    <string name="travel_place_search_placeholder">Mekan ara...</string>
+    <string name="travel_place_search_adding_to_day">Ekleniyor: Gün %1$d</string>
+    <string name="travel_place_search_optimize_route">Rotayı Optimize Et</string>
+    <string name="travel_place_search_day_chip">Gün %1$d</string>
+    <string name="travel_place_search_no_results">Sonuç bulunamadı. Farklı bir arama dene.</string>
+    <string name="travel_place_search_add_to_which_day">Hangi güne eklensin?</string>
+    <string name="travel_place_search_day_option">Gün %1$d — %2$s (%3$d mekan)</string>
+    <string name="travel_place_search_add_to_trip_cd">Geziye ekle</string>
+    <string name="travel_manual_form_title">Manuel Gezi Oluştur</string>
+    <string name="travel_manual_form_description">Mekanları tek tek arayıp ekleyerek kendi gezini oluştur.</string>
+    <string name="travel_manual_form_trip_name_label">Gezi adı (opsiyonel)</string>
+    <string name="travel_manual_form_trip_name_placeholder">örn. Yaz Tatili</string>
+    <string name="travel_manual_form_city_label">Şehir</string>
+    <string name="travel_manual_form_city_placeholder">örn. İstanbul</string>
+    <string name="travel_manual_form_duration_label">Süre (gün)</string>
+    <string name="travel_manual_form_create">Oluştur</string>
+    <string name="travel_manual_form_cancel">İptal</string>
+    <string name="scout_sources_title">Kaynaklar</string>
+    <string name="scout_flights_title">Uçuşlar</string>
+    <string name="scout_hotels_title">Oteller</string>
+    <string name="scout_flight_nonstop">Direkt</string>
+    <string name="scout_flight_1stop">1 aktarma</string>
+    <string name="scout_flight_stops">%1$d aktarma</string>
+    <string name="scout_view_offer">Teklifi gör</string>
+    <string name="scout_research_title">İsteğini araştırıyorum</string>
+    <string name="scout_research_subtitle_loading">Kaynakları kontrol edip en iyi cevabı hazırlıyorum</string>
+    <string name="scout_research_subtitle_done">Kaynakları kontrol ettim ve final cevabı hazırladım</string>
+    <string name="scout_activity_understand_request">Isteğini anlıyorum</string>
+    <string name="scout_activity_check_location_context">Konum bağlamını kontrol ediyorum</string>
+    <string name="scout_activity_search_places">Uygun mekanları arıyorum</string>
+    <string name="scout_activity_rank_results">En iyi eşleşmeleri sıralıyorum</string>
+    <string name="scout_activity_search_web">Webde arama yapıyorum</string>
+    <string name="scout_activity_review_sources">Kaynakları inceliyorum</string>
+    <string name="scout_activity_resolve_trip_details">Rota detaylarını netleştiriyorum</string>
+    <string name="scout_activity_search_flights">Uçuşları arıyorum</string>
+    <string name="scout_activity_search_hotels">Otelleri arıyorum</string>
+    <string name="scout_activity_request_details">Eksik detayları bekliyorum</string>
+    <string name="scout_activity_prepare_answer">Son cevabı hazırlıyorum</string>
+    <string name="scout_activity_status_completed">Tamamlandı</string>
+    <string name="scout_activity_status_active">Devam ediyor</string>
+    <string name="scout_activity_status_pending">Sırada</string>
+    <string name="scout_activity_status_needs_input">Detay gerekiyor</string>
+    <string name="onboarding_demo_choose_title">Bugün ne yapmak istersin?</string>
+    <string name="onboarding_demo_choose_subtitle">Nearby senin için keşfetsin ya da sana bir gezi planlasın.</string>
+    <string name="onboarding_demo_mode_explore_title">Yakını keşfet</string>
+    <string name="onboarding_demo_mode_explore_subtitle">Sor, haritada gör, beğendiğini kaydet.</string>
+    <string name="onboarding_demo_mode_travel_title">Gezi planla</string>
+    <string name="onboarding_demo_mode_travel_subtitle">Kısa bir istekle tüm plan hazır.</string>
+    <string name="onboarding_demo_explore_prompt_title">Ne aradığını söyle</string>
+    <string name="onboarding_demo_explore_prompt_subtitle">Nearby sana en uygun yerleri anında bulur.</string>
+    <string name="onboarding_demo_explore_prompt_chip">Yakınımda sakin bir kahveci</string>
+    <string name="onboarding_demo_explore_prompt_reply">Moon Roast tam sana göre. Sakin, yüksek puanlı ve kısa bir yürüyüş mesafesinde.</string>
+    <string name="onboarding_demo_explore_map_title">Seçenekleri haritada gör</string>
+    <string name="onboarding_demo_explore_map_subtitle">En iyi yerler haritada belirir, tek dokunuşla incele.</string>
+    <string name="onboarding_demo_explore_save_title">Beğendiklerini kaydet</string>
+    <string name="onboarding_demo_explore_save_subtitle">Sonra kolayca geri dön.</string>
+    <string name="onboarding_demo_explore_saved_message">Kaydedildi. İstediğin zaman buradan devam edebilirsin.</string>
+    <string name="onboarding_demo_explore_save_hint">Kaydet’e dokun ve bu mekanı sakla.</string>
+    <string name="onboarding_demo_travel_generate_title">Nereye gitmek istiyorsun?</string>
+    <string name="onboarding_demo_travel_generate_subtitle">Nearby senin için anında bir plan oluştursun.</string>
+    <string name="onboarding_demo_travel_prompt_chip">İtalya, 5 gün</string>
+    <string name="onboarding_demo_travel_loading_title">Gezin hazırlanıyor</string>
+    <string name="onboarding_demo_travel_loading_step_places">En iyi yerler seçiliyor</string>
+    <string name="onboarding_demo_travel_loading_step_days">Günler planlanıyor</string>
+    <string name="onboarding_demo_travel_loading_step_route">Rota oluşturuluyor</string>
+    <string name="onboarding_demo_travel_structure_title">Planı kendine göre düzenle</string>
+    <string name="onboarding_demo_travel_structure_subtitle">Durağı sürükle, günleri istediğin gibi değiştir.</string>
+    <string name="onboarding_demo_travel_drag_hint">Durağı basılı tut ve Day 2’ye taşı.</string>
+    <string name="onboarding_demo_travel_route_title">Her şey hazır</string>
+    <string name="onboarding_demo_travel_route_subtitle">Nearby planını takip edebileceğin bir rotaya dönüştürür.</string>
+    <string name="collection_title_saved">Kaydedilenler</string>
+    <string name="collection_title_chat_history">Sohbet geçmişindeki mekanlar</string>
+    <string name="collection_title_recently_viewed">Son ziyaret edilenler</string>
+    <string name="chip_prompt_hotels">En yakındaki otelleri gösterir misin?</string>
+    <string name="chip_prompt_camping">En yakındaki kamp alanlarını gösterir misin?</string>
+    <string name="chip_prompt_gas_station">En yakındaki benzin istasyonlarını gösterir misin?</string>
+    <string name="chip_prompt_auto_service">En yakındaki oto servisleri gösterir misin?</string>
+    <string name="chip_prompt_pharmacy">Bana en yakın nöbetçi eczaneyi söyler misin?</string>
+    <string name="chip_prompt_atm">En yakındaki ATM\'leri gösterir misin?</string>
+    <string name="chip_prompt_bank">En yakındaki bankaları gösterir misin?</string>
+    <string name="chip_prompt_hospital">En yakındaki hastaneleri gösterir misin?</string>
+    <string name="chip_prompt_market">En yakındaki marketleri gösterir misin?</string>
+    <string name="chip_prompt_parking">En yakındaki otoparkları gösterir misin?</string>
+    <string name="chip_prompt_restroom">En yakındaki umumi tuvaletleri gösterir misin?</string>
+    <string name="chip_prompt_museum">En yakındaki müzeleri gösterir misin?</string>
+    <string name="chip_prompt_art_gallery">En yakındaki sanat galerilerini gösterir misin?</string>
+    <string name="chip_prompt_library">En yakındaki kütüphaneleri gösterir misin?</string>
+    <string name="chip_prompt_book_store">En yakındaki kitapçıları gösterir misin?</string>
+    <string name="chip_prompt_religious_places">En yakındaki ibadet yerlerini gösterir misin?</string>
+    <string name="chip_prompt_restaurants">En yakındaki restoranları gösterir misin?</string>
+    <string name="chip_prompt_shopping">En yakındaki alışveriş yerlerini gösterir misin?</string>
+    <string name="chip_prompt_beauty_hair">En yakındaki kuaförleri gösterir misin?</string>
+    <string name="chip_prompt_spa">En yakındaki spa merkezlerini gösterir misin?</string>
+    <string name="chip_prompt_coffee">En yakındaki kafeleri gösterir misin?</string>
+    <string name="chip_prompt_bakery">En yakındaki fırınları gösterir misin?</string>
+    <string name="chip_prompt_attractions">En yakındaki gezilecek yerleri gösterir misin?</string>
+    <string name="chip_prompt_beach">En yakındaki plajları gösterir misin?</string>
+    <string name="chip_prompt_parks">En yakındaki parkları gösterir misin?</string>
+    <string name="chip_prompt_dog_park">En yakındaki köpek parklarını gösterir misin?</string>
+    <string name="chip_prompt_nightlife">En yakındaki eğlence yerlerini gösterir misin?</string>
+    <string name="chip_prompt_cinema">En yakındaki sinemaları gösterir misin?</string>
+    <string name="chip_prompt_gym">En yakındaki spor salonlarını gösterir misin?</string>
+    <string name="select_all">Tümünü seç</string>
+    <string name="deselect_all">Seçimi kaldır</string>
+    <string name="delete_with_count">Sil (%1$d)</string>
+
+    <string name="rec_list_title">Duyurular</string>
+    <string name="rec_list_empty_title">Henüz duyuru yok</string>
+    <string name="rec_list_empty_body">Asistanla sohbet ettikçe sabahları sana özel öneriler buraya düşmeye başlayacak.</string>
+    <string name="rec_list_error_fetch">Yüklenemedi. Yenilemek için aşağı çek.</string>
+    <string name="rec_list_unread_label">%1$d yeni</string>
+    <string name="rec_detail_back">Geri</string>
+    <string name="rec_detail_error_fetch">Bu duyuru yüklenemedi.</string>
+    <string name="rec_places_title_generic">Senin için %1$d yer seçtik</string>
+    <string name="rec_places_title_with_location">%2$s\'da senin için %1$d yer seçtik</string>
+    <string name="rec_places_subtitle">&#8220;%1$s&#8221; ilgine göre</string>
+    <string name="rec_hotels_title_generic">%1$d otel önerisi</string>
+    <string name="rec_hotels_title_with_location">%2$s\'da %1$d otel önerisi</string>
+    <string name="rec_hotels_subtitle">&#8220;%1$s&#8221; ilgine göre</string>
+    <string name="rec_flights_title_generic">%1$d uçuş fırsatı</string>
+    <string name="rec_flights_title_with_location">%2$s\'a %1$d uçuş fırsatı</string>
+    <string name="rec_flights_subtitle">&#8220;%1$s&#8221; ilgine göre</string>
+    <string name="rec_profile_card_label">Duyurular</string>
+    <string name="rec_perm_dialog_title">Duyuruları kaçırma</string>
+    <string name="rec_perm_dialog_body">Sabah seçtiğimiz önerilerin haberini alabilmen için bildirimleri açmamız gerek. Ayarlardan istediğin zaman kapatabilirsin.</string>
+    <string name="rec_perm_dialog_allow">Bildirimleri aç</string>
+    <string name="rec_perm_dialog_dismiss">Belki sonra</string>
+
+    <string name="roam_card_title">Gezi Modu</string>
+    <string name="roam_card_subtitle_off">Sessizce keşfet</string>
+    <string name="roam_card_subtitle_on">Aktif — %1$d dk kaldı · %2$d yer bulundu</string>
+    <string name="roam_sheet_title">Geziyorum Modunu Başlat</string>
+    <string name="roam_sheet_categories_label">Kategoriler (en fazla 3)</string>
+    <string name="roam_sheet_radius_label">Keşif yarıçapı</string>
+    <string name="roam_sheet_radius_value">%1$d m</string>
+    <string name="roam_sheet_radius_value_km">%1$.1f km</string>
+    <string name="roam_sheet_duration_label">Süre</string>
+    <string name="roam_sheet_duration_value">%1$d dk</string>
+    <string name="roam_sheet_duration_value_hr">%1$d sa %2$d dk</string>
+    <string name="roam_sheet_notify_label">Keşifler geldikçe bana haber ver</string>
+    <string name="roam_sheet_info">Seni takip etmiyoruz. Konumun yalnızca mod açıkken kullanılır ve 24 saat içinde otomatik silinir. İstediğin zaman durdurabilirsin.</string>
+    <string name="roam_sheet_info_learn_more">Daha fazla bilgi için</string>
+    <string name="roam_sheet_show_more">Daha fazla</string>
+    <string name="roam_sheet_show_less">Daha az</string>
+    <string name="roam_sheet_info_radius_title">Keşif yarıçapı</string>
+    <string name="roam_sheet_info_radius_body">Sen yürürken, bulunduğun noktanın bu mesafe içindeki yerlere bakıyoruz. Geniş yarıçap daha fazla seçenek getirir; dar yarıçap sadece yakınlardaki yerleri öne çıkarır.</string>
+    <string name="roam_sheet_info_duration_title">Süre</string>
+    <string name="roam_sheet_info_duration_body">Modun ne kadar açık kalacağı. Süre bittiğinde kendiliğinden duracağız; istediğin zaman da elle durdurabilirsin.</string>
+    <string name="roam_sheet_info_ok">Tamam</string>
+    <string name="roam_sheet_mode_walking">Yürüme</string>
+    <string name="roam_sheet_mode_driving">Araç</string>
+    <string name="roam_sheet_start_button">Başlat</string>
+    <string name="roam_sheet_start_error">Başlatılamadı. Bir an sonra tekrar dene.</string>
+    <string name="roam_off_dialog_title">Geziyorum Modunu durdurmak istiyor musun?</string>
+    <string name="roam_off_dialog_body">Yer keşfini durduracağız. Şimdiye kadar topladıklarımızı timeline\'da bulabilirsin.</string>
+    <string name="roam_off_dialog_confirm">Durdur</string>
+    <string name="roam_off_dialog_cancel">Devam etsin</string>
+
+
+    <string name="roam_svc_channel_name">Geziyorum Modu</string>
+    <string name="roam_svc_channel_desc">Geziyorum Modu aktifken görünen kalıcı bildirim.</string>
+    <string name="roam_svc_notif_title">Geziyorum Modu açık</string>
+    <string name="roam_svc_notif_body">%1$d dk kaldı · çevrendeki yerleri keşfediyoruz</string>
+    <string name="roam_svc_notif_body_with_count">%1$d dk kaldı · %2$d yer bulundu</string>
+    <string name="roam_svc_notif_body_live">Çevrendeki yerleri keşfediyoruz</string>
+    <string name="roam_svc_notif_body_live_with_count">Şimdiye kadar %1$d yer bulundu</string>
+    <string name="roam_svc_notif_body_countdown">%1$s kaldı · çevrendeki yerleri keşfediyoruz</string>
+    <string name="roam_svc_notif_body_countdown_with_count">%1$s kaldı · %2$d yer bulundu</string>
+    <string name="roam_svc_notif_stop">Durdur</string>
+
+    <string name="roam_perm_dialog_title">İzin gerekli</string>
+    <string name="roam_perm_dialog_body_location">Geziyorum Modu yürürken çevrendeki yerleri keşfedebilmek için konumuna ihtiyaç duyuyor. 24 saatten eski pingleri asla saklamıyoruz.</string>
+    <string name="roam_perm_dialog_body_background">Diğer uygulamalara geçince de çalışmaya devam etmesi için konum izninde &#8220;Her zaman izin ver&#8221; seç.</string>
+    <string name="roam_perm_dialog_body_notifications">Bulduğumuz yerleri ve Geziyorum Modu durumunu gösterebilmek için bildirim izni ver.</string>
+    <string name="roam_perm_dialog_body_location_service">Geziyorum Modu için cihazın konum servisinin açık olması gerek. Aşağıdan ayarlara git ve Konum\'u aç.</string>
+    <string name="roam_perm_dialog_open_settings">Ayarları aç</string>
+    <string name="roam_perm_dialog_grant">İzin ver</string>
+    <string name="roam_perm_dialog_cancel">Şimdi değil</string>
+
+    <string name="roam_timeline_title">Zaman Tüneli</string>
+    <string name="roam_timeline_empty">Henüz keşif yok. Biraz yürü, az sonra tekrar bak.</string>
+    <string name="roam_timeline_summary">%1$d yer keşfedildi · %2$d dk oturum</string>
+    <string name="roam_history_title">Geçmiş geziler</string>
+    <string name="roam_history_empty">Henüz Geziyorum Modu\'nu denemedin.</string>
+    <string name="roam_history_item_subtitle">%1$d yer · %2$s</string>
+    <string name="roam_history_status_active">Aktif</string>
+    <string name="roam_history_status_completed">Tamamlandı</string>
+    <string name="roam_history_status_cancelled">İptal edildi</string>
+    <string name="roam_history_status_expired">Sona erdi</string>
+
+    <string name="roam_sheet_duration_chip_hr">%1$d saat</string>
+    <string name="roam_sheet_duration_chip_min">%1$d dk</string>
+
+    <string name="roam_consent_title">Açık rıza onayı</string>
+    <string name="roam_consent_intro">Gezi Modu\'nu başlatabilmek için 6698 sayılı KVKK madde 5(1) ve GDPR Art. 6(1)(a) kapsamında aşağıda belirtilen veri işleme faaliyetine açık rızanız gerekir.</string>
+    <string name="roam_consent_bullet_data">İşlenen veriler: yaklaşık konum koordinatları (enlem/boylam), seçtiğiniz kategoriler ve oturum süresi. Uygulama kapalı veya arka plandayken de konumunuza erişilir.</string>
+    <string name="roam_consent_bullet_purpose">İşleme amacı: yalnızca seçtiğiniz süre boyunca, uygulama arka planda çalışırken çevrenizdeki yerleri (Gezi Modu) keşfetmek ve bildirim göndermek.</string>
+    <string name="roam_consent_bullet_retention">Saklama süresi: konum kayıtları 24 saat içinde silinir ve rotanız yalnızca cihazınızda tutulur — sunucularımızda asla saklanmaz; oturum geçmişi 30 gün içinde silinir. Dilediğin zaman dışa aktarabilir veya silebilirsin.</string>
+    <string name="roam_consent_bullet_thirdparty">Üçüncü taraflar: yer arama sorguları harici bir arama servisi sağlayıcısına gönderilir; ham konum verisi paylaşılmaz.</string>
+    <string name="roam_consent_bullet_withdraw">Geri çekme hakkı: rızanızı istediğiniz an Ayarlar &gt; Veri yönetimi üzerinden geri çekebilirsiniz. Geri çekme, daha önceki işlemenin hukuka uygunluğunu etkilemez.</string>
+    <string name="roam_consent_bullet_rights">KVKK madde 11 ve GDPR 15–22. madde kapsamındaki haklarınız (erişim, düzeltme, silme, taşınabilirlik) için sketchhero.team@gmail.com adresine başvurabilirsiniz.</string>
+    <string name="roam_consent_legal_footer">Bu rıza KVKK madde 5(2)(a), madde 4(d) ve GDPR Art. 6(1)(a) kapsamında belirli, bilgilendirilmiş ve özgür iradeyle verilmiş kabul edilir.</string>
+    <string name="roam_consent_legal_link">Detaylı bilgi için Gizlilik Politikası</string>
+    <string name="roam_consent_controller">Veri sorumlusu: SketchHero (sahibi Mert Melih Aytemur, gerçek kişi). KVKK madde 10 kapsamındaki aydınlatma metni ve madde 11 kapsamındaki başvurularınız için: sketchhero.team@gmail.com</string>
+    <string name="roam_consent_accept">Açık rıza veriyorum</string>
+    <string name="roam_consent_decline">Vazgeç</string>
+
+    <string name="roam_settings_section_title">Veri yönetimi</string>
+    <string name="roam_settings_wipe_history">Gezi geçmişimi sil</string>
+    <string name="roam_settings_withdraw_consent">Açık rızayı geri çek</string>
+
+    <string name="roam_withdraw_dialog_title">Açık rızayı geri çek</string>
+    <string name="roam_withdraw_dialog_message">Geri çektiğinde aktif Gezi oturumun iptal edilir, tüm gezi geçmişin (oturumlar, konum kayıtları, keşifler) kalıcı olarak silinir ve Gezi Modu\'nu tekrar kullanabilmek için yeniden açık rıza vermen gerekir.</string>
+    <string name="roam_withdraw_dialog_confirm">Geri çek ve sil</string>
+    <string name="roam_withdraw_dialog_success">Açık rıza geri çekildi, geçmiş silindi.</string>
+    <string name="roam_withdraw_dialog_error">İşlem tamamlanamadı. Tekrar dene.</string>
+
+    <string name="roam_wipe_dialog_title">Gezi geçmişimi sil</string>
+    <string name="roam_wipe_dialog_message">Tüm Gezi oturum geçmişin, konum kayıtların ve keşiflerin kalıcı olarak silinir. Açık rızan saklı kalır; istediğin zaman yeni bir Gezi başlatabilirsin.</string>
+    <string name="roam_wipe_dialog_confirm">Geçmişi sil</string>
+    <string name="roam_wipe_dialog_success">Gezi geçmişi silindi.</string>
+    <string name="roam_wipe_dialog_error">Geçmiş silinemedi. Tekrar dene.</string>
+
+    <string name="location_primer_title">NearBy çevrendeki yerleri önersin</string>
+    <string name="location_primer_body">Konumunu paylaşırsan asistan ve Keşfet yakındaki kafe, restoran ve mekânları sana özel önerebilir. Atlarsan varsayılan bir şehir konumu kullanırız; istediğin zaman elle farklı bir yer seçebilirsin. Bu tercihi sonradan cihaz ayarlarından değiştirebilirsin.</string>
+    <string name="location_primer_use_location">Konumumu kullan</string>
+    <string name="location_primer_use_default">Varsayılan konum</string>
+
+    <string name="roam_card_view_history">Gezi geçmişini haritada gör</string>
+    <string name="roam_history_map_title">Gezi Geçmişi</string>
+    <string name="roam_history_map_empty_title">Henüz keşif yok</string>
+    <string name="roam_history_map_empty_body">Bir gezi oturumu başlat; yol boyunca keşfettiğin yerler bu haritada belirir.</string>
+    <string name="roam_history_map_rating">%1$.1f ★ · %2$d değerlendirme</string>
+    <string name="roam_history_map_discovered_at">Keşfedildi: %1$s</string>
+
+    <string name="discover_country_sheet_title">Ülke değiştir</string>
+    <string name="discover_country_sheet_confirm">Onayla</string>
+    <string name="discover_country_sheet_loading">Ülkeler yükleniyor…</string>
+
+    <string name="roam_info_dialog_title">Gezi Modu nedir?</string>
+    <string name="roam_info_dialog_body">Gezi Modu, sen yürürken veya araçla giderken çevrendeki ilginç yerleri sessizce keşfeder. İlgilendiğin kategorileri ve oturum süresini seç; NearBy arka plan konum izniyle seçtiğin yarıçap içinde uyan yerleri bulur ve durmaya değer bir şey olduğunda bildirim gönderir. Konum kayıtları 24 saat içinde, oturum geçmişi 30 gün içinde otomatik olarak silinir. Ayarlardan dilediğin zaman açık rızanı geri çekebilir veya geçmişini silebilirsin.</string>
+    <string name="roam_info_dialog_ok">Anladım</string>
+
+    <string name="roam_settings_history_row">Geçmiş gezilerim</string>
+
+    <string name="roam_card_status_active">Aktif</string>
+    <string name="roam_card_discoveries_count">%1$d yer</string>
+
+
+    <string name="roam_history_map_rating_count_only">%1$d yer</string>
+    <string name="roam_session_detail_title">Gezi detayı</string>
+    <string name="roam_detail_discovering">Yakında keşfediliyor</string>
+    <string name="roam_detail_open_live">Canlı görünüm</string>
+    <string name="roam_session_detail_window">%1$s – %2$s</string>
+    <string name="roam_session_metric_duration">Süre</string>
+    <string name="roam_session_metric_radius">Yarıçap</string>
+    <string name="roam_session_metric_discoveries">Keşif</string>
+    <string name="roam_live_label">CANLI</string>
+    <string name="roam_live_metric_distance">Mesafe</string>
+    <string name="roam_result_title">Gezi tamamlandı</string>
+    <string name="roam_result_done">Bitti</string>
+    <string name="roam_result_places_header">Bulunan yerler</string>
+    <string name="transit_open_in_maps">Harita uygulamasında aç</string>
+    <string name="roam_session_no_discoveries">Bu gezi sırasında yer bulunamadı.</string>
+    <string name="roam_session_load_error">Bu gezi yüklenemedi. Tekrar dene.</string>
+    <string name="roam_session_rename">Yeniden adlandır</string>
+    <string name="roam_session_rename_hint">Gezi adı</string>
+    <string name="roam_session_rename_save">Kaydet</string>
+    <string name="roam_session_delete_title">Bu geziyi sil?</string>
+    <string name="roam_session_delete_body">Bu gezinin kaydı, konum izleri ve keşifleri kalıcı olarak silinir. Diğer gezilerin etkilenmez.</string>
+    <string name="roam_session_delete_confirm">Sil</string>
+
+    <string name="assistant_settings_wipe_history">Asistan geçmişimi temizle</string>
+    <string name="assistant_wipe_dialog_title">Asistan geçmişini temizle?</string>
+    <string name="assistant_wipe_dialog_message">Asistan ile yaptığın tüm sohbet geçmişin kalıcı olarak silinir. Unutma: Asistan bu konuşmalardan damak zevkini, ilgilendiğin şehirleri, sevdiğin yer tiplerini öğreniyor ve önerilerini buna göre kişiselleştiriyor. Bu kayıtları silersen bu hafıza sıfırlanır ve Asistan seni tekrar tanımaya baştan başlar.</string>
+    <string name="assistant_wipe_dialog_confirm">Geçmişi temizle</string>
+    <string name="assistant_wipe_dialog_success">Asistan geçmişi temizlendi.</string>
+    <string name="assistant_wipe_dialog_error">Geçmiş temizlenemedi. Tekrar dene.</string>
+    <string name="roam_push_discovery_title">Geziyorum modu — %1$d yeni yer</string>
+    <string name="roam_push_discovery_body">%1$s</string>
+    <string name="roam_push_summary_title">Gezi özetin hazır</string>
+    <string name="roam_push_summary_body_count">%1$d yer keşfettin — özete göz at</string>
+    <string name="roam_push_summary_body_zero">Bu seferki gezide yer bulunamadı</string>
+    <string name="assistant_trip_regenerate_day">Bu günü yenile</string>
+    <string name="assistant_trip_regen_failed">Bu gün yenilenemedi — kapatmak için dokun</string>
+    <string name="trip_wizard_title">Gezi sihirbazı</string>
+    <string name="trip_wizard_step_format">Adım %1$d / %2$d</string>
+    <string name="trip_wizard_close">Kapat</string>
+    <string name="trip_wizard_back">Geri</string>
+    <string name="trip_wizard_next">Devam</string>
+    <string name="trip_wizard_create">Planı Oluştur</string>
+    <string name="trip_wizard_step_destination_title">Nereye gidiyorsun?</string>
+    <string name="trip_wizard_step_destination_hint">Ör. Roma, Lizbon, Tokyo</string>
+    <string name="trip_wizard_step_dates_title">Tarih ve süre</string>
+    <string name="trip_wizard_step_dates_days_label">Gün sayısı</string>
+    <string name="trip_wizard_step_dates_when_label">Tarih</string>
+    <string name="trip_wizard_step_dates_flexible">Esnek tarih</string>
+    <string name="trip_wizard_step_dates_fixed">Belirli gün</string>
+    <string name="trip_wizard_step_dates_date_hint">YYYY-AA-GG (ör. 2026-06-10)</string>
+    <string name="trip_wizard_step_party_title">Kim gidiyor?</string>
+    <string name="trip_wizard_step_party_size_label">Kişi sayısı</string>
+    <string name="trip_wizard_party_solo">Yalnız</string>
+    <string name="trip_wizard_party_couple">Çift</string>
+    <string name="trip_wizard_party_family">Aile</string>
+    <string name="trip_wizard_party_friends">Arkadaş</string>
+    <string name="trip_wizard_step_budget_title">Bütçe</string>
+    <string name="trip_wizard_step_budget_subtitle">Gece başı ortalama harcama tercihin</string>
+    <string name="trip_wizard_budget_economy">Ekonomik</string>
+    <string name="trip_wizard_budget_balanced">Dengeli</string>
+    <string name="trip_wizard_budget_premium">Lüks</string>
+    <string name="trip_wizard_step_interests_title">İlgi alanları</string>
+    <string name="trip_wizard_step_interests_subtitle">Birden fazla seçebilirsin (en az 1, en fazla 5 önerilir)</string>
+    <string name="trip_wizard_interest_first_time">İlk Kez Geliyorum</string>
+    <string name="trip_wizard_interest_local_like">Yerel Gibi Keşfet</string>
+    <string name="trip_wizard_interest_hidden_gems">Gizli Kalmış Yerler</string>
+    <string name="trip_wizard_interest_food_route">Lezzet Rotası</string>
+    <string name="trip_wizard_interest_photo_reels">Fotoğraf &amp; Reels</string>
+    <string name="trip_wizard_interest_romantic">Romantik Gün</string>
+    <string name="trip_wizard_interest_family">Aileyle Gezi</string>
+    <string name="trip_wizard_interest_nature">Doğa &amp; Manzara</string>
+    <string name="trip_wizard_interest_history_culture">Tarih &amp; Kültür</string>
+    <string name="trip_wizard_interest_chill">Sakin Kaçamak</string>
+    <string name="trip_wizard_interest_budget">Bütçe Dostu</string>
+    <string name="trip_wizard_interest_short_time">Az Zamanım Var</string>
+    <string name="trip_wizard_step_pace_title">Tempo</string>
+    <string name="trip_wizard_pace_relaxed">Sakin</string>
+    <string name="trip_wizard_pace_balanced">Dengeli</string>
+    <string name="trip_wizard_pace_packed">Yoğun</string>
+    <string name="trip_wizard_step_diet_title">Diyet</string>
+    <string name="trip_wizard_diet_none">Yok</string>
+    <string name="trip_wizard_diet_vegan">Vegan</string>
+    <string name="trip_wizard_diet_vegetarian">Vejetaryen</string>
+    <string name="trip_wizard_diet_gluten_free">Glütensiz</string>
+    <string name="trip_wizard_step_confirm_title">Özet</string>
+    <string name="trip_wizard_confirm_destination">Destinasyon</string>
+    <string name="trip_wizard_confirm_length">Süre</string>
+    <string name="trip_wizard_confirm_start">Başlangıç</string>
+    <string name="trip_wizard_confirm_dates">Tarih</string>
+    <string name="trip_wizard_confirm_who">Kim</string>
+    <string name="trip_wizard_confirm_budget">Bütçe</string>
+    <string name="trip_wizard_confirm_pace">Tempo</string>
+    <string name="trip_wizard_confirm_diet">Diyet</string>
+    <string name="trip_wizard_confirm_interests">İlgi alanları</string>
+    <string name="trip_wizard_confirm_dash">—</string>
+    <string name="trip_wizard_confirm_flexible">Esnek</string>
+    <string name="trip_wizard_confirm_days_format">%1$d gün</string>
+    <string name="trip_wizard_confirm_who_format">%1$s (%2$d kişi)</string>
+    <string name="trip_wizard_confirm_footer">"Planı Oluştur"a bastığında asistan bu seçimlerle hemen plan kartını hazırlamaya başlayacak.</string>
+    <string name="trip_wizard_cancel_ack">Tamam, planı iptal ettim. Hazır olduğunda başka bir destinasyon veya farklı bir parametre seti deneyebilirsin.</string>
+    <string name="trip_wizard_cancel_dialog_title">Planı iptal et?</string>
+    <string name="trip_wizard_cancel_dialog_body">Seçimlerin henüz kullanılmadı — şimdi kapatırsan kaybolur.</string>
+    <string name="trip_wizard_cancel_dialog_confirm">Evet, iptal et</string>
+    <string name="trip_wizard_cancel_dialog_dismiss">Düzenlemeye devam</string>
+    <string name="trip_interest_art">Sanat</string>
+    <string name="trip_interest_nightlife">Gece hayatı</string>
+    <string name="trip_interest_beach">Plaj</string>
+    <string name="trip_interest_shopping">Alışveriş</string>
+    <string name="trip_interest_architecture">Mimari</string>
+    <string name="trip_plan_your_choice">Senin seçimin: %1$s</string>
+    <string name="rec_push_places_title">Senin için %1$d yeni yer</string>
+    <string name="rec_push_places_title_location">%2$s\'da senin için %1$d yer hazır</string>
+    <string name="rec_push_hotels_title">Senin için %1$d otel önerisi</string>
+    <string name="rec_push_flights_title">Senin için %1$d uçuş fırsatı</string>
+    <string name="rec_push_body_query">Aradığın "%1$s" üzerinden — açmak için dokun</string>
+    <string name="rec_push_body_generic">Açmak için dokun</string>
+    <string name="chat_voice_stop">Kaydı durdur</string>
+    <string name="chat_voice_start">Sesli giriş — bir kez dokun</string>
+    <string name="chat_voice_cancel">İptal et</string>
+    <string name="chat_transcribing">Yazıya döküyorum…</string>
+    <string name="transit_options_count">%1$d seçenek</string>
+    <string name="transit_steps_count">%1$d adım</string>
+    <string name="transit_walking_route">Yürüyüş rotası</string>
+    <string name="transit_walk_duration">%1$s yürü</string>
+    <string name="transit_walk">Yürü</string>
+    <string name="transit_stops">%1$d durak</string>
+    <string name="transit_public_transport">Toplu taşıma</string>
+    <string name="trip_plan_duration">%1$d gün · %2$d yer</string>
+    <string name="trip_plan_destination_duration">%1$s · %2$d gün · %3$d yer</string>
+    <string name="trip_plan_view_full">Detaylı incele</string>
+    <string name="trip_plan_ready_title">%1$s — %2$d günlük gezi planın hazır</string>
+    <string name="trip_plan_day_chip">%1$d. Gün</string>
+    <string name="trip_plan_total_walk">Toplam yürüyüş %1$s</string>
+    <string name="trip_plan_steps">%1$s adım</string>
+    <string name="trip_plan_stops_count">%1$d durak</string>
+    <string name="trip_plan_view_plan">Planı görüntüle</string>
+    <string name="trip_plan_pill_peak">zirve</string>
+    <string name="trip_plan_pill_final">final</string>
+    <string name="trip_plan_source_reviews">Yorumlar</string>
+    <string name="trip_plan_source_web">Web</string>
+    <string name="trip_plan_source_hours">Açılış saatleri</string>
+    <string name="guide_places_count">%1$d yer</string>
+    <string name="curated_places_count">%1$d yer</string>
+    <string name="flight_more_count">+%1$d uçuş daha</string>
+    <string name="flight_nonstop">Direkt</string>
+    <string name="flight_stops">%1$d aktarma</string>
+    <string name="flight_book">Bilet al</string>
+    <string name="flight_duration_hours_minutes">%1$dsa %2$ddk</string>
+    <string name="flight_duration_minutes">%1$ddk</string>
+    <string name="flight_best_title">%1$s → %2$s için en uygun uçuşlar</string>
+    <string name="flight_passengers">%1$d Yolcu</string>
+    <string name="flight_change_dates">Tarih değiştir</string>
+    <string name="flight_change_dates_prompt">Uçuş tarihlerini değiştirmek istiyorum.</string>
+    <string name="flight_see_all">Tüm uçuşları gör</string>
+    <string name="flight_cabin_economy">Ekonomi</string>
+    <string name="flight_cabin_premium">Premium Ekonomi</string>
+    <string name="flight_cabin_business">Business</string>
+    <string name="flight_cabin_first">First</string>
+    <string name="travel_segment_flights">Uçuşlar</string>
+    <string name="travel_segment_hotels">Oteller</string>
+    <string name="flight_form_title">Uçuş ara</string>
+    <string name="flight_form_origin">Nereden</string>
+    <string name="flight_form_destination">Nereye</string>
+    <string name="flight_form_one_way">Tek yön</string>
+    <string name="flight_form_round_trip">Gidiş-dönüş</string>
+    <string name="flight_form_departure">Gidiş</string>
+    <string name="flight_form_return">Dönüş</string>
+    <string name="flight_form_passengers">Yolcu</string>
+    <string name="flight_form_date_label">%1$s:</string>
+    <string name="flight_form_pick_date">Tarih seç</string>
+    <string name="hotel_per_night">/gece</string>
+    <string name="hotel_nights_total">%1$d gece • %2$s</string>
+    <string name="hotel_to_center">merkeze %1$s</string>
+    <string name="hotel_count_header">%2$s\'de %1$d otel bulundu</string>
+    <string name="travel_library_load_error">Seyahatler yüklenemedi. Tekrar dener misin?</string>
+    <string name="travel_trip_days_count">%1$d gün</string>
+    <string name="travel_trip_nights_suffix"> · %1$d gece</string>
+    <string name="travel_empty_trips_title">Mükemmel seyahatini planla</string>
+    <string name="travel_empty_trips_body">Asistana nereye gitmek istediğini söyle — gezi planın gün gün, haritalı olarak burada belirir.</string>
+    <string name="discovery_detail_load_error">Keşif yüklenemedi.</string>
+    <string name="trip_detail_load_error">Gezi yüklenemedi.</string>
+    <string name="trip_day_label">%1$d. Gün</string>
+    <string name="trip_detail_summary">%1$s · %2$d gün · %3$d yer</string>
+    <string name="trip_distance_km">%1$.1f km</string>
+    <string name="trip_distance_m">%1$d m</string>
+    <string name="trip_walking_distance">Yürüyüş: %1$s</string>
+    <string name="trip_transit_walk_min">%1$d dk yürüme</string>
+    <string name="trip_transit_drive_min">%1$d dk araçla</string>
+    <string name="trip_stop_day_peak">günün zirvesi</string>
+    <string name="trip_note_type_tip">İpucu</string>
+    <string name="trip_note_type_caveat">Dikkat</string>
+    <string name="trip_note_type_highlight">Öne çıkan</string>
+    <string name="trip_note_type_context">Bilgi</string>
+    <string name="trip_note_type_timing">Zaman</string>
+    <string name="marker_cd_close">Kapat</string>
+    <string name="discover_list_not_found">Liste bulunamadı.</string>
+    <string name="discover_open_place_detail">Yer detayını aç</string>
+    <string name="discover_feed_title">Keşif</string>
+    <string name="discover_modes_title">Keşif Modları</string>
+    <string name="discover_modes_status_title">NearBy senin için çalışıyor</string>
+    <string name="discover_modes_status_subtitle">Keşfet, hatırla, planla ve sana özel önerileri kaçırma.</string>
+    <string name="roam_intro_title">Sen gezerken NearBy keşfetsin</string>
+    <string name="roam_intro_point_background">Uygulamayı açık tutmana gerek yok.</string>
+    <string name="roam_intro_point_local">Rotan cihazında kalır.</string>
+    <string name="roam_intro_point_stop">İstediğin an durdurabilirsin.</string>
+    <string name="roam_intro_point_duration">Yalnızca seçtiğin süre boyunca çalışır.</string>
+    <string name="roam_intro_primary">Gezi Modunu ayarla</string>
+    <string name="roam_intro_secondary">Nasıl çalışır?</string>
+    <string name="roam_setup_title">Gezi ayarları</string>
+    <string name="roam_setup_wip">Yapım aşamasında</string>
+    <string name="roam_setup_travel_label">Nasıl geziyorsun?</string>
+    <string name="roam_setup_categories_counter">%1$d/3 seçildi</string>
+    <string name="roam_setup_radius_desc">Rotanın yaklaşık %1$s çevresi taranacak.</string>
+    <string name="roam_setup_end_time">Bugün %1$s\'a kadar aktif</string>
+    <string name="roam_setup_continue">Devam et</string>
+    <string name="roam_prep_title">Hazırlık</string>
+    <string name="roam_prep_location_title">Konum erişimi</string>
+    <string name="roam_prep_location_body">Gezerken çevredeki yerleri bulmak için kullanılır.</string>
+    <string name="roam_prep_background_title">Arka planda konum</string>
+    <string name="roam_prep_background_body">Uygulama açık değilken de Gezi Modu çalışmaya devam eder.</string>
+    <string name="roam_prep_notif_title">Bildirimler</string>
+    <string name="roam_prep_notif_body">Yeni yerler bulundukça haberin olsun.</string>
+    <string name="roam_prep_consent_title">Gizlilik onayı</string>
+    <string name="roam_prep_consent_body">Rotan cihazında kalır; konum ping\'leri 24 saat içinde silinir.</string>
+    <string name="roam_prep_optional">İsteğe bağlı</string>
+    <string name="roam_prep_status_ok">Hazır</string>
+    <string name="roam_prep_status_needed">Gerekiyor</string>
+    <string name="roam_prep_start">Geziyi başlat</string>
+    <string name="roam_live_status_active">Gezi Modu aktif</string>
+    <string name="roam_live_empty_title">Çevreni dinliyoruz</string>
+    <string name="roam_live_empty_body">Hareket ettikçe rotanın yakınındaki yerler burada görünmeye başlayacak.</string>
+    <string name="roam_live_metric_remaining">Kalan süre</string>
+    <string name="roam_live_menu_privacy">Gizlilik bilgisi</string>
+    <string name="roam_live_menu_stop">Geziyi durdur</string>
+    <string name="roam_live_recenter">Konuma dön</string>
+    <string name="roam_live_discovered_at">%1$s bulundu</string>
+    <string name="roam_result_inspect">Keşifleri incele</string>
+    <string name="roam_result_restart">Aynı ayarlarla tekrar başlat</string>
+    <string name="roam_hub_start_new">Yeni gezi başlat</string>
+    <string name="discover_mode_roam_title">Gezi Modu</string>
+    <string name="discover_mode_coming_soon">Çok yakında</string>
+    <string name="discover_mode_roam_desc">Sen gezerken NearBy çevreni senin için keşfeder.</string>
+    <string name="discover_mode_roam_action">Gezi Modunu Aç</string>
+    <string name="discover_mode_reminder_title">Kaydet Hatırlatıcı</string>
+    <string name="discover_mode_reminder_desc">Kaydettiğin yerlerin yakınından geçtiğinde sana hatırlatır.</string>
+    <string name="discover_mode_reminder_action">Kaydettiklerini Gör</string>
+    <string name="discover_mode_group_title">Grup Gezileri</string>
+    <string name="discover_mode_group_desc">Herkesin sevdiği şeyleri tek bir ortak gezide buluşturur.</string>
+    <string name="discover_mode_group_action">Grup Gezisi Oluştur</string>
+    <string name="discover_mode_personal_title">Sana Özel Keşifler</string>
+    <string name="discover_mode_personal_desc">NearBy senin zevklerini öğrenir ve sana özel öneriler sunar.</string>
+    <string name="discover_mode_personal_action">Keşfetmeye Başla</string>
+    <string name="discover_preparing_banner">%1$s için içerik hazırlanıyor — birkaç saniye sürer</string>
+    <string name="discover_empty_state">Henüz %1$s için liste eklemedik — çok yakında.</string>
+    <string name="placedetail_load_error">Detay yüklenemedi.</string>
+    <string name="placedetail_action_directions">Yol tarifi</string>
+    <string name="placedetail_action_call">Ara</string>
+    <string name="placedetail_action_share">Paylaş</string>
+    <string name="placedetail_sources">Kaynaklar</string>
+    <string name="settings_title">Ayarlar</string>
+    <string name="travel_chat_greeting">Merhaba! 👋 Seyahat planınızla ilgili size yardımcı olmak için buradayım. Rota değişiklikleri, mekan önerileri veya herhangi bir konuda sorabilirsiniz.</string>
+    <string name="travel_chat_place_open_now">Açık</string>
+    <string name="travel_chat_show_on_map">Haritada göster</string>
+    <string name="notification_channel_discovery_name">Sabah Keşifleri</string>
+    <string name="notification_channel_discovery_desc">Güne yakındaki keşiflerle başla</string>
+    <string name="notification_channel_food_name">Yeme &amp; İçme</string>
+    <string name="notification_channel_food_desc">Yakındaki restoran ve kafeleri keşfet</string>
+    <string name="notification_channel_adventure_name">Öğleden Sonra Macerası</string>
+    <string name="notification_channel_adventure_desc">Gezilecek yerleri ve parkları keşfet</string>
+    <string name="notification_channel_evening_name">Akşam İncileri</string>
+    <string name="notification_channel_evening_desc">Gece hayatını ve akşam mekanlarını keşfet</string>
+    <string name="notification_default_title">NearBy</string>
+    <string name="notification_default_body">Yakındaki yerleri keşfet!</string>
+    <string name="login_error_no_id_token">Giriş başarısız: ID Token yok</string>
+    <string name="login_error_sign_in_failed">Giriş başarısız: %1$s</string>
+    <string name="login_error_unknown">Bilinmeyen hata</string>
+    <string name="error_load_generic">Yüklenemedi</string>
+    <string name="travel_trip_delete">Geziyi sil</string>
+    <string name="convert_to_trip_cta">Gezi planına dönüştür</string>
+    <string name="convert_sheet_title">Gezi planına dönüştür</string>
+    <string name="convert_days_label">Kaç gün?</string>
+    <plurals name="convert_day_chip">
+        <item quantity="other">%1$d Gün</item>
+    </plurals>
+    <string name="convert_tempo_label">Tempo</string>
+    <string name="convert_tempo_relaxed">Rahat</string>
+    <string name="convert_tempo_balanced">Dengeli</string>
+    <string name="convert_tempo_intensive">Yoğun</string>
+    <string name="convert_seed_count">%1$d keşif çekirdeğe eklenecek</string>
+    <string name="convert_create">Planı oluştur</string>
+    <string name="convert_cancel">Vazgeç</string>
+    <string name="convert_error">Plan oluşturulamadı</string>
+    <string name="convert_roam_default_title">Keşif gezisi</string>
+    <string name="curation_sheet_title">Bir kararın var</string>
+    <string name="curation_outlier">%1$s diğer duraklara ~%2$d dk uzakta — kendi gününü ister.</string>
+    <string name="curation_capacity">%1$d yer tek güne sığmıyor.</string>
+    <string name="curation_redundant">%1$s ile %2$s benzer — %2$s\'i çıkarabilirsin</string>
+    <string name="curation_add_day">Ayrı bir gün ekle</string>
+    <string name="curation_drop">Plandan çıkar</string>
+    <!-- Phase 2 trip lifecycle -->
+    <string name="trip_visited_cd">Gezildi olarak işaretle</string>
+    <string name="trip_progress_label">%1$d/%2$d gezildi</string>
+    <string name="trip_add_date">Tarih ekle</string>
+    <string name="trip_countdown_days">%1$d gün kaldı</string>
+    <string name="trip_countdown_today">Bugün başlıyor</string>
+    <string name="trip_action_start">Geziye başla</string>
+    <string name="trip_action_complete">Geziyi tamamla</string>
+    <string name="trip_status_completed_badge">Tamamlandı</string>
+    <string name="trip_date_confirm">Seç</string>
+    <string name="trip_date_cancel">Vazgeç</string>
+    <string name="trip_status_active_badge">Aktif</string>
+    <string name="trip_status_planned_badge">Planlandı</string>
+    <string name="trip_party_count">%1$d kişi</string>
+    <string name="trip_completed_banner">%%%1$d tamamlandı · %2$d/%3$d gezildi</string>
+    <string name="trip_recap_open">Hatıralar</string>
+    <string name="trip_recap_close">Kapat</string>
+    <string name="trip_recap_stat_days">Gün</string>
+    <string name="trip_recap_stat_places">Yer</string>
+    <string name="trip_recap_stat_distance">Yürüyüş</string>
+    <string name="trip_recap_categories_title">Zamanını neye ayırdın</string>
+    <string name="trip_recap_highlights_title">Öne çıkanlar</string>
+    <string name="trip_reminder_push_title">Yarın %1$s başlıyor</string>
+    <string name="trip_reminder_push_body">1. günün hazır — rotana göz at</string>
+    <string name="travel_hub_subtitle">Planların ve keşiflerin tek yerde.</string>
+    <string name="travel_upcoming_trip">Yaklaşan gezi</string>
+    <string name="travel_saved_plans">Kaydedilen planlar</string>
+    <string name="travel_lens_empty_trips">Henüz gezi yok</string>
+    <string name="travel_lens_empty_discoveries">Henüz keşif yok</string>
+    <string name="discovery_estimated_route">≈ Tahmini rota</string>
+    <string name="convert_date_label">Tarih</string>
+    <string name="convert_date_optional">Opsiyonel</string>
+    <string name="convert_date_add">Tarih ekle</string>
+    <string name="convert_date_later">Daha sonra</string>
+    <string name="travel_roam_live_badge">GEZİ MODU AKTİF</string>
+    <string name="travel_roam_live_title">Gezi devam ediyor</string>
+    <string name="travel_roam_resume">Geziye dön</string>
+    <string name="travel_last_roam">Son keşif</string>
+    <string name="travel_roam_history">Keşif geçmişi</string>
+    <string name="travel_see_all">Tümünü gör</string>
+    <string name="travel_assistant_discoveries">Asistan keşifleri</string>
+    <string name="travel_start_discovery_title">Yeni bir keşif başlat</string>
+    <string name="travel_start_discovery_body">Yürü, NearBy çevrendeki yerleri senin için bulsun; ya da asistandan hazır bir rehber iste.</string>
+    <string name="travel_start_roam_cta">Gezi Modu\'nu başlat</string>
+    <string name="travel_ask_assistant_cta">Asistana sor</string>
+    <string name="travel_roam_discovery_count">%1$d keşif</string>
+    <string name="travel_view_discovery">Keşfi görüntüle</string>
+    <string name="travel_recent_plans">Son planlar</string>
+    <string name="travel_plan_stop_count">%1$d durak</string>
+    <string name="trip_pct_complete">%%%1$d tamamlandı</string>
+    <string name="trip_stop_why_label">Neden bu yer</string>
+    <string name="trip_auto_complete_hint">Tüm durakları işaretle — gezi otomatik tamamlanır.</string>
+    <string name="profile_stat_discoveries">Keşif</string>
+    <string name="trip_needs_title">Seyahat ihtiyaçların</string>
+    <string name="trip_needs_hotel_label">Otel</string>
+    <string name="trip_explore_3d_title">3D\'de keşfet</string>
+    <string name="trip_explore_3d_coming_soon">Çok yakında</string>
+    <string name="trip_explore_3d_subtitle">%1$d. günü 3D gez</string>
+    <string name="trip_budget_estimate_total">Tahmini toplam</string>
+    <string name="flight_picker_title">Uçuş ara</string>
+    <string name="flight_picker_from_country">Kalkış ülkesi</string>
+    <string name="flight_picker_from_airport">Kalkış havalimanı</string>
+    <string name="flight_picker_to_country">Varış ülkesi</string>
+    <string name="flight_picker_to_airport">Varış havalimanı</string>
+    <string name="flight_picker_search">Uçuş ara</string>
+    <string name="flight_picker_select">Seç</string>
+    <string name="flight_picker_search_hint">Ara…</string>
+    <string name="trip_booking_added">Geziye eklendi</string>
+    <string name="trip_booking_remove_cd">Geziden çıkar</string>
+    <string name="chat_add_to_trip">+ Geziye ekle</string>
+    <string name="add_to_trip_picker_title">Hangi geziye eklensin?</string>
+    <string name="add_to_trip_empty">Önce bir gezi planı oluştur — sonra uçuş ve otelleri ona ekleyebilirsin.</string>
+    <string name="trip_add_flight">Uçuş ekle</string>
+    <string name="trip_add_hotel">Otel ekle</string>
+    <string name="trip_search_failed">Arama olmadı — birazdan tekrar dene.</string>
+    <string name="onboarding_interview_greeting">Selam! Ben senin NearBy rehberinim. Zevkini doğru anlamam için birkaç kısa soru 👋</string>
+    <string name="onboarding_interview_q1">Seni en çok ne tür yerler heyecanlandırır?</string>
+    <string name="onboarding_interview_q2">Beslenme konusunda bilmem gereken bir şey var mı?</string>
+    <string name="onboarding_interview_closing">Harika — zevkini yakaladım. Hadi keşfe çıkalım! ✨</string>
+    <string name="onboarding_interview_assistant_name">NearBy</string>
+    <string name="onboarding_interview_assistant_subtitle">Yerel rehberin</string>
+    <string name="onboarding_interest_food">Yeme &amp; içme</string>
+    <string name="onboarding_interest_nature">Doğa</string>
+    <string name="onboarding_interest_history_culture">Tarih &amp; kültür</string>
+    <string name="onboarding_interest_photo">Fotoğraf noktaları</string>
+    <string name="onboarding_interest_romantic">Romantik</string>
+    <string name="onboarding_interest_family">Aileye uygun</string>
+    <string name="onboarding_interest_quiet">Sakin &amp; huzurlu</string>
+    <string name="trip_wizard_diet_halal">Helal</string>
+    <string name="onboarding_interview_q3">Dışarı çıkınca bütçen genelde nasıldır?</string>
+    <string name="onboarding_interview_q4">Genelde kiminle gezersin?</string>
+    <string name="onboarding_interview_capabilities">Son bir şey — bana istediğin zaman şöyle şeyler sorabilirsin:</string>
+    <string name="onboarding_interview_example_find">Yakınımda şirin bir kafe bul</string>
+    <string name="onboarding_interview_example_trip">Roma\'ya 3 günlük gezi planla</string>
+    <string name="onboarding_interview_example_vibe">Bu akşam buluşma için en iyi mekan</string>
+    <string name="onboarding_interview_lets_go">Hadi başlayalım</string>
+    <string name="trip_action_stop">Seyahati durdur</string>
+    <string name="trip_start_confirm_title">Aktif bir seyahatin var</string>
+    <string name="trip_start_confirm_message">%1$s şu an aktif. Onu durdurup bu seyahati başlatayım mı?</string>
+    <string name="trip_start_confirm_action">Durdur ve başlat</string>
+    <string name="travel_active_trip">Aktif seyahat</string>
+    <string name="travel_upcoming_trips">Yaklaşan seyahatler</string>
+    <string name="travel_discovery_delete">Keşfi sil</string>
+    <string name="travel_empty_discoveries_title">Çevreni keşfet</string>
+    <string name="travel_empty_discoveries_body">Asistana yakınında ne olduğunu sor — en iyi kahve, bu akşamlık bir mekan, yürümeye değer bir yer. Bulduklarını burada toplarım.</string>
+    <string name="guest_wall_save_place_title">Bu yeri kaydet</string>
+    <string name="guest_wall_save_place_body">Beğendiğin yerleri kaydetmek ve istediğin an bulmak için giriş yap.</string>
+    <string name="guest_wall_save_trip_title">Geziyi sakla</string>
+    <string name="guest_wall_save_trip_body">Bu gezi planını kütüphanene kaydetmek için giriş yap.</string>
+    <string name="guest_wall_convert_title">Geziye dönüştür</string>
+    <string name="guest_wall_convert_body">Bu keşfi bir gezi planına dönüştürmek için giriş yap.</string>
+    <string name="guest_wall_roam_title">Gezi modunu başlat</string>
+    <string name="guest_wall_roam_body">Çevreni keşfetmeye başlamak için giriş yap.</string>
+    <string name="assistant_starter_trip_label">Roma\'da 2 günlük gezi</string>
+    <string name="assistant_starter_trip_prompt">Roma\'da 2 günlük seyahat planı yap</string>
+
+    <!-- Interactive onboarding (new flow) -->
+    <string name="onboarding_interactive_hub_title">Her şeyi asistana sor</string>
+    <string name="onboarding_interactive_hub_subtitle">Mekan, gezi, uçuş, otel ve seferler tek konuşmada.</string>
+    <string name="onboarding_interactive_hub_button">Başlayalım</string>
+    <string name="onboarding_interactive_trip_title">Geziyi tek konuşmada kur</string>
+    <string name="onboarding_interactive_trip_subtitle">Uçuş, otel, rota, bütçe ve toplu taşıma aynı akışta.</string>
+    <string name="onboarding_interactive_places_title">Yakındaki yeri asistana buldur</string>
+    <string name="onboarding_interactive_places_subtitle">Kafe, restoran, otel veya etkinlikleri zevkine göre sırala.</string>
+    <string name="onboarding_interactive_personalize_title">Asistan seni tanısın</string>
+    <string name="onboarding_interactive_personalize_subtitle">Zevkini bilirsem öneriler daha isabetli olur.</string>
+    <string name="onboarding_interactive_ready_title">Nearby hazır</string>
+    <string name="onboarding_interactive_ready_subtitle">Konum ve bildirimlerle öneriler tam zamanında gelir.</string>
+    <string name="onboarding_interactive_ready_button">Başla</string>
+    <string name="onboarding_interactive_skip">Atla</string>
+    <string name="onboarding_interactive_perm_location_title">Konumu aç</string>
+    <string name="onboarding_interactive_perm_location_done">Konum tercihin kaydedildi.</string>
+    <string name="onboarding_interactive_perm_location_desc">Yakındaki yerleri ve fırsatları gör.</string>
+    <string name="onboarding_interactive_perm_notification_title">Bildirimleri aç</string>
+    <string name="onboarding_interactive_perm_notification_done">Bildirim tercihin kaydedildi.</string>
+    <string name="onboarding_interactive_perm_notification_desc">Önerileri ve fırsatları kaçırma.</string>
+    <string name="onboarding_interactive_rate_title">Bizi puanla</string>
+    <string name="onboarding_interactive_rate_desc">Nearby\'i sevdiysen Google Play\'de bir yıldız bırak.</string>
+    <string name="onboarding_interactive_rate_button">Google Play\'de puanla</string>
+    <string name="onboarding_interactive_assistant_greeting">Merhaba! Nereye gitmek istersin? Mekan, rota ve seyahati birlikte planlayabilirim.</string>
+    <string name="onboarding_interactive_cap_place">Mekan</string>
+    <string name="onboarding_interactive_cap_trip">Gezi</string>
+    <string name="onboarding_interactive_cap_flight">Uçuş</string>
+    <string name="onboarding_interactive_cap_hotel">Otel</string>
+    <string name="onboarding_interactive_cap_transit">Sefer</string>
+    <string name="onboarding_interactive_cap_route">Rota</string>
+    <string name="onboarding_interactive_trip_prompt">Roma için 4 günlük plan yap</string>
+    <string name="onboarding_interactive_trip_flight_detail">Direkt · 2s 40dk</string>
+    <string name="onboarding_interactive_trip_hotel_detail">Merkez · 4 gece</string>
+    <string name="onboarding_interactive_badge_ready">Hazır</string>
+    <string name="onboarding_interactive_day_format">%1$d. Gün</string>
+    <string name="onboarding_interactive_route_day1_desc">Tarihi merkez</string>
+    <string name="onboarding_interactive_route_day2_desc">Vatikan turu</string>
+    <string name="onboarding_interactive_route_day3_desc">Yerel lezzetler</string>
+    <string name="onboarding_interactive_places_prompt">Manzaralı, sessiz bir kafe bul</string>
+    <string name="onboarding_interactive_places_reply">Tarzına uyan sakin yerler buldum.</string>
+    <string name="onboarding_interactive_place1_meta">240 m · Şehir merkezi</string>
+    <string name="onboarding_interactive_place2_meta">450 m · Sahil</string>
+    <string name="onboarding_interactive_personalize_prompt">Önerileri zevkine göre ayarlayalım.</string>
+    <string name="onboarding_interactive_interest_food">Yemek</string>
+    <string name="onboarding_interactive_interest_nature">Doğa</string>
+    <string name="onboarding_interactive_interest_history">Tarih</string>
+    <string name="onboarding_interactive_interest_photo">Fotoğraf</string>
+    <string name="onboarding_interactive_interest_romantic">Romantik</string>
+    <string name="onboarding_interactive_interest_quiet">Sessiz</string>
+    <string name="onboarding_interactive_diet_any">Fark etmez</string>
+    <string name="onboarding_interactive_diet_vegetarian">Vejetaryen</string>
+    <string name="onboarding_interactive_budget_mid">Orta bütçe</string>
+    <string name="onboarding_interactive_budget_premium">Premium</string>
+    <string name="onboarding_interactive_party_couple">Çift</string>
+    <string name="onboarding_interactive_party_family">Aile</string>
+</resources>
